@@ -1,0 +1,974 @@
+{
+	"monster": [
+		{
+			"ENG_name": "Coral",
+			"name": "珊瑚",
+			"isNamedCreature": true,
+			"source": "MisMV1",
+			"page": 4,
+			"size": [
+				"L"
+			],
+			"type": "fey",
+			"alignment": [
+				"C",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 17,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 135,
+				"formula": "18d10 + 36"
+			},
+			"speed": {
+				"walk": 10,
+				"fly": 60,
+				"swim": 60
+			},
+			"str": 20,
+			"dex": 13,
+			"con": 15,
+			"int": 14,
+			"wis": 18,
+			"cha": 19,
+			"save": {
+				"dex": "+5",
+				"con": "+6",
+				"wis": "+8",
+				"cha": "+8"
+			},
+			"skill": {
+				"arcana": "+6",
+				"insight": "+8",
+				"perception": "+8"
+			},
+			"senses": [
+				"盲视 60 尺"
+			],
+			"passive": 18,
+			"immune": [
+				"毒素"
+			],
+			"conditionImmune": [
+				"中毒"
+			],
+			"languages": [
+				"通用语",
+				"原初语",
+				"木族语"
+			],
+			"cr": "9",
+			"trait": [
+				{
+					"ENG_name": "Magic Resistance",
+					"name": "魔法抗性",
+					"entries": [
+						"Coral在对抗法术和其他魔法效果的豁免检定上具有优势。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"珊瑚进行两次蹄击攻击，并使用尾巴重击。"
+					]
+				},
+				{
+					"ENG_name": "Hoof",
+					"name": "蹄击",
+					"entries": [
+						"{@atk mw} 命中{@hit 9}，触及5尺，单一目标。{@h}12（{@damage 2d6 + 5}）钝击伤害。"
+					]
+				},
+				{
+					"ENG_name": "Tail Thump",
+					"name": "尾击",
+					"entries": [
+						"Coral 猛击她的尾巴，向她60尺内能看到的一个生物释放出一股魔法力量。目标必须进行一次{@dc 16}敏捷豁免。豁免失败，目标受到22（{@damage 4d10}）力场伤害，并进入{@condition 倒地}状态。豁免成功，目标只受到一半的伤害。如果这次伤害使目标的生命值降至0，目标死亡，其身体化为细尘。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Bubbles of Whimsy (2/Day)",
+					"name": "幻想泡泡（每日2次）",
+					"entries": [
+						"珊瑚从她的角上产生出一串魔法泡泡。这些泡泡飘向珊瑚能看到的60尺内的生物。掷一个{@dice d6}来确定泡泡的效果：",
+						{
+							"type": "list",
+							"items": [
+								{
+									"ENG_name": "1-2: Bolstering Treat",
+									"name": "1-2: 鼓舞治疗",
+									"type": "item",
+									"entries": [
+										"泡沫变成了{@dice 1d4}个饼干，出现在目标的空间中。如果目标立即使用其反应来吃一个饼干，它将获得11（{@dice 2d8 + 2}）点临时生命值。任何剩余的饼干都很美味，但不会带来任何好处。"
+									]
+								},
+								{
+									"ENG_name": "3-4: Sparkle Burst",
+									"name": "3-4: 闪光爆发",
+									"type": "item",
+									"entries": [
+										"泡泡变成了围绕目标旋转的闪光，然后向外爆开。每个在目标5尺范围内的生物必须成功进行一次体质豁免检定（{@dc 16}），否则直到Coral的下一回合开始都会处于{@condition 目盲}状态。"
+									]
+								},
+								{
+									"ENG_name": "5-6: Stink Bomb Shield",
+									"name": "5-6: 臭气弹盾牌",
+									"type": "item",
+									"entries": [
+										"这些气泡变成了一股恶臭的气体云，围绕着目标并为其提供掩护。直到Coral的下一回合开始气体消失之前，目标处于{@quickref 掩护||3||半身掩护}状态。"
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"ENG_name": "Gift of Speech (1/Day)",
+					"name": "言语之赐（每日1次）",
+					"entries": [
+						"珊瑚选择一个在她10尺范围内她能看到的野兽。目标获得理解并使用通用语或森林语（珊瑚的选择）说话的能力，持续10分钟。"
+					]
+				}
+			],
+			"traitTags": [
+				"魔法抗性"
+			],
+			"senseTags": [
+				"B"
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C",
+				"P",
+				"S"
+			],
+			"damageTags": [
+				"B",
+				"O"
+			],
+			"miscTags": [
+				"AOE",
+				"MW"
+			],
+			"conditionInflict": [
+				"目盲",
+				"倒地"
+			],
+			"savingThrowForced": [
+				"体质",
+				"敏捷"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Dandylion",
+			"name": "蒲公英狮",
+			"source": "MisMV1",
+			"page": 6,
+			"size": [
+				"L"
+			],
+			"type": "fey",
+			"alignment": [
+				"C",
+				"N"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				14
+			],
+			"hp": {
+				"average": 90,
+				"formula": "12d10 + 24"
+			},
+			"speed": {
+				"walk": 50
+			},
+			"str": 22,
+			"dex": 19,
+			"con": 14,
+			"int": 16,
+			"wis": 17,
+			"cha": 18,
+			"save": {
+				"str": "+9",
+				"cha": "+7"
+			},
+			"skill": {
+				"nature": "+9",
+				"perception": "+6",
+				"survival": "+6"
+			},
+			"senses": [
+				"黑暗视觉 60 尺"
+			],
+			"passive": 16,
+			"languages": [
+				"通用语",
+				"木族语"
+			],
+			"cr": "6",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"蒲公英施放以下法术之一，无需材料成分，并使用魅力作为施法能力（法术豁免{@dc 15}）："
+					],
+					"will": [
+						"{@spell 德鲁伊伎俩}",
+						"{@spell 神导术}",
+						"{@spell 净化食粮}"
+					],
+					"daily": {
+						"1": [
+							"{@spell 植物交谈}"
+						],
+						"2e": [
+							"{@spell 纠缠术}",
+							"{@spell 神莓术}"
+						]
+					},
+					"ability": "cha",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Magic Resistance",
+					"name": "魔法抗性",
+					"entries": [
+						"dandylion在对抗法术和其他魔法效果的豁免检定上有优势。"
+					]
+				},
+				{
+					"ENG_name": "Pack Tactics",
+					"name": "集群战术",
+					"entries": [
+						"如果至少有一名蒲公英的盟友在5尺范围内且该盟友没有处于{@condition 失能}状态，蒲公英在对生物的攻击检定上具有优势。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"蒲公英狮进行一次咬击和一次爪击。"
+					]
+				},
+				{
+					"ENG_name": "Bite",
+					"name": "啃咬",
+					"entries": [
+						"{@atk mw} 命中{@hit 9}，触及范围 5 尺，单一目标。{@h}13 ({@damage 2d6 + 6}) 点穿刺伤害。"
+					]
+				},
+				{
+					"ENG_name": "Claws",
+					"name": "爪击",
+					"entries": [
+						"{@atk mw} 命中{@hit 9}，触及5尺，单一目标。{@h}20（{@damage 4d6 + 6}）挥砍伤害。如果蒲公英在命中之前至少直线移动了20尺直接朝向目标，目标必须进行一次{@dc 17}力量豁免，否则会进入{@condition 倒地}状态。如果目标处于{@condition 倒地}状态，蒲公英可以作为附赠动作对其进行一次咬击攻击。"
+					]
+				},
+				{
+					"ENG_name": "Rejuvenating Seedpods (2/Day)",
+					"name": "复苏之种荚（2/日）",
+					"entries": [
+						"蒲公英狮从它的尾巴释放出一阵种子荚，形成一个以自己为中心的10尺半径的球体。蒲公英狮可以选择球体内的每个生物立即结束以下条件之一（生物选择）：{@condition 目盲}、{@condition 耳聋}、{@condition 麻痹}或{@condition 中毒}。此外，球体内的所有土壤都得到了丰富，恢复了该区域内枯萎的植被到健康状态，并使得该区域内的所有作物在下一年产生双倍的正常收成。"
+					]
+				}
+			],
+			"reaction": [
+				{
+					"ENG_name": "Roar of Pride",
+					"name": "骄傲之咆哮",
+					"entries": [
+						"当60英尺范围内的一个生物用攻击骰击中蒲公英狮时，蒲公英狮可以发出一声愤怒的咆哮。触发此反应的生物必须成功通过一个{@dc 15}的感知豁免检定，否则直到蒲公英狮的下个回合结束，它将处于{@condition 恐慌}状态。"
+					]
+				}
+			],
+			"traitTags": [
+				"魔法抗性",
+				"集群战术"
+			],
+			"senseTags": [
+				"D"
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C",
+				"S"
+			],
+			"damageTags": [
+				"P",
+				"S"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"AOE",
+				"MW"
+			],
+			"conditionInflict": [
+				"倒地"
+			],
+			"conditionInflictSpell": [
+				"束缚"
+			],
+			"savingThrowForced": [
+				"力量",
+				"感知"
+			],
+			"savingThrowForcedSpell": [
+				"力量"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Rain",
+			"name": "雨",
+			"isNamedCreature": true,
+			"source": "MisMV1",
+			"page": 8,
+			"size": [
+				"S"
+			],
+			"type": "celestial",
+			"alignment": [
+				"L",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 15,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 60,
+				"formula": "11d6 + 22"
+			},
+			"speed": {
+				"walk": 30,
+				"fly": 120
+			},
+			"str": 10,
+			"dex": 11,
+			"con": 14,
+			"int": 14,
+			"wis": 18,
+			"cha": 15,
+			"save": {
+				"dex": "+3",
+				"con": "+5",
+				"wis": "+7"
+			},
+			"skill": {
+				"acrobatics": "+3",
+				"insight": "+7",
+				"stealth": "+3"
+			},
+			"passive": 14,
+			"resist": [
+				{
+					"resist": [
+						"钝击",
+						"穿刺",
+						"斩击"
+					],
+					"note": "来自非魔法攻击",
+					"cond": true
+				}
+			],
+			"immune": [
+				"火焰",
+				"毒素",
+				"光耀"
+			],
+			"conditionImmune": [
+				"魅惑",
+				"麻痹",
+				"中毒"
+			],
+			"languages": [
+				"天界生物",
+				"通用语"
+			],
+			"cr": "5",
+			"trait": [
+				{
+					"ENG_name": "Fiery Wings",
+					"name": "火焰之翼",
+					"entries": [
+						"雷恩的翅膀由火焰构成，它们散发出15英尺范围的明亮光线和额外的15英尺微弱光线。在雷恩每回合开始时，她选择的5英尺范围内的每个生物将受到3（{@damage 1d6}）点火焰伤害。用近战攻击击中雷恩的生物将受到3（{@damage 1d6}）点火焰伤害。"
+					]
+				},
+				{
+					"ENG_name": "Magic Resistance",
+					"name": "魔法抗性",
+					"entries": [
+						"雷恩在对抗法术和其他魔法效果的豁免检定上具有优势。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"Rain 进行两次蹄击攻击。"
+					]
+				},
+				{
+					"ENG_name": "Hoof",
+					"name": "蹄击",
+					"entries": [
+						"{@atk mw} 命中{@hit 3}，触及5尺，单一目标。{@h}5（{@damage 2d4}）钝击伤害。"
+					]
+				},
+				{
+					"ENG_name": "Haloed Horn Burst {@recharge 5}",
+					"name": "独角光环爆发{@recharge 5}",
+					"entries": [
+						"Rain 使用她的光环号角产生以下魔法效果之一："
+					]
+				},
+				{
+					"ENG_name": "Glitterstorm",
+					"name": "闪光风暴",
+					"entries": [
+						"Rain 发出了一道彩虹光束，形成一条长30英尺、宽5英尺的直线。该区域内的每个生物必须进行一次{@dc 15}敏捷豁免，豁免失败将受到21（{@damage 6d6}）点光耀伤害，豁免成功则只承受一半伤害；邪恶阵营的生物在此豁免中具有劣势。如果此效果的伤害将一个生物的生命值降至0，该生物将死亡，其尸体会变成闪亮的鲜花。"
+					]
+				},
+				{
+					"ENG_name": "Healing Rainbows",
+					"name": "治愈之虹",
+					"entries": [
+						"『雨』释放出一波复苏的七彩光芒，形成30尺的锥形。在区域中『雨』选择的每个生物恢复18（{@dice 4d8}）点生命值。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Nimble Escape",
+					"name": "迅捷逃逸",
+					"entries": [
+						"Rain 采取了\"脱战\"或\"隐蔽\"行动。"
+					]
+				}
+			],
+			"traitTags": [
+				"魔法抗性"
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C",
+				"CE"
+			],
+			"damageTags": [
+				"B",
+				"F",
+				"R"
+			],
+			"miscTags": [
+				"AOE",
+				"MW"
+			],
+			"savingThrowForced": [
+				"敏捷"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Scrapper",
+			"name": "废铁战械",
+			"source": "MisMV1",
+			"page": 10,
+			"size": [
+				"L"
+			],
+			"type": "construct",
+			"alignment": [
+				"U"
+			],
+			"ac": [
+				{
+					"ac": 18,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 126,
+				"formula": "12d10 + 60"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 20,
+			"dex": 10,
+			"con": 20,
+			"int": 3,
+			"wis": 10,
+			"cha": 1,
+			"skill": {
+				"perception": "+6"
+			},
+			"senses": [
+				"黑暗视觉 120 尺"
+			],
+			"passive": 16,
+			"resist": [
+				"闪电"
+			],
+			"immune": [
+				"毒素",
+				"心灵"
+			],
+			"conditionImmune": [
+				"魅惑",
+				"力竭",
+				"恐慌",
+				"麻痹",
+				"石化",
+				"中毒"
+			],
+			"languages": [
+				"能理解其创造者的语言但无法说话"
+			],
+			"cr": "8",
+			"trait": [
+				{
+					"ENG_name": "Electrified Chassis",
+					"name": "带电外壳",
+					"entries": [
+						"当一个生物在5尺范围内用近战攻击击中拾荒者时，它会受到19（{@damage 3d12}）点闪电伤害。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"拾荒者进行两次尖刺拳击攻击。它可以将其中一次替换为电线攻击。"
+					]
+				},
+				{
+					"ENG_name": "Spike Punch",
+					"name": "尖刺拳击",
+					"entries": [
+						"{@atk mw} 命中{@hit 8}，触及5尺，单一目标。{@h}14（{@damage 2d8 + 5}）钝击伤害加上5（{@damage 1d10}）点穿刺伤害。"
+					]
+				},
+				{
+					"ENG_name": "Wires",
+					"name": "线缆",
+					"entries": [
+						"{@atk mw} 命中{@hit 8}，触及范围 20 尺，一个大型或更小的生物。{@h}目标进入{@condition 受擒}状态（逃脱{@dc 16}），并且必须在一次力量豁免检定中成功（{@dc 16}），否则会被拉入拾荒者周围5尺内的未占用空间，并承受19 ({@damage 3d12}) 点闪电伤害。拾荒者一次只能以这种方式{@condition 受擒}一个生物。"
+					]
+				},
+				{
+					"ENG_name": "Eye Beam {@recharge 5}",
+					"name": "眼波射线 {@recharge 5}",
+					"entries": [
+						"这个碎击者从它伸出的眼睛向它120英尺范围内可见的一个生物发射一束魔法光束。目标必须进行一次{@dc 16}敏捷豁免，若失败则受到44（{@damage 8d10}）点力场伤害，若成功则受到一半伤害。"
+					]
+				}
+			],
+			"senseTags": [
+				"SD"
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"CS"
+			],
+			"damageTags": [
+				"B",
+				"L",
+				"O",
+				"P"
+			],
+			"miscTags": [
+				"MW",
+				"RCH"
+			],
+			"savingThrowForced": [
+				"敏捷",
+				"力量"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Seth the Shapeshifting Dragon",
+			"name": "变形龙塞斯",
+			"isNamedCreature": true,
+			"source": "MisMV1",
+			"page": 12,
+			"size": [
+				"M"
+			],
+			"type": "dragon",
+			"alignment": [
+				"N"
+			],
+			"ac": [
+				17
+			],
+			"hp": {
+				"average": 153,
+				"formula": "18d8 + 72"
+			},
+			"speed": {
+				"walk": 50,
+				"swim": 50
+			},
+			"str": 16,
+			"dex": 25,
+			"con": 19,
+			"int": 13,
+			"wis": 15,
+			"cha": 14,
+			"save": {
+				"str": "+7",
+				"dex": "+11",
+				"con": "+8"
+			},
+			"skill": {
+				"perception": "+6",
+				"stealth": "+11"
+			},
+			"senses": [
+				"盲视 30 尺",
+				"黑暗视觉 120 尺"
+			],
+			"passive": 16,
+			"resist": [
+				"冷冻",
+				"火焰"
+			],
+			"immune": [
+				"毒素"
+			],
+			"conditionImmune": [
+				"受擒",
+				"中毒",
+				"束缚"
+			],
+			"languages": [
+				"水族语",
+				"通用语",
+				"龙族血脉"
+			],
+			"cr": "10",
+			"trait": [
+				{
+					"ENG_name": "Amphibious",
+					"name": "水陆两栖",
+					"entries": [
+						"塞斯能够呼吸空气和水。"
+					]
+				},
+				{
+					"ENG_name": "Invisible in Water",
+					"name": "水中隐形",
+					"entries": [
+						"塞斯在完全浸入水中时具有{@condition 隐形}状态。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"塞斯进行一次咬击和两次爪击。"
+					]
+				},
+				{
+					"ENG_name": "Bite",
+					"name": "啃咬",
+					"entries": [
+						"{@atk mw} 命中{@hit 11}，触及10尺，单一目标。{@h}10（{@damage 1d6 + 7}）点穿刺伤害，外加9（{@damage 2d8}）寒冷伤害。"
+					]
+				},
+				{
+					"ENG_name": "Claw",
+					"name": "爪击",
+					"entries": [
+						"{@atk mw} 命中{@hit 11}，触及5尺，单一目标。{@h}14（{@damage 2d6 + 7}）挥砍伤害。"
+					]
+				},
+				{
+					"ENG_name": "Riptide Breath {@recharge 5}",
+					"name": "激流吐息 {@recharge 5}",
+					"entries": [
+						"赛斯呼出一股冰冷的水流，形成一个30英尺的锥形区域。该区域内的每个生物必须进行一次{@dc 16}的体质豁免检定。若检定失败，该生物将受到36点（{@damage 8d8}）的寒冷伤害，并在其下一回合结束前处于{@condition 失能}状态。若检定成功，该生物仅受到一半的伤害。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Change Shape",
+					"name": "变形",
+					"entries": [
+						"塞斯通过魔法变成一个小型人形生物或一个微小或小型的野兽，同时保留他的游戏具体数值（除了他的尺寸）。如果塞斯的生命值降到0点或使用另一个附赠动作来结束它，这种变形就会结束。"
+					]
+				},
+				{
+					"ENG_name": "Superspeed (2/Day)",
+					"name": "超速（每日2次）",
+					"entries": [
+						"塞斯的速度在保持{@status 专注}状态期间翻倍（就像在{@status 专注||专注于}时保持专注一样）。在他以这种方式增加速度时，所有对他的攻击投掷都会处于不利状态，并且他变得部分非物质化，允许他像穿过困难地形一样穿过生物和物体。如果塞斯在回合结束时位于物体内部，他会承受5 ({@damage 1d10}) 点力场伤害。"
+					]
+				}
+			],
+			"traitTags": [
+				"水陆两栖"
+			],
+			"senseTags": [
+				"B",
+				"SD"
+			],
+			"actionTags": [
+				"吐息武器",
+				"多重攻击",
+				"变形生物"
+			],
+			"languageTags": [
+				"AQ",
+				"C",
+				"DR"
+			],
+			"damageTags": [
+				"C",
+				"O",
+				"P",
+				"S"
+			],
+			"miscTags": [
+				"AOE",
+				"MW",
+				"RCH"
+			],
+			"conditionInflict": [
+				"失能"
+			],
+			"savingThrowForced": [
+				"体质"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Sheldon the Blueberry Dragon",
+			"name": "蓝莓龙希尔顿",
+			"isNamedCreature": true,
+			"source": "MisMV1",
+			"page": 14,
+			"size": [
+				"L"
+			],
+			"type": "dragon",
+			"alignment": [
+				"N",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 16,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 142,
+				"formula": "15d10 + 60"
+			},
+			"speed": {
+				"walk": 30,
+				"fly": 60
+			},
+			"str": 19,
+			"dex": 13,
+			"con": 18,
+			"int": 17,
+			"wis": 14,
+			"cha": 16,
+			"save": {
+				"dex": "+4",
+				"con": "+7",
+				"int": "+6"
+			},
+			"skill": {
+				"acrobatics": "+7",
+				"athletics": "+7",
+				"performance": "+6"
+			},
+			"senses": [
+				"盲视 30 尺",
+				"黑暗视觉 120 尺"
+			],
+			"passive": 12,
+			"resist": [
+				"力场",
+				"心灵"
+			],
+			"languages": [
+				"通用语",
+				"龙族血脉",
+				"心灵感应 120 尺"
+			],
+			"cr": "7",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting (Psionics)",
+					"name": "施法（灵能）",
+					"type": "spellcasting",
+					"headerEntries": [
+						"Sheldon 施放以下任意一个法术，无需法术材料，使用智力作为施法能力（法术豁免{@dc 14}）："
+					],
+					"will": [
+						"{@spell 光亮术}",
+						"{@spell 法师之手}（生成隐形的手）"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 任意门}",
+							"{@spell 心灵遥控}"
+						]
+					},
+					"ability": "int",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Space Dweller",
+					"name": "太空居民",
+					"entries": [
+						"谢尔顿可以在真空中正常呼吸。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"Sheldon 可以进行两次咬击，两次蓝莓投掷攻击，或者各一次。"
+					]
+				},
+				{
+					"ENG_name": "Bite",
+					"name": "啃咬",
+					"entries": [
+						"{@atk mw} 命中{@hit 7}，触及5尺，单一目标。{@h}7（{@damage 1d6 + 4}）点穿刺伤害，外加4点（{@damage 1d8}）心灵伤害。"
+					]
+				},
+				{
+					"ENG_name": "Blueberry Fling",
+					"name": "蓝莓飞溅",
+					"entries": [
+						"{@atk rw} 命中{@hit 7}，射程 30 尺，单一生物。{@h}11 ({@damage 2d6 + 4}) 蓝莓伤害。"
+					]
+				},
+				{
+					"ENG_name": "Jetstream Breath {@recharge 5}",
+					"name": "急流吐息{@recharge 5}",
+					"entries": [
+						"谢尔顿呼出一行60英尺长、5英尺宽的魔法之风。该区域内的每个生物都必须进行一次{@dc 15}力量豁免。若豁免失败，该生物受到21（{@damage 6d6}）点力场伤害，被推开15英尺，并获得{@condition 倒地}状态。若豁免成功，该生物仅受到一半伤害。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Wind Dash (2/Day)",
+					"name": "疾风冲刺（每日2次）",
+					"entries": [
+						"谢尔顿召唤出一阵强风并以他的速度飞行。这种移动不会引起借机攻击。在这次移动结束时，谢尔顿周围5英尺内的每个生物必须成功通过一次{@dc 15}力量豁免检定，否则会获得{@condition 倒地}状态，因为强风在谢尔顿周围爆发。"
+					]
+				}
+			],
+			"senseTags": [
+				"B",
+				"SD"
+			],
+			"actionTags": [
+				"吐息武器",
+				"多重攻击"
+			],
+			"languageTags": [
+				"C",
+				"DR",
+				"TP"
+			],
+			"damageTags": [
+				"O",
+				"P",
+				"Y"
+			],
+			"damageTagsSpell": [
+				"O"
+			],
+			"spellcastingTags": [
+				"P"
+			],
+			"miscTags": [
+				"AOE",
+				"MW",
+				"RW"
+			],
+			"conditionInflict": [
+				"倒地"
+			],
+			"conditionInflictSpell": [
+				"束缚"
+			],
+			"savingThrowForced": [
+				"力量"
+			],
+			"savingThrowForcedSpell": [
+				"敏捷"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		}
+	]
+}

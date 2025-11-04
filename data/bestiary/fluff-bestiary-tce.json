@@ -1,0 +1,74 @@
+{
+	"monsterFluff": [
+		{
+			"ENG_name": "Homunculus Servant",
+			"name": "人工生命仆从",
+			"source": "TCE",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "bestiary/TCE/Homunculus Servant.webp"
+					}
+				}
+			]
+		},
+		{
+			"ENG_name": "Mighty Servant of Leuk-o",
+			"name": "琉克欧的非凡机仆",
+			"source": "TCE",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "bestiary/TCE/Mighty Servant of Leuk-o.webp"
+					}
+				}
+			]
+		},
+		{
+			"ENG_name": "Reflection",
+			"name": "反影",
+			"source": "TCE",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "bestiary/TCE/Reflection.webp"
+					}
+				}
+			]
+		},
+		{
+			"ENG_name": "Shadow Spirit",
+			"name": "暗影灵魄",
+			"source": "TCE",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "bestiary/TCE/Summon Shadowspawn.webp"
+					}
+				}
+			]
+		},
+		{
+			"ENG_name": "Steel Defender",
+			"name": "钢铁守卫",
+			"source": "TCE",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "bestiary/TCE/Steel Defender.webp"
+					}
+				}
+			]
+		}
+	]
+}

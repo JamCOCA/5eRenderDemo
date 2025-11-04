@@ -1,0 +1,141 @@
+{
+	"_meta": {
+		"dependencies": {
+			"monster": [
+				"MM"
+			]
+		},
+		"otherSources": {
+			"monster": {
+				"MM": "NRH-TCMC"
+			}
+		}
+	},
+	"monster": [
+		{
+			"ENG_name": "Mr. Honeycutt",
+			"name": "霍尼卡特先生",
+			"isNpc": true,
+			"isNamedCreature": true,
+			"source": "NRH-TCMC",
+			"page": 10,
+			"otherSources": [
+				{
+					"source": "NRH-AVitW",
+					"page": 9
+				},
+				{
+					"source": "NRH-ASS",
+					"page": 9
+				},
+				{
+					"source": "NRH-CoI",
+					"page": 10
+				},
+				{
+					"source": "NRH-TLT",
+					"page": 9
+				},
+				{
+					"source": "NRH-AWoL",
+					"page": 7
+				},
+				{
+					"source": "NRH-AT",
+					"page": 12
+				}
+			],
+			"_copy": {
+				"ENG_name": "Wererat",
+				"name": "鼠人",
+				"source": "MM",
+				"_mod": {
+					"*": {
+						"mode": "replaceTxt",
+						"replace": "狼鼠人",
+						"with": "霍尼卡特先生",
+						"flags": "i"
+					}
+				}
+			},
+			"hasToken": true
+		},
+		{
+			"ENG_name": "Slurmy",
+			"name": "黏滑的",
+			"isNamedCreature": true,
+			"source": "NRH-TCMC",
+			"page": 10,
+			"size": [
+				"S"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"goblinoid"
+				]
+			},
+			"alignment": [
+				"N",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 14,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 11,
+				"formula": "2d8 + 2"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 8,
+			"dex": 14,
+			"con": 12,
+			"int": 8,
+			"wis": 14,
+			"cha": 8,
+			"skill": {
+				"perception": "+4"
+			},
+			"passive": 12,
+			"languages": [
+				"通用语"
+			],
+			"cr": "1/8",
+			"trait": [
+				{
+					"ENG_name": "Nimble Escape",
+					"name": "迅捷逃逸",
+					"entries": [
+						"Slurmy 可以在每个回合使用附赠动作执行脱离战斗或隐藏动作。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Claw",
+					"name": "爪击",
+					"entries": [
+						"{@atk mw} 命中{@hit 4}，触及5尺，单一目标。{@h}5 ({@damage 1d6 + 2}) 点挥砍伤害。"
+					]
+				}
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"S"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"hasToken": true
+		}
+	]
+}

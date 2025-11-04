@@ -1,0 +1,2231 @@
+{
+	"facility": [
+		{
+			"ENG_name": "Amethyst Dragon Den",
+			"name": "紫晶龙巢穴",
+			"source": "FRHoF",
+			"facilityType": "special",
+			"level": 5,
+			"prerequisite": [
+				{
+					"membership": [
+						"紫晶龙骑士团"
+					]
+				}
+			],
+			"space": [
+				"庞大"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"增强"
+			],
+			"entries": [
+				"这个紫晶龙的巢穴是一个带有水池的封闭式开放洞室，其入口之一位于水下。该设施的雇工会维护巢穴，并帮助任何来访的紫晶龙感到舒适。",
+				{
+					"ENG_name": "Empower: Psionic Defenses",
+					"name": "增强：灵能防御",
+					"type": "entries",
+					"entries": [
+						"当你对此设施下达增强指令时，潜伏的龙族力量会充盈该设施，允许你进行心灵战斗训练。此训练需每日8小时，持续7天，之后你将获得对心灵伤害的抗性。该增益效果持续7天。"
+					]
+				},
+				{
+					"ENG_name": "Amethyst Dragons",
+					"name": "紫晶龙",
+					"type": "inset",
+					"entries": [
+						"紫晶龙的详细信息可在{@book 费资本的巨龙宝库|FTD|6}中找到，你可以在那里找到它们的数据卡以及更多关于艾尔登瑟的信息。它们是最强大的宝石龙种类。彩色龙通常邪恶，金属龙通常善良，而宝石龙通常绝对中立。它们拥有与其他龙类相同的年龄阶段（雏龙、青年、成年、远古），但它们的施法能力本质上是灵能。紫晶龙的吐息武器是一颗爆炸的重力念珠。紫晶龙可以在水下呼吸并以极快的速度游泳。"
+					]
+				}
+			],
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Arcane Study",
+			"name": "奥术研究室",
+			"source": "XDMG",
+			"page": 336,
+			"facilityType": "special",
+			"level": 5,
+			"prerequisite": [
+				{
+					"spellcastingFocus": [
+						"奥术",
+						"工具"
+					]
+				}
+			],
+			"space": [
+				"宽敞"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"制造"
+			],
+			"entries": [
+				"奥术研究室是一个安静的学术场所，配有一张或多张书桌和书架。",
+				{
+					"ENG_name": "Arcane Study Charm",
+					"name": "秘学护咒",
+					"type": "entries",
+					"entries": [
+						"在你的要塞中度过一次长休息后，你获得一个魔法的{@reward 秘学护咒|XDMG|魅惑}（详见 {@book 超自然赠礼|XDMG|2|超自然赠礼} 在 {@book 第三章|XDMG|2}），持续7天或直到你使用它。这个护身符允许你施放 {@spell 鉴定术|XPHB}，无需消耗法术位或使用材料成分。如果你仍然拥有它，你不能再次获得这个护身符。"
+					]
+				},
+				{
+					"ENG_name": "Craft Options",
+					"name": "制造选项",
+					"type": "entries",
+					"entries": [
+						"当你向这个设施下达{@book 制造|XDMG|7|制造}指令时，选择以下选项之一：",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"ENG_name": "Craft:",
+									"name": "制造：",
+									"type": "item",
+									"entry": "奥术法器。你委托设施的雇工制作一个{@item 奥术法器|XPHB}。这项工作需要7天且不花费金钱。奥术法器将留在你的堡垒中，直到你取回它。"
+								},
+								{
+									"ENG_name": "Craft:",
+									"name": "制造：",
+									"type": "item",
+									"entry": "在您的堡垒中，您可以指示设施的雇员将花园从一种类型更改为另一种类型。这项工作需要21天，在此期间这个设施无法进行其他活动。"
+								},
+								{
+									"ENG_name": "Craft:",
+									"name": "制造：",
+									"type": "item",
+									"entry": "魔法物品（奥秘）。如果你的等级达到9级或更高，你可以委托设施的雇佣人员为你制作一个由你从{@book 奥秘表|XDMG|6|奥秘表}（选自{@book 第七章|XDMG|6}）中选择的普通或非普通魔法物品。设施拥有制作该物品所需的工具，且雇佣人员熟练使用该工具，同时也精通{@skill 奥秘|XPHB}技能。请参阅{@book 第七章|XDMG|6}中的\"{@book 制作魔法物品|XDMG|6|制作魔法物品}\"部分，了解制作该物品所需的时间和金钱。如果该物品允许使用者从其施展任何法术，你必须亲自制作该物品（设施的雇佣人员可以协助），并且在你制作该物品的每一天，你必须准备好所有这些法术。"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Archive",
+			"name": "档案馆",
+			"source": "XDMG",
+			"page": 337,
+			"facilityType": "special",
+			"level": 13,
+			"space": [
+				"宽敞",
+				"庞大"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"研究"
+			],
+			"entries": [
+				"比格比的实用奥术手册",
+				{
+					"ENG_name": "Research: Helpful Lore",
+					"name": "调查：有益学识",
+					"type": "entries",
+					"entries": [
+						"当你对该设施下达 {@book 研究|XDMG|7|研究} 命令时，你要求设施的雇佣者在档案库中搜寻有用的知识。这项工作需要7天。雇佣者获得的知识就像他们施展了 {@spell 通晓传奇|XPHB} 法术一样，然后在你下次与他们交谈时与你分享这些知识。"
+					]
+				},
+				{
+					"ENG_name": "Reference Book",
+					"name": "参考书",
+					"type": "entries",
+					"entries": [
+						"你的档案库包含一本稀有且有价值的参考书的副本，当你和这本书在你的堡垒中时，它会给你一个好处。你可以选择以下选项之一（你的DM可能会提供更多选项）：",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"ENG_name": "Bigby's Handy Arcana Codex",
+									"name": "毕格比的实用奥术典籍",
+									"type": "item",
+									"entry": "当你采取{@action 研究|XPHB}行动以回忆关于法术、魔法物品、神秘符号、魔法传统和存在位面的知识时，你在任何智力（{@skill 奥秘|XPHB}）检定上具有优势。"
+								},
+								{
+									"ENG_name": "The Chronepsis Chronicles",
+									"name": "库若尼普斯编年史",
+									"type": "item",
+									"entry": "当你采取\"研究密码、谜题和小玩意的传说时，你在进行任何智力（{@skill 历史|XPHB}）检定时拥有优势。"
+								},
+								{
+									"ENG_name": "Investigations of the Inquisitive",
+									"name": "调查员的调查报告",
+									"type": "item",
+									"entry": "当你在采取研究行动以基于线索或证据进行推理或回忆关于陷阱、密码、谜题和机械装置的传说时，你在任何智力（{@skill 调查|XPHB}）检定上具有优势。"
+								},
+								{
+									"ENG_name": "Material Musings on the Nature of the World",
+									"name": "对于世界本质的物质性思考",
+									"type": "item",
+									"entry": "当你采取研究行动回忆有关地形、植物、动物和天气的传说时，你在进行智力（{@skill 自然|XPHB}）检定时享有优势。"
+								},
+								{
+									"ENG_name": "The Old Faith and Other Religions",
+									"name": "旧日信仰和其他宗教",
+									"type": "item",
+									"entry": "当你在采取研究行动以回忆有关神明、仪式和祈祷、等级制度、神圣符号以及秘密教派的实践的知识时，你在任何智力（{@skill 宗教|XPHB}）检定上具有优势。"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ENG_name": "Enlarging the Facility",
+					"name": "扩建设施",
+					"type": "entries",
+					"entries": [
+						"一个军械库包含用于展示盔甲的人体模型、用于挂盾牌的钩子、用于存放武器的架子，以及用于存放弹药的箱子。"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Armory",
+			"name": "军械库",
+			"source": "XDMG",
+			"page": 339,
+			"facilityType": "special",
+			"level": 5,
+			"space": [
+				"宽敞"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"贸易"
+			],
+			"entries": [
+				"交易：军需库",
+				{
+					"ENG_name": "Trade: Stock Armory",
+					"name": "贸易：补充军械库",
+					"type": "entries",
+					"entries": [
+						"当你向这个设施下达{@book 贸易|XDMG|7|贸易}指令时，你委托该设施的雇员用盔甲、{@item 盾牌|XPHB|盾牌}、武器和弹药来装备军械库。这些装备的费用为100金币，外加每个堡垒守卫额外100金币。如果你的堡垒有{@book 铁匠铺|XDMG|7|铁匠铺}，总费用减半。",
+						"当你的军械库有存货时，你的堡垒守卫者更难被杀死。当任何事件导致你掷骰子以确定你的堡垒是否失去一名或多名守卫者时（参见本章末尾的\"{@book 据点事件|XDMG|7|据点事件}\"），用掷 {@dice 1d8} 来代替你通常会掷的 {@dice d6}。事件结束后，无论你拥有多少堡垒守卫者或你失去了多少，军械库中的装备都会被消耗，使你的军械库耗尽，直到你向设施发出另一个贸易订单并支付重新补给的费用。"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Barrack",
+			"name": "兵营",
+			"source": "XDMG",
+			"page": 339,
+			"facilityType": "special",
+			"level": 5,
+			"space": [
+				"宽敞",
+				"庞大"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"招募"
+			],
+			"entries": [
+				"你可以花费2000金币将你的兵营扩建为大型设施。一座大型兵营最多可容纳二十五名堡垒守卫。",
+				{
+					"ENG_name": "Recruit: Bastion Defenders",
+					"name": "招募：据点卫兵",
+					"type": "entries",
+					"entries": [
+						"每当你向此设施发出 {@book 招募|XDMG|7|招募} 命令时，最多会有四名堡垒防御者被招募至你的堡垒，并被分配到此兵营的宿舍中。此次招募无需花费金钱。如果此设施已满员，你将无法向其发出招募命令。",
+						"记录每个兵营中驻守的堡垒守卫。如果你失去了堡垒守卫，请从你的名册中扣除他们。为你选择的堡垒守卫分配名字和个性。"
+					]
+				},
+				{
+					"ENG_name": "Enlarging the Facility",
+					"name": "扩建设施",
+					"type": "entries",
+					"entries": [
+						"造物"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Bedroom",
+			"name": "卧室",
+			"source": "XDMG",
+			"page": 335,
+			"facilityType": "basic",
+			"space": [
+				"狭窄",
+				"宽敞",
+				"庞大"
+			],
+			"entries": [
+				"每个基础设施都配有非魔法的家具以及与该设施相配的装饰。"
+			]
+		},
+		{
+			"ENG_name": "Courtyard",
+			"name": "庭院",
+			"source": "XDMG",
+			"page": 335,
+			"facilityType": "basic",
+			"space": [
+				"狭窄",
+				"宽敞",
+				"庞大"
+			],
+			"entries": [
+				"每个基础设施都配有非魔法的家具以及与该设施相配的装饰。"
+			]
+		},
+		{
+			"ENG_name": "Cult of the Dragon Archive",
+			"name": "拜龙教档案馆",
+			"source": "FRHoF",
+			"facilityType": "special",
+			"level": 13,
+			"prerequisite": [
+				{
+					"membership": [
+						"龙之教团"
+					]
+				}
+			],
+			"space": [
+				"宽敞"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"研究"
+			],
+			"entries": [
+				"龙巫教档案馆包含关于特定主题的广泛记录，包括龙类。",
+				{
+					"ENG_name": "Research: Helpful Lore",
+					"name": "调查：有益学识",
+					"type": "entries",
+					"entries": [
+						"当你向此设施下达研究指令时，你委托设施的雇工搜索档案馆以寻找逸闻。这项工作需要7天时间。该雇工获得知识，如同他们施放了{@spell 通晓传奇|XPHB}法术，然后在你下次与它们交谈时与你分享这些知识。"
+					]
+				},
+				{
+					"ENG_name": "Reference Books",
+					"name": "参考书籍",
+					"type": "entries",
+					"entries": [
+						"你的龙巫教档案馆收藏了一系列龙族血脉的逸闻。当你在据点中采取{@action 研究|XPHB}动作来回忆关于龙类、提亚马特或龙巫教的逸闻时，你在智力（{@skill 自然|XPHB}或{@skill 宗教|XPHB}）检定上具有优势。"
+					]
+				},
+				{
+					"ENG_name": "Enlarging the Facility",
+					"name": "扩建设施",
+					"type": "entries",
+					"entries": [
+						"你可以花费2000 GP将你的龙巫教档案馆扩建成一个庞大的设施。如果你这样做，你可以从{@book 第八章|XDMG|10}的{@book 城主指南|XDMG}中档案馆条目所列的参考书籍中获得两本。"
+					]
+				}
+			],
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Demiplane",
+			"name": "半位面",
+			"source": "XDMG",
+			"page": 340,
+			"facilityType": "special",
+			"level": 17,
+			"prerequisite": [
+				{
+					"spellcastingFocus": [
+						"奥术",
+						"工具"
+					]
+				}
+			],
+			"space": [
+				"庞大"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"增强"
+			],
+			"entries": [
+				"强化：奥术抗性",
+				"只有你和你的堡垒雇佣兵才能打开这扇门，它通往一个以石头房间形式存在的半位面。这个半位面存在于超维空间中，因此并不物理上连接到你的堡垒中的其他地点。无论是半位面还是它的门都无法被驱散。",
+				{
+					"ENG_name": "Empower: Arcane Resilience",
+					"name": "增强：奥术活力",
+					"type": "entries",
+					"entries": [
+						"当你向该设施发出{@book 增强|XDMG|7|增强}指令时，魔法符文会出现在半位面的墙壁上，并持续7天。直到符文消失之前，你在半位面中完成一次长休息后，可以获得等于你等级五倍的{@variantrule 临时生命值|XPHB}。"
+					]
+				},
+				{
+					"ENG_name": "Fabrication",
+					"name": "造物",
+					"type": "entries",
+					"entries": [
+						"在半位面中，你可以使用一个{@action 魔法|XPHB}动作，从无到有地创造一个非魔法物品，使其出现在半位面的一个未被占据的空间里。该物品在任何维度上不能超过5英尺大；价值不得超过5金镑；必须由木头、石头、陶土、瓷器、玻璃、纸张、非宝石晶体或非贵金属制成。你必须完成一次长休息才能再次进行此动作。"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Dining Room",
+			"name": "餐厅",
+			"source": "XDMG",
+			"page": 335,
+			"facilityType": "basic",
+			"space": [
+				"狭窄",
+				"宽敞",
+				"庞大"
+			],
+			"entries": [
+				"每个基础设施都配有非魔法的家具以及与该设施相配的装饰。"
+			]
+		},
+		{
+			"ENG_name": "Emerald Enclave Grove",
+			"name": "翠绿闲庭林居",
+			"source": "FRHoF",
+			"facilityType": "special",
+			"level": 9,
+			"prerequisite": [
+				{
+					"membership": [
+						"翠绿闲庭"
+					]
+				}
+			],
+			"space": [
+				"庞大"
+			],
+			"hirelings": [
+				{
+					"exact": 2
+				}
+			],
+			"orders": [
+				"招募"
+			],
+			"entries": [
+				"翠绿闲庭的老兵特工们创造拥有树木、草地和流水的安全避难所，那里体现自然之力的魔法生物在和平与安全中生活。翠绿闲庭林地可容纳一个巨型生物或两个大型生物；四个小型或中型生物或八个微型生物可占据与一个大型生物相同的空间。",
+				{
+					"ENG_name": "Recruit: Creature of Nature",
+					"name": "招募：自然生灵",
+					"type": "entries",
+					"entries": [
+						"当你向该设施下达招募指令时，你会邀请一个来自翠绿闲庭林地的生物表格中的生物加入你的翠绿闲庭林地。掷任意骰子。如果掷出的数值为奇数，该生物不会接受你的邀请，你也不会因下达该指令获得任何增益。如果掷出的数值为偶数，一个生物会接受你的邀请并在7天后搬入你的翠绿闲庭林地。你的雇工会照料该生物并在设施中执行维护工作。",
+						"你的翠绿闲庭林地的生物视为据点守卫者。从你的据点守卫者名册中扣除任何损失的生物。你可以选择不将一个或多个这些生物视为据点守卫者，在这种情况下，它们不能被召唤来保卫据点。相反，它们会按照其本性行动并使用其在{@book 怪物图鉴|XMM}中的数据卡。",
+						{
+							"type": "table",
+							"caption": "翠绿闲庭林地生物",
+							"colLabels": [
+								"生物",
+								"体型"
+							],
+							"colStyles": [
+								"col-6",
+								"col-6"
+							],
+							"rows": [
+								[
+									"{@creature 启蒙灌木|XMM}",
+									"小型"
+								],
+								[
+									"{@creature 启蒙树木|XMM}",
+									"巨型"
+								],
+								[
+									"{@creature 闪现犬|XMM}",
+									"中等"
+								],
+								[
+									"{@creature 人马骠骑|XMM}",
+									"大型"
+								],
+								[
+									"{@creature 树精|XMM}",
+									"中等"
+								],
+								[
+									"{@creature 蕈人成体|XMM}",
+									"中等"
+								],
+								[
+									"{@creature 蕈人幼体|XMM}",
+									"小型"
+								],
+								[
+									"{@creature 皮克精|XMM}",
+									"微型"
+								],
+								[
+									"{@creature 半羊人|XMM}",
+									"中等"
+								],
+								[
+									"{@creature 小妖精|XMM}",
+									"微型"
+								],
+								[
+									"{@creature 树人|XMM}",
+									"大型"
+								],
+								[
+									"{@creature 独角兽|XMM}",
+									"大型"
+								]
+							]
+						}
+					]
+				}
+			],
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Gaming Hall",
+			"name": "游戏厅",
+			"source": "XDMG",
+			"page": 340,
+			"facilityType": "special",
+			"level": 9,
+			"space": [
+				"庞大"
+			],
+			"hirelings": [
+				{
+					"exact": 4
+				}
+			],
+			"orders": [
+				"贸易"
+			],
+			"entries": [
+				"游戏厅提供象棋和飞镖、纸牌或骰子等娱乐活动。",
+				{
+					"ENG_name": "Trade: Gambling Hall",
+					"name": "贸易：赌场",
+					"type": "entries",
+					"entries": [
+						"当你向这个设施下达{@book 贸易|XDMG|7|贸易}命令时，该设施的雇员将游戏厅转变为一个赌场，为期7天。在第七天结束时，掷{@dice 1d100}并查阅下表以确定你从赌场赢利中所得的部分。",
+						{
+							"type": "table",
+							"colLabels": [
+								"1d100",
+								"赢得的钱"
+							],
+							"colStyles": [
+								"col-2 text-center",
+								"col-10"
+							],
+							"rows": [
+								[
+									"01\u201350",
+									"{@dice 1d6 × 10} 金币"
+								],
+								[
+									"51\u201385",
+									"{@dice 2d6 × 10} 金镑"
+								],
+								[
+									"86\u201395",
+									"{@dice 4d6 × 10} 金币"
+								],
+								[
+									"96\u201300",
+									"{@dice 10d6 × 10} 金币"
+								]
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Garden",
+			"name": "种植园",
+			"source": "XDMG",
+			"page": 340,
+			"facilityType": "special",
+			"level": 5,
+			"space": [
+				"宽敞",
+				"庞大"
+			],
+			"hirelings": [
+				{
+					"exact": 1,
+					"space": "宽敞"
+				},
+				{
+					"exact": 2,
+					"space": "庞大"
+				}
+			],
+			"orders": [
+				"收获"
+			],
+			"entries": [
+				"草药",
+				"花园类型",
+				{
+					"ENG_name": "Harvest: Garden Growth",
+					"name": "收获：种植园产物",
+					"type": "entries",
+					"entries": [
+						"当你向该设施发出{@book 收获|XDMG|7|收获}指令时，你委托该设施的雇佣工从花园中收集物品，如花园类型表中所列。这项工作需要7天，且不花费任何金钱。",
+						{
+							"type": "table",
+							"caption": "种植园类型",
+							"colLabels": [
+								"种植园类型",
+								"描述",
+								"收获"
+							],
+							"colStyles": [
+								"col-2",
+								"col-5",
+								"col-5"
+							],
+							"rows": [
+								[
+									"花园",
+									"一个充满鲜花和修剪园艺的美观花园。",
+									"十束精美的花束（每束价值5 GP），十瓶{@item 香水|XPHB}，或十根{@item 蜡烛|XPHB|蜡烛}"
+								],
+								[
+									"菜园",
+									"美味的蘑菇或蔬菜园",
+									"100 天的 {@item 口粮|XPHB}"
+								],
+								[
+									"草药园",
+									"稀有草药园，其中一些有药用价值",
+									"用于制作十个{@item 医疗包|XPHB|医疗包}或一个{@item 治疗药水|XDMG}的草药"
+								],
+								[
+									"毒素",
+									"种植着植物和真菌的花园，从中可以提取毒药和解药",
+									"用于制造两瓶{@item 抗毒剂|XPHB}或一瓶{@item 基础毒药|XPHB}的植物"
+								]
+							]
+						}
+					]
+				},
+				{
+					"ENG_name": "Enlarging the Facility",
+					"name": "扩建设施",
+					"type": "entries",
+					"entries": [
+						"恢复之果"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Greenhouse",
+			"name": "温室",
+			"source": "XDMG",
+			"page": 341,
+			"facilityType": "special",
+			"level": 9,
+			"space": [
+				"宽敞"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"收获"
+			],
+			"entries": [
+				"研究：地方传说",
+				{
+					"ENG_name": "Fruit of Restoration",
+					"name": "复原之果",
+					"type": "entries",
+					"entries": [
+						"你的温室里有一株植物长着三个魔法果实。任何吃掉这些果实之一的生物都会获得{@spell 次级复原术|XPHB}法术的好处。在被采摘后的24小时内未被吃掉的果实会失去它们的魔力。这株植物每天黎明时会替换所有被摘掉的果实，而且如果移植就会死亡。"
+					]
+				},
+				{
+					"ENG_name": "Harvest Options",
+					"name": "收获选项",
+					"type": "entries",
+					"entries": [
+						"当你对这个设施下达{@book 收获|XDMG|7|收获}命令时，选择以下选项之一：",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"ENG_name": "Harvest:",
+									"name": "收获:",
+									"type": "item",
+									"entry": "治疗草药。你委托设施的雇员用治疗草药制作一瓶{@item 高等治疗药水|XDMG|治疗药水（高等）}。这项工作需要7天时间，不花钱。"
+								},
+								{
+									"ENG_name": "Harvest:",
+									"name": "收获:",
+									"type": "item",
+									"entry": "毒。你委托该设施的雇佣人员从稀有植物或真菌中提取一份毒药。从以下选项中选择毒药类型：{@item 刺客之血|XDMG}，{@item 怨恨|XDMG}，{@item 苍白酊剂|XDMG}，或{@item 真理血清|XDMG}。请参阅{@book 毒素|XDMG|2|毒素}在{@book 第三章|XDMG|2}中了解每种毒药的效果。一旦收获，毒药可以装在小瓶里。这项工作需要7天时间，不花费金钱。"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Guildhall",
+			"name": "公会大厅",
+			"source": "XDMG",
+			"page": 341,
+			"facilityType": "special",
+			"level": 17,
+			"prerequisite": [
+				{
+					"expertise": [
+						{
+							"skill": true
+						}
+					]
+				}
+			],
+			"space": [
+				"庞大"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"招募"
+			],
+			"entries": [
+				"公会大厅附带一个公会，而你是该公会的会长。从示例公会表中选择公会类型，或与你的DM合作创建一个新的公会。这个设施是一个会议室，在这里，你的公会成员可以在你在场的情况下讨论重要事项。",
+				"你的公会大约有五十名成员，他们是由生活在堡垒外的熟练人士组成，通常居住在附近的定居点。",
+				{
+					"ENG_name": "Recruit: Guild Assignment",
+					"name": "招募：公会任务",
+					"type": "entries",
+					"entries": [
+						"每次你向该设施发出 {@book 招募|XDMG|7|招募} 指令时，你委托设施的雇佣人员招募公会成员执行特别任务。样例公会表中的每个公会规定了该任务的性质。在你的地下城主（DM）的许可和帮助下，你可以为公会成员创建新的任务来完成。",
+						{
+							"type": "table",
+							"caption": "范例公会",
+							"colLabels": [
+								"公会",
+								"徽记",
+								"任务"
+							],
+							"colStyles": [
+								"col-2",
+								"col-2",
+								"col-8"
+							],
+							"rows": [
+								[
+									"冒险者公会",
+									"点燃的火把",
+									"你派遣冒险者去追踪一只挑战等级为2或更低并且已知栖息于你的堡垒50英里范围内的野兽。冒险者将在{@dice 1d6 + 1}天内杀死或捕获该生物（由你选择）。如果该生物被杀死且你的堡垒有战利品室，你可以将从该生物身上获取的战利品添加到该设施中。如果该生物被捕获且你的堡垒有动物园，你可以将该生物添加到该设施中，前提是该设施有足够的空间来容纳它。"
+								],
+								[
+									"烘培师公会",
+									"甜点",
+									"神秘学研究室是一个安静的研究场所，包含一张或多张书桌和书架。"
+								],
+								[
+									"酿酒师公会",
+									"冒泡的酒杯",
+									"石之面具"
+								],
+								[
+									"石匠公会",
+									"石制面具",
+									"你指派石匠在没有费用的情况下为你要塞添加防御墙。或者，你可以让石匠为另一个角色的要塞进行这项工作，前提是他们的要塞在你的要塞1英里之内。每5英尺见方的防御墙需要1天时间建造，而不是10天（参见\"{@book 据点地图|XDMG|7|据点地图}\"）。"
+								],
+								[
+									"造船师公会",
+									"交叉的船桨",
+									"你指派造船师建造{@table 白色钥匙|XPHB|空中与水上载具}表格中的其中一种交通工具，该表格出自{@book 玩家手册|XPHB}。你支付该交通工具的全部费用，并且每1000金币的成本需要1天的时间来完成（一个{@item 划艇|XPHB}可以在1天内制作完成）。"
+								],
+								[
+									"盗贼公会",
+									"白色的钥匙",
+									"你指派盗贼潜入距离你的要塞50英里内的某个地点，并从中偷取一件非魔法物品。该物品在任何维度上的大小不得超过5英尺，并在{@dice 1d6 + 1}天内被送到你的要塞。DM可能会决定，这次行动让你面临来自执法机构或受害者的报复风险。"
+								]
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Harper Hideout",
+			"name": "竖琴手藏身处",
+			"source": "FRHoF",
+			"facilityType": "special",
+			"level": 5,
+			"prerequisite": [
+				{
+					"membership": [
+						"竖琴手"
+					]
+				}
+			],
+			"space": [
+				"宽敞"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"增强"
+			],
+			"entries": [
+				"你有一个安全屋隐藏在你的据点附近，并通过一条不超过四分之一英里长的隧道与之相连。你的雇工维护着这个藏身处，使用一个不将它们与你的据点联系起来的掩护身份。每次你提升等级时，你可以改变你的竖琴手藏身处的所在位置。",
+				{
+					"ENG_name": "Hideout Defenses",
+					"name": "藏身处防御",
+					"type": "entries",
+					"entries": [
+						"你的竖琴手藏身处持续受到{@spell 警报术|XPHB}法术的保护。在9级时，你的竖琴手藏身处可以通过一扇魔法门扉而非隧道与你的据点相连；任何从竖琴手藏身处穿过这扇门的人会从你据点中的特定门扉出现，反之亦然，且你的竖琴手藏身处可以位于你据点100英里范围内的任何地方。在13级时，该设施可以位于费伦的任何地方。在17级时，这扇魔法门扉可以跨位面运作，且该设施可以位于多元宇宙的任何地方。"
+					]
+				},
+				{
+					"ENG_name": "Empower: Harper Training",
+					"name": "增强：竖琴手训练",
+					"type": "entries",
+					"entries": [
+						"当你向此设施发出增强指令时，该设施的雇工会向附近另一位竖琴手密探发出邀请。掷任意骰子。若结果为奇数，则没有竖琴手需要你的设施且你发出指令不会获得任何增益。若掷骰结果为偶数，一位{@variantrule 友好 【态度】|XPHB|友好}的竖琴手会暂时入驻你的藏身处。",
+						"竖琴手在此停留7天。在你的据点时，竖琴手可以分享他们的知识。任何角色在这些天中每天至少花费8小时在此与竖琴手训练，可以选择获得以下一项技能的熟练项：{@skill 欺瞒|XPHB}、{@skill 调查|XPHB}或{@skill 表演|XPHB}。此增益持续7天。",
+						"竖琴手不会保卫你的据点，如果据点遭到攻击，他们会立即离开。"
+					]
+				}
+			],
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Kitchen",
+			"name": "厨房",
+			"source": "XDMG",
+			"page": 335,
+			"facilityType": "basic",
+			"space": [
+				"狭窄",
+				"宽敞",
+				"庞大"
+			],
+			"entries": [
+				"每个基础设施都配有非魔法的家具以及与该设施相配的装饰。"
+			]
+		},
+		{
+			"ENG_name": "Laboratory",
+			"name": "实验室",
+			"source": "XDMG",
+			"page": 342,
+			"facilityType": "special",
+			"level": 9,
+			"space": [
+				"宽敞"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"制造"
+			],
+			"entries": [
+				"这个图书馆包含一系列书籍以及一张或多张书桌和阅读椅。",
+				{
+					"ENG_name": "Craft Options",
+					"name": "制造选项",
+					"type": "entries",
+					"entries": [
+						"当你向这个设施下达{@book 制造|XDMG|7|制造}指令时，选择以下选项之一：",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"ENG_name": "Craft:",
+									"name": "制造：",
+									"type": "item",
+									"entry": "炼金师的补给品。该设施的雇员可以使用{@item 炼金工具|XPHB}制作任何东西，遵循{@book 玩家手册|XPHB}和本书的{@book 第七章|XDMG|6}中的规则。"
+								},
+								{
+									"ENG_name": "Craft:",
+									"name": "制造：",
+									"type": "item",
+									"entry": "毒药。你委托设施的雇员制作一个装有一份毒药的药瓶。该毒药必须是以下之一：{@item 焦引熏烟|XDMG}，{@item 乙太精|XDMG}，或{@item 蒙汗药|XDMG}。这项工作需要7天，你必须支付毒药成本的一半。有关毒药的描述和成本，请参见 {@book 毒素|XDMG|2|毒素} 在 {@book 第三章|XDMG|2} 中。"
+								}
+							]
+						}
+					]
+				}
+			],
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Library",
+			"name": "图书馆",
+			"source": "XDMG",
+			"page": 342,
+			"facilityType": "special",
+			"level": 5,
+			"space": [
+				"宽敞"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"研究"
+			],
+			"entries": [
+				"自我强化",
+				{
+					"ENG_name": "Research: Topical Lore",
+					"name": "调查：专题报告",
+					"type": "entries",
+					"entries": [
+						"当你向该设施下达 {@book 研究|XDMG|7|研究} 命令时，你会委托该设施的雇工研究一个课题。该课题可以是传说、已知的事件或地点、重要人物、某种生物或著名物品。这项工作需要 7 天时间。当研究结束时，雇工会获取最多三条关于该课题的准确信息，这些信息是你之前不知道的，并会在你下次与他们交谈时与你分享这些知识。DM 将决定你获得哪些信息。"
+					]
+				}
+			],
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Lords' Alliance Noble Residence",
+			"name": "领主联盟贵族居所",
+			"source": "FRHoF",
+			"facilityType": "special",
+			"level": 9,
+			"prerequisite": [
+				{
+					"membership": [
+						"领主联盟"
+					]
+				}
+			],
+			"space": [
+				"庞大"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"招募"
+			],
+			"entries": [
+				"你维持着一个适合无冬城、深水城或博德之门等城市统治者的豪华公寓。你的雇工是一名满足住户需求的管家。",
+				"在你的贵族居所中度过一次长休后，你获得{@variantrule 英雄激励|XPHB}。",
+				{
+					"ENG_name": "Recruit: Visiting Noble",
+					"name": "招募：访问贵族",
+					"type": "entries",
+					"entries": [
+						"当你向你的领主联盟贵族居所下达招募指令时，你放弃在其中沉睡14天，转而将其提供给属于领主联盟成员的聚居地的贵族使用。掷任意骰子。如果掷出的数值为奇数，没有人接受你的邀请，你从下达指令中得不到任何增益。如果掷出的数值为偶数，你选择的聚居地的一位贵族接受了你的邀请，在7天内抵达并再停留7天。",
+						"来访的贵族会闲聊他们家乡聚居地的事件和居民，如果某个你熟悉的生物位于该贵族来源聚居地50英里范围内，且该生物未被魔法隐藏，且该生物未被限制在DM认为超出该贵族认知能力的位置，那么该贵族会向你透露该生物的位置。如果该贵族知道该个体的位置，他们还会告诉你该生物在他们离开前往你的据点之前的7天内所在的位置。",
+						"来访的贵族不会保卫你的据点，如果据点遭到攻击，该贵族会立即离开。"
+					]
+				}
+			],
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Meditation Chamber",
+			"name": "冥想室",
+			"source": "XDMG",
+			"page": 342,
+			"facilityType": "special",
+			"level": 13,
+			"space": [
+				"狭窄"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"增强"
+			],
+			"entries": [
+				"冥想室是一个帮助人们身心和精神对齐的放松空间。",
+				{
+					"ENG_name": "Empower: Inner Peace",
+					"name": "增强：内心宁静",
+					"type": "entries",
+					"entries": [
+						"您动物园中的生物算作堡垒守卫。从您的堡垒守卫名单中扣除任何损失的生物。您可以选择不将这些生物中的一个或多个计为堡垒守卫，在这种情况下，它们不能被召唤来保卫堡垒。相反，它们根据自己的本性行事，并使用{@book 增强|XDMG|7|增强}中的统计数据。"
+					]
+				},
+				{
+					"ENG_name": "Fortify Self",
+					"name": "自我强化",
+					"type": "entries",
+					"entries": [
+						"你可以在这个设施中冥想7天。如果你在此期间离开堡垒，你不会获得任何好处。否则，在第七天结束时，你在接下来的7天内获得两种豁免掷骰的优势，通过下表随机决定。如果得到重复的结果，请重新掷骰。",
+						{
+							"type": "table",
+							"colLabels": [
+								"1d6",
+								"豁免检定"
+							],
+							"colStyles": [
+								"col-2 text-center",
+								"col-10"
+							],
+							"rows": [
+								[
+									"1",
+									"力量"
+								],
+								[
+									"2",
+									"敏捷"
+								],
+								[
+									"3",
+									"体质"
+								],
+								[
+									"4",
+									"智力"
+								],
+								[
+									"5",
+									"感知"
+								],
+								[
+									"6",
+									"魅力"
+								]
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Menagerie",
+			"name": "兽栏",
+			"source": "XDMG",
+			"page": 343,
+			"facilityType": "special",
+			"level": 13,
+			"space": [
+				"庞大"
+			],
+			"hirelings": [
+				{
+					"exact": 2
+				}
+			],
+			"orders": [
+				"招募"
+			],
+			"entries": [
+				"一个兽栏有足够大的围栏，可以容纳多达四个大型生物。四个小型或中型生物可以占据那里一个大型生物的空间。",
+				{
+					"ENG_name": "Recruit: Creature",
+					"name": "招募：生物",
+					"type": "entries",
+					"entries": [
+						"当你向该设施下达{@book 招募|XDMG|7|招募}命令时，你将委托设施的雇佣工从珍兽表中选择一只生物加入你的珍兽园。招募过程需要7天，并且花费表中列出的金额。雇佣工将负责照料该生物。",
+						"你的动物收容所中的生物被视为堡垒守卫者。从你的堡垒守卫者名册中扣除任何失去的生物。你可以选择不将一个或多个这些生物视为堡垒守卫者，在这种情况下，它们不能被召唤来保卫堡垒。相反，它们会根据它们的本性行动，并使用它们在《{@book 怪物图鉴|XMM}》中的属性数据。",
+						{
+							"type": "table",
+							"caption": "兽栏生物",
+							"colLabels": [
+								"生物",
+								"体型",
+								"花费"
+							],
+							"colStyles": [
+								"col-4",
+								"col-4",
+								"col-4 text-right"
+							],
+							"rows": [
+								[
+									"{@creature 猿|XMM}",
+									"中等",
+									"500 GP"
+								],
+								[
+									"{@creature 黑熊|XMM}",
+									"中等",
+									"500 GP"
+								],
+								[
+									"{@creature 棕熊|XMM}",
+									"大型",
+									"1,000 GP"
+								],
+								[
+									"{@creature 蟒蛇|XMM}",
+									"大型",
+									"250 GP"
+								],
+								[
+									"{@creature 鳄鱼|XMM}",
+									"大型",
+									"500 GP"
+								],
+								[
+									"{@creature 恐狼|XMM}",
+									"大型",
+									"1,000 GP"
+								],
+								[
+									"{@creature 巨秃鹫|XMM}",
+									"大型",
+									"1,000 GP"
+								],
+								[
+									"{@creature 鬣狗|XMM}",
+									"中等",
+									"50 GP"
+								],
+								[
+									"{@creature 豺狗|XMM}",
+									"小型",
+									"50 GP"
+								],
+								[
+									"{@creature 狮子|XMM}",
+									"大型",
+									"1,000 GP"
+								],
+								[
+									"{@creature 枭熊|XMM}",
+									"大型",
+									"3,500 GP"
+								],
+								[
+									"{@creature 黑豹|XMM}",
+									"中等",
+									"250 GP"
+								],
+								[
+									"{@creature 老虎|XMM}",
+									"大型",
+									"1,000 GP"
+								]
+							]
+						},
+						"在获得DM同意的情况下，您可以将与'动物园生物表'中显示的不同生物添加到您的动物园中。一个生物的成本取决于其挑战等级，如'按挑战等级计算的生物成本表'所示。通常只有野兽和一些怪物可以保留在动物园中，不过DM可能会允许其他生物。",
+						{
+							"type": "table",
+							"caption": "按挑战等级计算的生物费用",
+							"colLabels": [
+								"挑战等级",
+								"花费"
+							],
+							"colStyles": [
+								"col-6 text-center",
+								"col-6 text-right"
+							],
+							"rows": [
+								[
+									"0或1/8",
+									"50 GP"
+								],
+								[
+									"1/4",
+									"250 GP"
+								],
+								[
+									"1/2",
+									"500 GP"
+								],
+								[
+									"1",
+									"1,000 GP"
+								],
+								[
+									"2",
+									"2,000 GP"
+								],
+								[
+									"3",
+									"3,500 GP"
+								]
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Observatory",
+			"name": "天文台",
+			"source": "XDMG",
+			"page": 343,
+			"facilityType": "special",
+			"level": 13,
+			"prerequisite": [
+				{
+					"spellcastingFocus": true
+				}
+			],
+			"space": [
+				"宽敞"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"增强"
+			],
+			"entries": [
+				"你的瞭望台位于堡垒的顶端，里面有一个望远镜对准夜空。",
+				{
+					"ENG_name": "Observatory Charm",
+					"name": "天文护咒",
+					"type": "entries",
+					"entries": [
+						"你可以使用你的天文台来窥视{@book 荒宇|XDMG|5|荒宇}和{@book 星界位面|XDMG|5|星界位面}的遥远角落。在你的天文台中度过一次长休息后，你将获得一个魔法{@reward 天文护咒|XDMG|魅惑}（参见{@book 超自然赠礼|XDMG|2|超自然赠礼}中的{@book 第三章|XDMG|2}），该护符持续7天或直到你使用它。这个护符允许你无需消耗法术位即可施放{@spell 异界探知|XPHB}。当你仍持有这个护符时，你无法再次获得它。"
+					]
+				},
+				{
+					"ENG_name": "Empower: Eldritch Discovery",
+					"name": "增强：奇异发现",
+					"type": "entries",
+					"entries": [
+						"当你对这个设施下达 {@book 增强|XDMG|7|增强} 指令时，你或该设施的雇员将能够连续七个夜晚探索星辰的神秘奥秘。在这段时间结束时，进行一次掷骰。如果掷出的点数为偶数，则没有任何收获。如果掷出的点数为奇数，一个未知的力量将赋予你或你所选择的、与你处于同一存在层面的另一个生物以下魅力之一：{@book 黑暗视觉之护咒|XDMG|2|黑暗视觉之护咒}, {@book 英雄之护咒|XDMG|2|英雄之护咒}, 或 {@book 活力之护咒|XDMG|2|活力之护咒}（所有描述见 {@book 第三章|XDMG|2}）。"
+					]
+				}
+			],
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Order of the Gauntlet Tournament Field",
+			"name": "臂铠教团竞技场",
+			"source": "FRHoF",
+			"facilityType": "special",
+			"level": 9,
+			"prerequisite": [
+				{
+					"membership": [
+						"臂铠教团"
+					]
+				}
+			],
+			"space": [
+				"庞大"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"增强"
+			],
+			"entries": [
+				"臂铠教团锦标赛场地是一个为两名武装个体之间的战斗而划定的区域。它包括观察者眼魔的空间。",
+				"你的雇工是一个阵营与你相同的{@creature 骑士|XMM}。如果你的据点没有设施来安置这位骑士，该骑士会在据点最近的旅馆或聚居地找到住所。这位骑士不是据点防御者，但如果你的据点遭到攻击，该骑士会减少你在确定有多少据点防御者在攻击中迷失时掷骰的骰子数量1个。",
+				{
+					"ENG_name": "Empower: Hold Tournament",
+					"name": "增强：举办锦标赛",
+					"type": "entries",
+					"entries": [
+						"当你对此设施下达增强指令时，你会在你的据点举办一场锦标赛。赛事消息需要7天时间传播至附近聚居地，另外7天供参赛者前往你的据点并参与锦标赛。你必须花费2000金币用于奖品。在锦标赛尾声，你在臂铠教团中的声望值增加1点。"
+					]
+				}
+			],
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Parlor",
+			"name": "客厅",
+			"source": "XDMG",
+			"page": 335,
+			"facilityType": "basic",
+			"space": [
+				"狭窄",
+				"宽敞",
+				"庞大"
+			],
+			"entries": [
+				"每个基础设施都配有非魔法的家具以及与该设施相配的装饰。"
+			]
+		},
+		{
+			"ENG_name": "Pub",
+			"name": "酒馆",
+			"source": "XDMG",
+			"page": 344,
+			"facilityType": "special",
+			"level": 13,
+			"space": [
+				"宽敞",
+				"庞大"
+			],
+			"hirelings": [
+				{
+					"exact": 1,
+					"space": "宽敞"
+				},
+				{
+					"exact": 4,
+					"space": "庞大"
+				}
+			],
+			"orders": [
+				"研究"
+			],
+			"entries": [
+				"人们来这里品尝美味的饮料和社交。你的酒馆可能是酒吧、咖啡店或茶室，而且可能有一个富有色彩的名字，比如生锈的旗帜或龙之阁楼。该设施的雇佣人员担任调酒师，维护一个遍布附近社区的间谍网络。这些间谍是有用的信息来源，经常光顾酒馆，通常以匿名身份出现。",
+				{
+					"ENG_name": "Research: Information Gathering",
+					"name": "调查：情报收集",
+					"type": "entries",
+					"entries": [
+						"当你向这个设施下达{@book 研究|XDMG|7|研究}命令时，你委托酒吧的调酒师从知晓接下来7天内你的堡垒10英里范围内所有重要事件的间谍那里收集信息。在这段时间内，这些间谍可以透露任何你熟悉的生物的位置，前提是该生物位于你的堡垒50英里范围内，且没有被魔法隐藏或被限制在一个DM认为超出间谍网络定位能力的地方。如果间谍得知目标的位置，他们还会得知该生物过去7天的位置。"
+					]
+				},
+				{
+					"ENG_name": "Pub Special",
+					"name": "酒馆特饮",
+					"type": "entries",
+					"entries": [
+						"酒吧有一种魔法饮料可供选择，选自以下选项：",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"ENG_name": "Bigby's Burden",
+									"name": "毕格比之重",
+									"type": "item",
+									"entry": "饮用一品脱这种饮料，将赋予你{@spell 变巨/缩小术|XPHB}法术的\"变大\"效果，持续时间为24小时（不允许进行豁免掷骰）"
+								},
+								{
+									"ENG_name": "Kiss of the Spider Queen",
+									"name": "蛛后之吻",
+									"type": "item",
+									"entry": "饮用一品脱这种饮料赋予你{@spell 蛛行术|XPHB}法术的效果，持续时间为24小时。"
+								},
+								{
+									"ENG_name": "Moonlight Serenade",
+									"name": "月光小夜曲",
+									"type": "item",
+									"entry": "饮用一品脱这种饮料可让你获得{@sense 黑暗视觉|XPHB}，范围60尺，持续24小时。如果你已经拥有黑暗视觉，其范围在相同时间内增加60尺。"
+								},
+								{
+									"ENG_name": "Positive Reinforcement",
+									"name": "正能量支援",
+									"type": "item",
+									"entry": "饮用一品脱这种饮料，使你在24小时内对坏死伤害具有抗性。"
+								},
+								{
+									"ENG_name": "Sterner Stuff",
+									"name": "坚强特饮",
+									"type": "item",
+									"entry": "在饮用一品脱这种饮料后的24小时内，你自动在避免或结束{@condition 恐慌|XPHB}状态的豁免检定上成功。"
+								}
+							]
+						},
+						"在堡垒回合开始时，你可以切换到其他选项之一。你的DM可能会创建新的选项。一品脱这种魔法饮料在倒出后24小时失去其魔力。"
+					]
+				},
+				{
+					"ENG_name": "Enlarging the Facility",
+					"name": "扩建设施",
+					"type": "entries",
+					"entries": [
+						"你可以通过花费2000金币将你的酒馆扩建为大型设施。如果你这样做，酒馆可以同时提供两种来自酒馆特饮列表的魔法饮料。一个大型酒馆会增加三名额外的雇员，总共四名。这些新雇员是服务员。你可以根据需要为他们分配名字和个性。"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Red Wizard Necropolis",
+			"name": "红法师墓园",
+			"source": "FRHoF",
+			"facilityType": "special",
+			"level": 5,
+			"prerequisite": [
+				{
+					"membership": [
+						"红袍法师"
+					],
+					"spellcastingFocus": true
+				}
+			],
+			"space": [
+				"宽敞"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"招募"
+			],
+			"entries": [
+				"红法师用不死生物仆从保卫他们的据点。一个红法师墓园最多可容纳八名据点守卫。",
+				{
+					"ENG_name": "Recruit: Undead Defenders",
+					"name": "招募：不死生物守卫",
+					"type": "entries",
+					"entries": [
+						"每当你对此设施下达招募动作时，最多四名不死生物据点守卫会被创造出来，并藏身于你的红法师墓园中的墓穴和埋葬室内。若此设施已满员，你便无法对其下达招募指令。",
+						"追踪你失去的不死生物据点防御者并从你的据点防御者名册中扣除它们。一个不死生物据点防御者被摧毁14天后会返回你的红袍法师墓园。如果设施被关闭或完全占据，不死生物据点防御者无法从被杀死状态返回。"
+					]
+				}
+			],
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Reliquary",
+			"name": "圣物库",
+			"source": "XDMG",
+			"page": 344,
+			"facilityType": "special",
+			"level": 13,
+			"prerequisite": [
+				{
+					"spellcastingFocus": [
+						"神圣",
+						"德鲁伊"
+					]
+				}
+			],
+			"space": [
+				"狭窄"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"收获"
+			],
+			"entries": [
+				"这个密室存放着神圣的物品。",
+				{
+					"ENG_name": "Reliquary Charm",
+					"name": "圣物护咒",
+					"type": "entries",
+					"entries": [
+						"在你的堡垒中度过一次长休后，你将获得一个魔法 {@reward 圣物护咒|XDMG|魅惑}（参见 {@book 超自然赠礼|XDMG|2|超自然赠礼} 中的 {@book 第三章|XDMG|2}），该护符持续7天或直到你使用它。该护符允许你无需消耗法术位或使用材料成分施放一次 {@spell 高等复原术|XPHB}。在你仍拥有此护符时，你无法再次获得它。"
+					]
+				},
+				{
+					"ENG_name": "Harvest: Talisman",
+					"name": "收获：护符",
+					"type": "entries",
+					"entries": [
+						"当你向这个设施下达 {@book 收获|XDMG|7|收获} 命令时，你委托它的雇工为你制作一个特制的护身符。这个护身符通常以护身符、刻有符文的盒子或小雕像的形式出现，但它可以是任何具有宗教意义的小型非魔法物品。这项工作需要7天时间，而且不花费金钱。你可以用这个护身符代替一个法术的材料成分，前提是这些成分的费用为1000金币或更少。如果该法术通常会消耗其材料成分，那么护身符不会被消耗。在护身符以这种方式使用之后，除非你将其归还至你的圣物库并使用另一个收获命令进行准备，否则它不能再被使用。"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Sacristy",
+			"name": "圣器室",
+			"source": "XDMG",
+			"page": 344,
+			"facilityType": "special",
+			"level": 9,
+			"prerequisite": [
+				{
+					"spellcastingFocus": [
+						"神圣",
+						"德鲁伊"
+					]
+				}
+			],
+			"space": [
+				"宽敞"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"制造"
+			],
+			"entries": [
+				"圣堂用作准备和存放神圣物品及宗教服饰的房间。",
+				{
+					"ENG_name": "Craft Options",
+					"name": "制造选项",
+					"type": "entries",
+					"entries": [
+						"当你向这个设施下达{@book 制造|XDMG|7|制造}指令时，选择以下选项之一：",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"ENG_name": "Craft:",
+									"name": "制造：",
+									"type": "item",
+									"entry": "圣水。你委托设施的雇员制作一瓶{@item 圣水|XPHB}。这项工作需要7天，不花钱。你可以在制作过程中花费金币来增加圣水的效力。每花费100金币，最多500金币，圣水造成的伤害会增加{@dice 1d8}。"
+								},
+								{
+									"ENG_name": "Craft:",
+									"name": "制造：",
+									"type": "item",
+									"entry": "魔法物品（圣物）。如果你的等级达到或高于9级，你可以委托此设施的雇员制造一件由你选择的普通或非普通魔法物品，该物品必须来自{@book 遗物|XDMG|6|遗物表}（选自{@book 第七章|XDMG|6}）。此设施拥有制造该物品所需的工具，而其雇员拥有该工具的熟练以及{@skill 奥秘|XPHB}技能的熟练。参考\"{@book 制作魔法物品|XDMG|6|制作魔法物品}\"（选自{@book 第七章|XDMG|6} ）一节来决定制造该物品所需的时间与金钱。如果该物品允许使用者用它施展任何法术，你必须亲自制造它（设施雇员可以协助你），并且在制造该物品期间，你每天都必须准备所有该物品可以施展的法术。"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ENG_name": "Spell Refreshment",
+					"name": "法术刷新",
+					"type": "entries",
+					"entries": [
+						"拥有圣所让你在堡垒中度过一个完整的短休息后，可以恢复一个已消耗的5级或更低等级的法术位。直到你完成一次长休息，否则你不能再次获得这个好处。"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Sanctuary",
+			"name": "庇护术",
+			"source": "XDMG",
+			"page": 345,
+			"facilityType": "special",
+			"level": 5,
+			"prerequisite": [
+				{
+					"spellcastingFocus": [
+						"神圣",
+						"德鲁伊"
+					]
+				}
+			],
+			"space": [
+				"宽敞"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"制造"
+			],
+			"entries": [
+				"这个设施内展示了你的宗教标志，包括一个安静的礼拜场所。",
+				{
+					"ENG_name": "Sanctuary Charm",
+					"name": "圣坛护咒",
+					"type": "entries",
+					"entries": [
+						"在你的堡垒中度过一次长休后，你获得一个魔法的{@reward 圣坛护咒|XDMG|魅惑}（见 {@book 超自然赠礼|XDMG|2|超自然赠礼} 在 {@book 第三章|XDMG|2}），持续时间为7天或直到你使用它。该护符允许你无需消耗spell位即可施放 {@spell 治愈真言|XPHB} 一次。如果你仍然拥有它，你不能再次获得这个护符。"
+					]
+				},
+				{
+					"ENG_name": "Craft: Sacred Focus",
+					"name": "制造：神圣法器",
+					"type": "entries",
+					"entries": [
+						"当你向这个设施下达{@book 制造|XDMG|7|制造}指令时，你委托该设施的雇员制作一个{@item 德鲁伊法器|XPHB}（{@item 木质法杖|XPHB}）或一个{@item 圣徽|XPHB}。这项工作需要7天时间，且不花费任何金钱。物品将保留在你的堡垒中，直到你来领取。"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Sanctum",
+			"name": "圣所",
+			"source": "XDMG",
+			"page": 346,
+			"facilityType": "special",
+			"level": 17,
+			"prerequisite": [
+				{
+					"spellcastingFocus": [
+						"神圣",
+						"德鲁伊"
+					]
+				}
+			],
+			"space": [
+				"宽敞"
+			],
+			"hirelings": [
+				{
+					"exact": 4
+				}
+			],
+			"orders": [
+				"增强"
+			],
+			"entries": [
+				"一个奥术书房是一个安静的研究场所，里面包含一张或多张书桌和书架。",
+				{
+					"ENG_name": "Sanctum Charm",
+					"name": "圣所护咒",
+					"type": "entries",
+					"entries": [
+						"在你的堡垒中度过一次长休后，你会获得一个魔法{@reward 圣所护咒|XDMG|魅惑}（参见\"{@book 超自然赠礼|XDMG|2|超自然赠礼}\"中的{@book 第三章|XDMG|2}），该护符持续7天或在被使用后失效。该护符允许你施放一次{@spell 医疗术|XPHB}且不消耗法术位。当你仍持有此护符时，无法再次获得它。"
+					]
+				},
+				{
+					"ENG_name": "Empower: Fortifying Rites",
+					"name": "增强：韧性仪式",
+					"type": "entries",
+					"entries": [
+						"当你向该设施发出{@book 增强|XDMG|7|增强}时，你将激励其雇佣人员执行每日仪式，这些仪式对你或你指定的另一个角色有益。受益者不需要在堡垒中参与仪式即可获得其益处。每当受益者完成一次长休时，他们将获得等同于你等级的{@variantrule 临时生命值|XPHB}。此效果持续7天。"
+					]
+				},
+				{
+					"ENG_name": "Sanctum Recall",
+					"name": "圣所回返",
+					"type": "entries",
+					"entries": [
+						"只要圣所存在，你就一直准备好{@spell 回返真言|XPHB}法术。当你施展{@spell 回返真言|XPHB}时，你可以使你的圣所成为该法术的目的地，而不是你之前指定的另一个地方。此外，一个由你选择的通过这个法术到达圣所的生物获得{@spell 医疗术|XPHB}法术的益处。"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Scriptorium",
+			"name": "抄写室",
+			"source": "XDMG",
+			"page": 346,
+			"facilityType": "special",
+			"level": 9,
+			"space": [
+				"宽敞"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"制造"
+			],
+			"entries": [
+				"一个书房包含书桌和写作用品。",
+				{
+					"ENG_name": "Craft Options",
+					"name": "制造选项",
+					"type": "entries",
+					"entries": [
+						"当你向这个设施下达{@book 制造|XDMG|7|制造}指令时，选择以下选项之一：",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"ENG_name": "Craft:",
+									"name": "制造：",
+									"type": "item",
+									"entry": "军备"
+								},
+								{
+									"ENG_name": "Craft:",
+									"name": "制造：",
+									"type": "item",
+									"entry": "法术卷轴。你委托设施的雇员抄写一个 {@item 法术卷轴|XDMG}，其中包含一个3级或更低等级的神职人员或巫师法术。该设施拥有必要的 {@item 书法工具|XPHB}，而且雇员满足抄写卷轴的所有先决条件。{@book 制作装备|XPHB|6|制作装备} 章节在 {@book 玩家手册|XPHB} 中规定了抄写卷轴所需的时间和卷轴的费用，你必须支付这些费用。"
+								},
+								{
+									"ENG_name": "Craft:",
+									"name": "制造：",
+									"type": "item",
+									"entry": "文书工作。你委托该设施的雇员制作多达五十份传单、小册子或其他活页纸产品。这项工作需要7天时间，每份花费你1金币。在不增加时间和金钱成本的情况下，该设施的雇员可以在你堡垒50英里范围内的一个或多个地点分发这些文件。"
+								}
+							]
+						}
+					]
+				}
+			],
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Smithy",
+			"name": "铁匠铺",
+			"source": "XDMG",
+			"page": 347,
+			"facilityType": "special",
+			"level": 5,
+			"space": [
+				"宽敞"
+			],
+			"hirelings": [
+				{
+					"exact": 2
+				}
+			],
+			"orders": [
+				"制造"
+			],
+			"entries": [
+				"这家铁匠铺包含一个锻造炉、一个铁砧和其他制作武器、盔甲及其他装备所需的工具。",
+				{
+					"ENG_name": "Craft Options",
+					"name": "制造选项",
+					"type": "entries",
+					"entries": [
+						"当你向这个设施下达{@book 制造|XDMG|7|制造}指令时，选择以下选项之一：",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"ENG_name": "Craft:",
+									"name": "制造：",
+									"type": "item",
+									"entry": "铁匠工具。雇工们可以使用{@item 铁匠工具|XPHB}按照{@book 玩家手册|XPHB}中的规则制作任何可制作的物品。"
+								},
+								{
+									"ENG_name": "Craft:",
+									"name": "制造：",
+									"type": "item",
+									"entry": "魔法物品（武器装备）。如果你达到9级或以上，你可以委托设施的雇工为你制作一件来自{@book 军备|XDMG|6|军备表}中的普通或非普通魔法物品，该物品由你从{@book 第七章|XDMG|6}中的表中选择。设施拥有制作该物品所需的工具，且雇工熟练使用该工具并精通{@skill 奥秘|XPHB}技能。请参阅{@book 第七章|XDMG|6}中的\"{@book 制作魔法物品|XDMG|6|制作魔法物品}\"部分，了解制作该物品所需的时间和金钱。如果该物品允许使用者从其施放任何法术，你必须亲自制作该物品（设施的雇工可以协助），并且在制作物品的每一天，你必须准备好所有这些法术。"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Stable",
+			"name": "马厩",
+			"source": "XDMG",
+			"page": 347,
+			"facilityType": "special",
+			"level": 9,
+			"space": [
+				"宽敞",
+				"庞大"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"贸易"
+			],
+			"entries": [
+				"堡垒可以拥有多个马厩。每当你为堡垒添加一个马厩时，它会附带一匹{@creature 乘用马|XMM}或一匹{@creature 骆驼|XMM}，以及两匹{@creature 矮种马|XMM|矮种马}或两匹{@creature 骡子|XMM|骡子}；关于这些生物的属性数据，请参阅{@book 玩家手册|XPHB}或{@book 怪物图鉴|XMM}。该设施足够容纳三只大型动物。两只中型生物占据的空间等同于一只大型生物。该设施的雇佣人员会负责照料这些生物。",
+				"当一只可以作为坐骑的野兽在此设施中度过至少 14 天后，所有与之相关的感知（{@skill 驯兽|XPHB}）检定获得优势。",
+				{
+					"ENG_name": "Trade: Animals",
+					"name": "贸易：动物",
+					"type": "entries",
+					"entries": [
+						"当你向这个设施下达{@book 贸易|XDMG|7|贸易}指令时，你委托该设施的雇员以正常价格购买或出售一匹或多匹马匹，并将你购买的马匹保留在你的马厩中。这项工作需要7天时间，DM决定可购买的动物种类\u2014\u2014最常见的是马、小马和骡子。{@table 当你达到13级时，这个利润增加到50%，而当你达到17级时，利润增加到100%。|XPHB|坐骑和其他动物}表在{@book 玩家手册|XPHB}中给出了各种坐骑的标准价格。你承担所有购买的总费用。",
+						"当你从你的仓库出售商品时，买家支付给你的价格比标准价格高出10%；当你达到9级时，利润增加到20%；当你达到13级时，利润增加到50%；当你达到17级时，利润增加到100%。"
+					]
+				},
+				{
+					"ENG_name": "Enlarging the Facility",
+					"name": "扩建设施",
+					"type": "entries",
+					"entries": [
+						"您可以花费2000金币将您的当你达到13级时，最大价值增加到5,000金镑。马厩扩建为大型设施"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Storage",
+			"name": "储藏室",
+			"source": "XDMG",
+			"page": 335,
+			"facilityType": "basic",
+			"space": [
+				"狭窄",
+				"宽敞",
+				"庞大"
+			],
+			"entries": [
+				"每个基础设施都配有非魔法的家具以及与该设施相配的装饰。"
+			]
+		},
+		{
+			"ENG_name": "Storehouse",
+			"name": "仓库",
+			"source": "XDMG",
+			"page": 347,
+			"facilityType": "special",
+			"level": 5,
+			"space": [
+				"宽敞"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"贸易"
+			],
+			"entries": [
+				"储藏室是一个阴凉、黑暗的空间，旨在存放来自{@book 贸易商品|XDMG|6|贸易商品}表中的贸易商品物品，这些表格位于{@book 第七章|XDMG|6}和{@book 第六章|XDMG|5}的{@book 玩家手册|XPHB}中。",
+				{
+					"ENG_name": "Trade: Goods",
+					"name": "贸易：货物",
+					"type": "entries",
+					"entries": [
+						"当你向此设施下达{@book 贸易|XDMG|7|贸易}命令时，其雇工将在接下来的7天里采购总价值不超过500 GP的非魔法物品并将其存放在仓库中，或者雇工利用这7天时间在仓库中出售货物。你承担所有采购的总成本，当你达到9级时，采购物品的最大价值增加到2,000 GP，当你达到13级时，增加到5,000 GP。",
+						"当你从仓库出售商品时，买家支付的价格比标准价格高出10%；当你达到9级时，这一利润增加到20%，达到13级时增加到50%，达到17级时增加到100%。"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Teleportation Circle",
+			"name": "传送法阵",
+			"source": "XDMG",
+			"page": 347,
+			"facilityType": "special",
+			"level": 9,
+			"space": [
+				"宽敞"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"招募"
+			],
+			"entries": [
+				"这个房间的地板上刻有一个由{@spell 传送法阵|XPHB}法术创造的永久传送法阵。",
+				{
+					"ENG_name": "Recruit: Spellcaster",
+					"name": "招募：施法者",
+					"type": "entries",
+					"entries": [
+						"每次你对这个设施下达{@book 招募|XDMG|7|招募}命令时，它的雇员会向一位友好的NPC施法者发出邀请。掷任意骰子。如果掷出的点数是奇数，受邀者拒绝邀请，你不会因为下达这个命令而获得任何好处。如果掷出的点数是偶数，受邀者接受邀请并通过你的传送门来到你的堡垒。",
+						"当你在你的要塞中时，你可以要求施法者施展一个4级或更低等级的巫师法术；如果你是17级或以上，该法术的最大等级增加到8级。假设施法者已经准备好这个法术。如果该法术有一个或多个需要花钱的材料成分，你必须在施法前支付这些费用。",
+						"施法者会停留14天，或者直到他们为你施放一个法术。如果堡垒受到攻击（参见本章末尾的\"{@book 据点事件|XDMG|7|据点事件}\"），施法者不会保卫你的堡垒，并会立即离开。"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Theater",
+			"name": "剧院",
+			"source": "XDMG",
+			"page": 348,
+			"facilityType": "special",
+			"level": 9,
+			"space": [
+				"庞大"
+			],
+			"hirelings": [
+				{
+					"exact": 4
+				}
+			],
+			"orders": [
+				"增强"
+			],
+			"entries": [
+				"剧院包含一个舞台，一个后台区域用来存放道具和布景，以及一个供小型观众就座的区域。",
+				{
+					"ENG_name": "Empower: Theatrical Event",
+					"name": "增强：剧场演出",
+					"type": "entries",
+					"entries": [
+						"当你对这座设施下达{@book 增强|XDMG|7|增强}指令时，其雇员们开始着手戏剧制作或音乐会。排练和其他准备工作需要14天，之后至少有7天的演出时间。演出可以无限期地继续进行，直到新的制作开始。",
+						"你或其他角色可以通过以下方式为制作贡献力量：",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"ENG_name": "Composer/Writer",
+									"name": "作曲家/编剧",
+									"type": "item",
+									"entry": "一个角色可以创作音乐或为一场尚未开始排练的音乐会或制作编写剧本。这项工作需要14天。"
+								},
+								{
+									"ENG_name": "Conductor/Director",
+									"name": "指挥家/导演",
+									"type": "item",
+									"entry": "一个角色如果在整个制作过程中都留在堡垒中，可以作为音乐会的指挥或制作的导演。"
+								},
+								{
+									"ENG_name": "Performer",
+									"name": "演艺者",
+									"type": "item",
+									"entry": "在排练期间一直待在堡垒中的角色，可以在一或多场表演中成为明星表演者；剧院的一名雇员可以作为额外表演的候补演员。"
+								}
+							]
+						},
+						"在排练期结束时，每个为音乐会或制作做出贡献的角色都可以进行一次 {@dc 15} 魅力（{@skill 表演|XPHB}）检定。如果成功的次数多于失败的次数，你以及其他为音乐会或制作做出贡献的角色每人获得一个戏剧骰子，一个 {@dice d6}。当你达到13级时，这个骰子变为 {@dice d8}，达到17级时变为 {@dice d10}。在排练结束后的任何时间点，角色可以消耗他们的戏剧骰子来掷骰并立即在掷 {@dice d20} 后将掷得的数值加到他们进行的其中一个 {@variantrule D20 检定|XPHB} 上。如果角色在获得另一个之前没有消耗他们的戏剧骰子，他们的第一个骰子就会丢失。"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Training Area",
+			"name": "训练场",
+			"source": "XDMG",
+			"page": 348,
+			"facilityType": "special",
+			"level": 9,
+			"space": [
+				"庞大"
+			],
+			"hirelings": [
+				{
+					"exact": 4
+				}
+			],
+			"orders": [
+				"增强"
+			],
+			"entries": [
+				"一个堡垒可以拥有多个训练区。训练区可能是一个开放的庭院、体育馆、音乐或舞蹈厅，或者是一个巧妙构建的陷阱和危险障碍物通道。它可能包含无生命目标（用于武器练习）、垫子和其他设备。设施中的一个雇员是专家级训练师；其他人则作为训练伙伴。",
+				"当一个训练区成为你的堡垒的一部分时，从{@book 专业教练|XDMG|7|专业教练}表格中选择一个训练师。在每个堡垒回合，你可以用表格中的另一个训练师替换该训练师。",
+				{
+					"type": "table",
+					"caption": "专业教练",
+					"colLabels": [
+						"教练类型",
+						"增强效应"
+					],
+					"colStyles": [
+						"col-2",
+						"col-10"
+					],
+					"rows": [
+						[
+							"战斗专家",
+							"当你受到一次使用{@variantrule 徒手打击|XPHB}或武器的攻击造成的伤害时，你可以采取一个反应来将这次伤害减少{@dice 1d4}。"
+						],
+						[
+							"技能专家",
+							"你获得以下任一技能的熟练：{@skill 特技|XPHB}, {@skill 运动|XPHB}, {@skill 表演|XPHB}, {@skill 巧手|XPHB}, 或 {@skill 隐匿|XPHB}。"
+						],
+						[
+							"工具专家",
+							"你获得一种自选工具的熟练。"
+						],
+						[
+							"徒手格斗专家",
+							"当你使用{@variantrule 徒手打击|XPHB}命中并造成伤害时，该攻击额外造成{@damage 1d4}点钝击伤害。"
+						],
+						[
+							"武器专家",
+							"选择一种简易或军用武器，例如{@item 矛|XPHB}或{@item 长弓|XPHB}。如果你不擅长使用该武器，你将获得其熟练项。如果你已经擅长使用该武器，你可以使用其精通属性。"
+						]
+					]
+				},
+				{
+					"ENG_name": "Empower: Training",
+					"name": "指令：增强",
+					"type": "entries",
+					"entries": [
+						"当你向这个设施下达{@book 增强|XDMG|7|增强}命令时，该设施的雇佣人员会进行为期7天的训练演习。任何在这里至少每天训练8小时的角色在训练期结束时都会获得一个好处。好处取决于设施中存在的教练，如专家教练表中所注。好处持续7天。"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Trophy Room",
+			"name": "陈列室",
+			"source": "XDMG",
+			"page": 349,
+			"facilityType": "special",
+			"level": 9,
+			"space": [
+				"宽敞"
+			],
+			"hirelings": [
+				{
+					"exact": 1
+				}
+			],
+			"orders": [
+				"研究"
+			],
+			"entries": [
+				"这个房间收藏了许多纪念品，例如来自旧战场的武器、被杀害生物的头颅、从地牢和废墟中拾取的小饰品，以及祖先传下来的战利品。",
+				{
+					"ENG_name": "Research Options",
+					"name": "调查选项",
+					"type": "entries",
+					"entries": [
+						"当你向这个设施下达{@book 研究|XDMG|7|研究}命令时，选择以下选项之一：",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"ENG_name": "Research:",
+									"name": "调查：",
+									"type": "item",
+									"entry": "传说。你委托设施的雇员研究一个你选择的话题。话题可以是一则传说、任何一种生物，或者一个著名的物品。话题不需要与房间内展示的物品直接相关，因为战利品提供了研究各种其他主题的线索。这项工作需要7天时间。当研究结束时，雇员获得了关于该话题的最多三个之前你不知道的准确信息，并在你们下次交谈时与你分享这些知识。由DM决定学到了哪些信息。"
+								},
+								{
+									"ENG_name": "Research:",
+									"name": "调查：",
+									"type": "item",
+									"entry": "饰品战利品。你委托设施的雇佣兵寻找可能对你有用的饰品。这项工作需要7天。当研究结束时，投掷任意骰子。如果投出的数字是奇数，雇佣兵没有找到任何有用的物品。如果投出的数字是偶数，雇佣兵会找到一件魔法物品。在{@book 法器\u2014普通|XDMG|6|法器\u2014普通}表中的{@book 第七章|XDMG|6}进行投掷以确定具体的物品。"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "War Room",
+			"name": "作战室",
+			"source": "XDMG",
+			"page": 349,
+			"facilityType": "special",
+			"level": 17,
+			"prerequisite": [
+				{
+					"otherSummary": {
+						"entry": "战斗风格特性或无甲防御特性",
+						"entrySummary": "战斗风格/无甲防御"
+					}
+				}
+			],
+			"space": [
+				"庞大"
+			],
+			"hirelings": [
+				{
+					"min": 2
+				}
+			],
+			"orders": [
+				"招募"
+			],
+			"entries": [
+				"作战室是您与忠诚的副官内圈协商计划军事行动的地方，每位副官都是一位经验丰富的 {@b 历战武者}（见 {@book 怪物图鉴|XMM}），其阵营与您的相匹配。您开始时有两个副官，但可以如下所述增加更多。如果您的堡垒缺乏设施来安置您的副官，他们将在最接近您堡垒的旅馆或定居点找到住宿。副官是雇佣兵，不是堡垒守卫；然而，如果您的堡垒遭到攻击（见本章结尾的 \"{@book 据点事件|XDMG|7|攻击}\"），每个住在您堡垒中的副官会使您掷骰子以确定在攻击中失去多少堡垒守卫的数量减少1。",
+				"作战室包含战争纪念品，还有一张大桌子，周围有足够你和你的副手们坐的椅子。",
+				{
+					"ENG_name": "Recruit Options",
+					"name": "招募选项",
+					"type": "entries",
+					"entries": [
+						"当你对这个设施下达{@book 招募|XDMG|7|招募}命令时，选择以下选项之一：",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"ENG_name": "Recruit:",
+									"name": "招募：",
+									"type": "item",
+									"entry": "中尉。你获得一名新的中尉。你在任何时候最多可以拥有十名中尉。根据需要给他们分配名字和个性。"
+								},
+								{
+									"ENG_name": "Recruit:",
+									"name": "招募：",
+									"type": "item",
+									"entry": "士兵。您委派一位或多位副官组建一支小型军队。每位副官可以在7天内为您的目标集结一百名{@creature 警卫|XMM|警卫们}（参见{@book 怪物图鉴|XMM}）。如果您希望他们骑乘{@creature 乘用马|XMM|乘用马}（参见{@book 怪物图鉴|XMM}），则数量减少至二十名。每天您需要花费1金币来供养军队中的每名守卫和每匹马。无论军队前往何处，必须由您或至少一位副官率领，否则军队将立即解散。如果军队一天没有得到供养，它也会解散。除此之外，军队将一直存在，直到被摧毁或您下令解散。在您当前的军队解散或被摧毁之前，您不能再次发布此招募命令。"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Workshop",
+			"name": "工坊",
+			"source": "XDMG",
+			"page": 349,
+			"facilityType": "special",
+			"level": 5,
+			"space": [
+				"宽敞",
+				"庞大"
+			],
+			"hirelings": [
+				{
+					"exact": 3,
+					"space": "宽敞"
+				},
+				{
+					"exact": 5,
+					"space": "庞大"
+				}
+			],
+			"orders": [
+				"制造"
+			],
+			"entries": [
+				"这个工坊是一个可以制作有用物品的创意空间。",
+				{
+					"ENG_name": "Artisan's Tools",
+					"name": "工匠工具",
+					"type": "entries",
+					"entries": [
+						"工坊配备了六种不同的工匠工具，从以下列表中选择：",
+						{
+							"type": "list",
+							"columns": 3,
+							"items": [
+								"{@item 木匠工具|XPHB}",
+								"{@item 鞋匠工具|XPHB}",
+								"{@item 玻璃匠工具|XPHB}",
+								"{@item 珠宝匠工具|XPHB}",
+								"{@item 皮匠工具|XPHB}",
+								"{@item 石匠工具|XPHB}",
+								"{@item 画家工具|XPHB|画家工具}",
+								"{@item 陶匠工具|XPHB}",
+								"{@item 修补工具|XPHB}",
+								"{@item 织布工具|XPHB}",
+								"{@item 木雕工具|XPHB}"
+							]
+						}
+					]
+				},
+				{
+					"ENG_name": "Craft Options",
+					"name": "制造选项",
+					"type": "entries",
+					"entries": [
+						"当你向这个设施下达{@book 制造|XDMG|7|制造}指令时，选择以下选项之一：",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"ENG_name": "Craft:",
+									"name": "制造：",
+									"type": "item",
+									"entry": "冒险装备。该设施的雇员会制作任何可以使用您在将工坊添加到堡垒时选择的工具制作的物品（见上文），遵循{@book 玩家手册|XPHB}中的规则。"
+								},
+								{
+									"ENG_name": "Craft:",
+									"name": "制造：",
+									"type": "item",
+									"entry": "魔法物品（工具）。如果你的等级是9级或以上，你可以委托该设施的雇员为你制作一个由你选择的普通或不常见的魔法物品，选自{@book 器具|XDMG|6|器具表}中的{@book 第七章|XDMG|6}。该设施拥有制作该物品所需的工具，而且雇员们也精通这些工具以及精通{@skill 奥秘|XPHB}技能。请参阅{@book 第七章|XDMG|6}中的\"{@book 制作魔法物品|XDMG|6|制作魔法物品}\"部分，了解制作该物品所需花费的时间和金钱。如果该物品允许其使用者从中施放任何法术，你必须自己制作该物品（设施的雇员可以协助），并且在制作该物品的每一天，你都必须准备好所有这些法术。"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ENG_name": "Source of Inspiration",
+					"name": "灵感之源",
+					"type": "entries",
+					"entries": [
+						"在你的工坊里度过一个完整的短休后，你获得 {@variantrule 英雄激励|XPHB}。在完成一个长休之前，你不能再次获得这个好处。"
+					]
+				},
+				{
+					"ENG_name": "Enlarging the Facility",
+					"name": "扩建设施",
+					"type": "entries",
+					"entries": [
+						"你委托设施的雇员制作一本空白书籍。这项工作需要7天，花费你10金币。这本书会留在你的堡垒中，直到你来领取。"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Zhentarim Travel Station",
+			"name": "散塔林会旅行站",
+			"source": "FRHoF",
+			"facilityType": "special",
+			"level": 5,
+			"prerequisite": [
+				{
+					"membership": [
+						"散塔林会"
+					]
+				}
+			],
+			"space": [
+				"庞大"
+			],
+			"hirelings": [
+				{
+					"exact": 2
+				}
+			],
+			"orders": [
+				"研究"
+			],
+			"entries": [
+				"散塔林会维持站点以促进安全而迅速的远距离旅行（参见{@book 城主指南|XDMG}的{@book 第二章|XDMG|1|旅行}）。你的旅行站点包括为四只大型生物提供的临时马厩设施；两只中型生物在那里占据与一只大型生物相同的空间。设施的雇工会照看这些生物。",
+				{
+					"ENG_name": "Long-Distance Travel Speed",
+					"name": "长距离旅行速度",
+					"type": "entries",
+					"entries": [
+						"在你的据点完成一次长休能让你为旅行做好更充分的准备；你队伍的最大旅行步调提升一级（从缓慢到正常或从正常到快速）。"
+					]
+				},
+				{
+					"ENG_name": "Research: Reconnaissance",
+					"name": "研究：侦察",
+					"type": "entries",
+					"entries": [
+						"当你向此设施下达研究指令时，你委托散塔林会旅行站的雇工收集有助于即将到来的旅途的信息。这项工作需要7天时间。在旅途持续期间，你在感知（{@skill 生存|XPHB}）检定上获得优势以进行觅食或导航。"
+					]
+				}
+			],
+			"hasFluffImages": true
+		}
+	]
+}

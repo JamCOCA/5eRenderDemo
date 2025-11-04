@@ -1,0 +1,769 @@
+{
+	"spellFluff": [
+		{
+			"ENG_name": "Animate Objects",
+			"name": "活化物件",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Animate Objects.webp"
+					},
+					"credit": "David Auden Nash"
+				}
+			]
+		},
+		{
+			"ENG_name": "Armor of Agathys",
+			"name": "黯冰狱铠",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Armor of Agathys.webp"
+					},
+					"credit": "Tuan Duong Chu"
+				}
+			]
+		},
+		{
+			"ENG_name": "Arms of Hadar",
+			"name": "哈达之臂",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Arms of Hadar.webp"
+					},
+					"credit": "Tuan Duong Chu"
+				}
+			]
+		},
+		{
+			"ENG_name": "Bigby's Hand",
+			"name": "毕格比之手",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Bigby's Hand.webp"
+					},
+					"credit": "Brian Valeza"
+				}
+			]
+		},
+		{
+			"ENG_name": "Chromatic Orb",
+			"name": "繁彩球",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Chromatic Orb.webp"
+					},
+					"credit": "Zuzanna Wužyk"
+				}
+			]
+		},
+		{
+			"ENG_name": "Cone of Cold",
+			"name": "寒冰锥",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Cone of Cold.webp"
+					},
+					"credit": "Randy Vargas"
+				}
+			]
+		},
+		{
+			"ENG_name": "Control Weather",
+			"name": "操控天气",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Control Weather.webp"
+					},
+					"credit": "Alexandre Honoré"
+				}
+			]
+		},
+		{
+			"ENG_name": "Daylight",
+			"name": "昼明术",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Daylight.webp"
+					},
+					"credit": "David Astruga"
+				}
+			]
+		},
+		{
+			"ENG_name": "Dispel Evil and Good",
+			"name": "反制善恶",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Dispel Evil and Good.webp"
+					},
+					"credit": "Javier Charro"
+				}
+			]
+		},
+		{
+			"ENG_name": "Divine Smite",
+			"name": "至圣斩",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Divine Smite.webp"
+					},
+					"credit": "Bryan Sola"
+				}
+			]
+		},
+		{
+			"ENG_name": "Druidcraft",
+			"name": "德鲁伊伎俩",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Druidcraft.webp"
+					},
+					"credit": "Olga Drebas"
+				}
+			]
+		},
+		{
+			"ENG_name": "Entangle",
+			"name": "纠缠术",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Entangle.webp"
+					},
+					"credit": "Brian Valeza"
+				}
+			]
+		},
+		{
+			"ENG_name": "Evard's Black Tentacles",
+			"name": "艾伐黑触手",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Evard's Black Tentacles.webp"
+					},
+					"credit": "Craig J Spearing"
+				}
+			]
+		},
+		{
+			"ENG_name": "Find Familiar",
+			"name": "寻获魔宠",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Find Familiar.webp"
+					},
+					"credit": "Brian Valeza"
+				}
+			]
+		},
+		{
+			"ENG_name": "Fireball",
+			"name": "火球术",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Fireball.webp"
+					},
+					"credit": "Yuhong Ding"
+				}
+			]
+		},
+		{
+			"ENG_name": "Gate",
+			"name": "异界之门",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Gate.webp"
+					},
+					"credit": "Michele Giorgi"
+				}
+			]
+		},
+		{
+			"ENG_name": "Guardian of Faith",
+			"name": "信仰守卫",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Guardian of Faith.webp"
+					},
+					"credit": "Rina Nordsol"
+				}
+			]
+		},
+		{
+			"ENG_name": "Heroes' Feast",
+			"name": "英雄宴",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Heroes' Feast.webp"
+					},
+					"credit": "Raluca Marinescu"
+				}
+			]
+		},
+		{
+			"ENG_name": "Hunger of Hadar",
+			"name": "哈达之欲",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Hunger of Hadar.webp"
+					},
+					"credit": "Joseph Weston"
+				}
+			]
+		},
+		{
+			"ENG_name": "Ice Knife",
+			"name": "冰刃",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Ice Knife.webp"
+					},
+					"credit": "Calder Moore"
+				}
+			]
+		},
+		{
+			"ENG_name": "Jallarzi's Storm of Radiance",
+			"name": "贾拉兹光辉风暴",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Jallarzi's Storm of Radiance.webp"
+					},
+					"credit": "Joseph Weston"
+				}
+			]
+		},
+		{
+			"ENG_name": "Lesser Restoration",
+			"name": "次级复原术",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Lesser Restoration.webp"
+					},
+					"credit": "Martin Mottet"
+				}
+			]
+		},
+		{
+			"ENG_name": "Mage Armor",
+			"name": "法师护甲",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Mage Armor.webp"
+					},
+					"credit": "Aaron J. Riley"
+				}
+			]
+		},
+		{
+			"ENG_name": "Magic Missile",
+			"name": "魔法飞弹",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Magic Missile.webp"
+					},
+					"credit": "Aaron J. Riley"
+				}
+			]
+		},
+		{
+			"ENG_name": "Melf's Acid Arrow",
+			"name": "马友夫强酸箭",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Melf's Acid Arrow.webp"
+					},
+					"credit": "Martin Mottet"
+				}
+			]
+		},
+		{
+			"ENG_name": "Mordenkainen's Magnificent Mansion",
+			"name": "魔邓肯豪宅术",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Mordenkainen's Magnificent Mansion.webp"
+					},
+					"credit": "Helge C. Balzer"
+				}
+			]
+		},
+		{
+			"ENG_name": "Phantom Steed",
+			"name": "魅影驹",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Phantom Steed.webp"
+					},
+					"credit": "Nikki Dawes"
+				}
+			]
+		},
+		{
+			"ENG_name": "Programmed Illusion",
+			"name": "预置幻影",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Programmed Illusion.webp"
+					},
+					"credit": "Justine Cruz"
+				}
+			]
+		},
+		{
+			"ENG_name": "Raise Dead",
+			"name": "死者复活",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Raise Dead.webp"
+					},
+					"credit": "Polar Engine"
+				}
+			]
+		},
+		{
+			"ENG_name": "Scrying",
+			"name": "探知术",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Scrying.webp"
+					},
+					"credit": "Gaboleps"
+				}
+			]
+		},
+		{
+			"ENG_name": "Shapechange",
+			"name": "形体变化",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Shapechange.webp"
+					},
+					"credit": "Michael Broussard"
+				}
+			]
+		},
+		{
+			"ENG_name": "Silent Image",
+			"name": "无声幻影",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Silent Image.webp"
+					},
+					"credit": "Calder Moore"
+				}
+			]
+		},
+		{
+			"ENG_name": "Speak with Animals",
+			"name": "动物交谈",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Speak with Animals.webp"
+					},
+					"credit": "Jesper Ejsing"
+				}
+			]
+		},
+		{
+			"ENG_name": "Spiritual Weapon",
+			"name": "灵体武器",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Spiritual Weapon.webp"
+					},
+					"credit": "Justine Cruz"
+				}
+			]
+		},
+		{
+			"ENG_name": "Summon Aberration",
+			"name": "异怪召唤术",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Summon Aberration.webp"
+					},
+					"credit": "Justine Cruz"
+				}
+			]
+		},
+		{
+			"ENG_name": "Summon Celestial",
+			"name": "天界召唤术",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Summon Celestial.webp"
+					},
+					"credit": "Eric Belisle"
+				}
+			]
+		},
+		{
+			"ENG_name": "Summon Construct",
+			"name": "构装召唤术",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Summon Construct.webp"
+					},
+					"credit": "Hector Ortiz"
+				}
+			]
+		},
+		{
+			"ENG_name": "Summon Dragon",
+			"name": "龙类召唤术",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Summon Dragon.webp"
+					},
+					"credit": "Polar Engine"
+				}
+			]
+		},
+		{
+			"ENG_name": "Summon Fey",
+			"name": "精类召唤术",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Summon Fey.webp"
+					},
+					"credit": "Joseph Weston"
+				}
+			]
+		},
+		{
+			"ENG_name": "Summon Fiend",
+			"name": "邪魔召唤术",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Summon Fiend.webp"
+					},
+					"credit": "Alexandre Honore"
+				}
+			]
+		},
+		{
+			"ENG_name": "Summon Undead",
+			"name": "亡灵召唤术",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Summon Undead.webp"
+					},
+					"credit": "Ustin Sweet"
+				}
+			]
+		},
+		{
+			"ENG_name": "Tasha's Bubbling Cauldron",
+			"name": "塔莎泡泡坩埚",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Tasha's Bubbling Cauldron.webp"
+					},
+					"credit": "Linda Lithen"
+				}
+			]
+		},
+		{
+			"ENG_name": "Tenser's Floating Disk",
+			"name": "谭森浮碟术",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Tenser's Floating Disk.webp"
+					},
+					"credit": "Ralph Horsley"
+				}
+			]
+		},
+		{
+			"ENG_name": "Transport via Plants",
+			"name": "木遁术",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Transport via Plants.webp"
+					},
+					"credit": "Rob Alexander"
+				}
+			]
+		},
+		{
+			"ENG_name": "Tree Stride",
+			"name": "树跃术",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Tree Stride.webp"
+					},
+					"credit": "Rob Alexander"
+				}
+			]
+		},
+		{
+			"ENG_name": "Vicious Mockery",
+			"name": "恶言相加",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Vicious Mockery.webp"
+					},
+					"credit": "Igor Grechanyi"
+				}
+			]
+		},
+		{
+			"ENG_name": "Vitriolic Sphere",
+			"name": "浓酸球",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Vitriolic Sphere.webp"
+					},
+					"credit": "Ignatius Budi"
+				}
+			]
+		},
+		{
+			"ENG_name": "Water Breathing",
+			"name": "水中呼吸",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Water Breathing.webp"
+					},
+					"credit": "Andrew Mar"
+				}
+			]
+		},
+		{
+			"ENG_name": "Water Walk",
+			"name": "水上行走",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Water Walk.webp"
+					},
+					"credit": "Andrew Mar"
+				}
+			]
+		},
+		{
+			"ENG_name": "Witch Bolt",
+			"name": "巫术箭",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Witch Bolt.webp"
+					},
+					"credit": "Helge C. Balzer"
+				}
+			]
+		},
+		{
+			"ENG_name": "Yolande's Regal Presence",
+			"name": "悠兰德王者威仪",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/XPHB/Yolande's Regal Presence.webp"
+					},
+					"credit": "April Prime"
+				}
+			]
+		}
+	]
+}

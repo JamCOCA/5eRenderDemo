@@ -1,0 +1,223 @@
+{
+	"monsterFluff": [
+		{
+			"ENG_name": "Aberrant Spirit",
+			"name": "异怪灵魄",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "bestiary/XPHB/Aberrant Spirit.webp"
+					},
+					"credit": "Justine Cruz"
+				}
+			]
+		},
+		{
+			"ENG_name": "Animated Object",
+			"name": "活化物件",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "bestiary/XPHB/Animated Object.webp"
+					},
+					"credit": "David Auden Nash"
+				}
+			]
+		},
+		{
+			"ENG_name": "Beast of the Land",
+			"name": "大地野兽",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "bestiary/XPHB/Beast of the Land.webp"
+					}
+				}
+			]
+		},
+		{
+			"ENG_name": "Beast of the Sea",
+			"name": "海洋野兽",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "bestiary/XPHB/Beast of the Sea.webp"
+					}
+				}
+			]
+		},
+		{
+			"ENG_name": "Beast of the Sky",
+			"name": "天空野兽",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "bestiary/XPHB/Beast of the Sky.webp"
+					}
+				}
+			]
+		},
+		{
+			"ENG_name": "Bestial Spirit",
+			"name": "野兽灵魄",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "bestiary/XPHB/Bestial Spirit.webp"
+					}
+				}
+			]
+		},
+		{
+			"ENG_name": "Celestial Spirit",
+			"name": "天界灵魄",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "bestiary/XPHB/Celestial Spirit.webp"
+					},
+					"credit": "Eric Belisle"
+				}
+			]
+		},
+		{
+			"ENG_name": "Construct Spirit",
+			"name": "构装灵魄",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "bestiary/XPHB/Construct Spirit.webp"
+					},
+					"credit": "Hector Ortiz"
+				}
+			]
+		},
+		{
+			"ENG_name": "Draconic Spirit",
+			"name": "龙类灵魄",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "bestiary/XPHB/Draconic Spirit.webp"
+					},
+					"credit": "Polar Engine"
+				}
+			]
+		},
+		{
+			"ENG_name": "Elemental Spirit",
+			"name": "元素灵魄",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "bestiary/XPHB/Elemental Spirit.webp"
+					}
+				}
+			]
+		},
+		{
+			"ENG_name": "Fey Spirit",
+			"name": "妖精灵魄",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "bestiary/XPHB/Fey Spirit.webp"
+					},
+					"credit": "Joseph Weston"
+				}
+			]
+		},
+		{
+			"ENG_name": "Fiendish Spirit",
+			"name": "邪魔灵魄",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "bestiary/XPHB/Fiendish Spirit.webp"
+					},
+					"credit": "Alexandre Honore"
+				}
+			]
+		},
+		{
+			"ENG_name": "Giant Insect",
+			"name": "巨虫术",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "bestiary/XPHB/Giant Insect.webp"
+					}
+				}
+			]
+		},
+		{
+			"ENG_name": "Otherworldly Steed",
+			"name": "异界坐骑",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "bestiary/XPHB/Otherworldly Steed.webp"
+					},
+					"credit": "Nikki Dawes"
+				}
+			]
+		},
+		{
+			"ENG_name": "Undead Spirit",
+			"name": "不死灵魄",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "bestiary/XPHB/Undead Spirit.webp"
+					},
+					"credit": "Ustin Sweet"
+				}
+			]
+		}
+	]
+}

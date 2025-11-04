@@ -1,0 +1,19 @@
+{
+	"spellFluff": [
+		{
+			"ENG_name": "Air Bubble",
+			"name": "空气泡泡",
+			"source": "AAG",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "spells/AAG/Air Bubble.webp"
+					},
+					"credit": "Nikki Dawes"
+				}
+			]
+		}
+	]
+}

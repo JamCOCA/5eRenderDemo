@@ -1,0 +1,8213 @@
+{
+	"monster": [
+		{
+			"ENG_name": "Adult Time Dragon",
+			"name": "成年时光龙",
+			"source": "MPP",
+			"page": 50,
+			"otherSources": [
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"H"
+			],
+			"type": "dragon",
+			"alignment": [
+				"N"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 19,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 250,
+				"formula": "20d12 + 120"
+			},
+			"speed": {
+				"walk": 40,
+				"climb": 40,
+				"fly": 80
+			},
+			"str": 25,
+			"dex": 14,
+			"con": 23,
+			"int": 23,
+			"wis": 16,
+			"cha": 20,
+			"save": {
+				"dex": "+8",
+				"con": "+12",
+				"wis": "+9",
+				"cha": "+11"
+			},
+			"skill": {
+				"arcana": "+12",
+				"history": "+18",
+				"perception": "+15",
+				"stealth": "+14"
+			},
+			"senses": [
+				"盲视 60 尺",
+				"黑暗视觉 120 尺"
+			],
+			"passive": 25,
+			"languages": [
+				"所有"
+			],
+			"cr": {
+				"cr": "18",
+				"lair": "19"
+			},
+			"trait": [
+				{
+					"ENG_name": "Legendary Resistance (3/Day)",
+					"name": "传奇抗性 (3/日)",
+					"entries": [
+						"龙豁免失败时，可以将其改为豁免成功。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"幽影龙发动三次撕裂攻击。"
+					]
+				},
+				{
+					"ENG_name": "Rend",
+					"name": "撕裂",
+					"entries": [
+						"{@atk mw} 命中{@hit 13}，触及范围 10 尺，单一目标。{@h}14 ({@damage 2d6 + 7}) 挥砍伤害加上 7 ({@damage 2d6}) 力场伤害。"
+					]
+				},
+				{
+					"ENG_name": "Time Breath {@recharge 5}",
+					"name": "时光吐息{@recharge 5}",
+					"entries": [
+						"龙在60英尺的锥形范围内呼出一波闪烁的光芒。该区域内未被携带或穿戴的非魔法物品和植被化为尘埃。该区域内的每个生物必须进行一次{@dc 20}体质豁免。若豁免失败，该生物受到36（{@damage 8d8}）点力场伤害，并因与时间流不同步而受到魔法削弱。当生物处于这种状态时，针对它的攻击检定具有优势，且它获得{@condition 中毒}状态。若豁免成功，该生物只受到一半伤害。被削弱的生物可以在每个回合结束时重复进行豁免，成功三次后该效果结束。"
+					]
+				}
+			],
+			"reactionHeader": [
+				"龙每轮可以进行多达三次反应，但每回合只能进行一次。"
+			],
+			"reaction": [
+				{
+					"ENG_name": "Reactive Rend",
+					"name": "反应撕裂",
+					"entries": [
+						"在使用传奇抗性之后，或作为被攻击检定命中的响应，龙进行一次撕裂攻击。"
+					]
+				},
+				{
+					"ENG_name": "Slow Time",
+					"name": "时光缓速",
+					"entries": [
+						"龙可以看到的生物在其回合结束后，龙会立即针对一个自身60尺范围内被其时间之息削弱的生物。在目标的削弱效果结束之前，其速度变为0，且其速度无法增加。"
+					]
+				},
+				{
+					"ENG_name": "Time Slip",
+					"name": "时轴穿梭",
+					"entries": [
+						"只要龙能看到攻击者，它就可以将受到的攻击伤害减半。然后龙可以立即传送，连同它穿戴或携带的任何装备，至多30尺到它能看到的未被占据的空间。"
+					]
+				}
+			],
+			"legendaryGroup": {
+				"ENG_name": "Time Dragon",
+				"name": "时光龙",
+				"source": "MPP"
+			},
+			"dragonAge": "成年",
+			"traitTags": [
+				"传奇抗性"
+			],
+			"senseTags": [
+				"B",
+				"SD"
+			],
+			"actionTags": [
+				"吐息武器",
+				"多重攻击"
+			],
+			"languageTags": [
+				"XX"
+			],
+			"damageTags": [
+				"O",
+				"S"
+			],
+			"miscTags": [
+				"AOE",
+				"MW",
+				"RCH"
+			],
+			"savingThrowForced": [
+				"体质"
+			],
+			"savingThrowForcedLegendary": [
+				"感知"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Ancient Time Dragon",
+			"name": "远古时光龙",
+			"source": "MPP",
+			"page": 48,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"G"
+			],
+			"type": "dragon",
+			"alignment": [
+				"N"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 22,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 536,
+				"formula": "29d20 + 232"
+			},
+			"speed": {
+				"walk": 40,
+				"climb": 40,
+				"fly": 80
+			},
+			"str": 28,
+			"dex": 14,
+			"con": 26,
+			"int": 27,
+			"wis": 18,
+			"cha": 23,
+			"save": {
+				"dex": "+10",
+				"con": "+16",
+				"wis": "+12",
+				"cha": "+14"
+			},
+			"skill": {
+				"arcana": "+16",
+				"history": "+24",
+				"perception": "+20",
+				"stealth": "+18"
+			},
+			"senses": [
+				"盲视 60 尺",
+				"黑暗视觉 120 尺"
+			],
+			"passive": 30,
+			"languages": [
+				"所有"
+			],
+			"cr": {
+				"cr": "26",
+				"lair": "27"
+			},
+			"trait": [
+				{
+					"ENG_name": "Cycle of Rebirth",
+					"name": "重生循环",
+					"entries": [
+						"如果龙死亡，它的灵魂会凝聚成一个钢铁般的蛋，并传送到一个随机的存在位面。这个蛋对所有伤害免疫，并在{@dice 1d100}年后孵化成时间龙幼龙。龙保留了它在前世获得的所有记忆和知识。"
+					]
+				},
+				{
+					"ENG_name": "Legendary Resistance (5/Day)",
+					"name": "传奇抗性（5/日）",
+					"entries": [
+						"龙豁免失败时，可以将其改为豁免成功。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"幽影龙发动三次撕裂攻击。"
+					]
+				},
+				{
+					"ENG_name": "Rend",
+					"name": "撕裂",
+					"entries": [
+						"{@atk mw} 命中{@hit 17}，触及范围 15 尺，单一目标。{@h}22 ({@damage 3d8 + 9}) 挥砍伤害加上 10 ({@damage 3d6}) 力场伤害。"
+					]
+				},
+				{
+					"ENG_name": "Time Breath {@recharge 5}",
+					"name": "时光吐息{@recharge 5}",
+					"entries": [
+						"龙吐出一道闪烁的光波，形成一个90尺的圆锥区域。该区域内的非魔法物体和植被，如果不是被穿戴或携带，将化为尘土。该区域内的每个生物都必须进行一次{@dc 24}体质豁免检定。若豁免失败，生物将受到52（{@damage 8d12}）力场伤害，并因与时间流脱同步而被魔法削弱。在生物处于这种状态时，对它的攻击检定具有优势，它将处于{@condition 中毒}状态，其他生物对其造成的伤害具有抗性。若豁免成功，生物只受到一半的伤害。被削弱的生物可以在每个回合结束时重复豁免检定，在连续成功三次后结束此效果。"
+					]
+				},
+				{
+					"ENG_name": "Time Gate (1/Day)",
+					"name": "时光之门（1/日）",
+					"entries": [
+						"巨龙在其双角之间的空间中或在其视线范围内30英尺内的一个未被占据的空间中召唤出一个直径20英尺的圆形传送门。传送门连接至任何存在位面上的一个精确位置，时间点可以是距离现在最多8,000年的过去或未来。传送门持续存在24小时，或直到巨龙的{@status 专注}结束（如同在{@status 专注||专注于}一个法术）。传送门在每个位面上都有一个正面和背面。只有通过传送门的正面才能进行穿越。任何通过传送门的生物或物品都会被传送到目的地，出现在离传送门最近的未被占据的空间中。神祇和其他位面统治者可以阻止巨龙在其面前或其领域内任何地方开启传送门。"
+					]
+				}
+			],
+			"reactionHeader": [
+				"龙每轮可以进行多达三次反应，但每回合只能进行一次。"
+			],
+			"reaction": [
+				{
+					"ENG_name": "Reactive Rend",
+					"name": "反应撕裂",
+					"entries": [
+						"在使用传奇抗性之后，或作为被攻击检定命中的响应，龙进行一次撕裂攻击。"
+					]
+				},
+				{
+					"ENG_name": "Slow Time",
+					"name": "时光缓速",
+					"entries": [
+						"在龙能看到的生物结束其回合后，龙会针对一个自身时间之息所削弱的、在90尺范围内能看到的生物。直到目标上的削弱效果结束，其速度变为0，且其速度无法增加。"
+					]
+				},
+				{
+					"ENG_name": "Time Slip",
+					"name": "时轴穿梭",
+					"entries": [
+						"如果龙能看到攻击者，它可以将受到的攻击伤害减半。然后，龙可以立即传送，连同它所穿戴或携带的任何装备，最多60尺到它能看到的未被占据的空间。"
+					]
+				}
+			],
+			"legendaryGroup": {
+				"ENG_name": "Time Dragon",
+				"name": "时光龙",
+				"source": "MPP"
+			},
+			"dragonAge": "远古",
+			"traitTags": [
+				"传奇抗性"
+			],
+			"senseTags": [
+				"B",
+				"SD"
+			],
+			"actionTags": [
+				"吐息武器",
+				"多重攻击"
+			],
+			"languageTags": [
+				"XX"
+			],
+			"damageTags": [
+				"O",
+				"S"
+			],
+			"miscTags": [
+				"AOE",
+				"MW",
+				"RCH"
+			],
+			"savingThrowForced": [
+				"体质"
+			],
+			"savingThrowForcedLegendary": [
+				"感知"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Athar Null",
+			"name": "神明非神会·抹消密使",
+			"source": "MPP",
+			"page": 53,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"S",
+				"M"
+			],
+			"type": "humanoid",
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				{
+					"ac": 14,
+					"from": [
+						"{@item 皮甲|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 84,
+				"formula": "13d8 + 26"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 12,
+			"dex": 16,
+			"con": 14,
+			"int": 15,
+			"wis": 14,
+			"cha": 10,
+			"save": {
+				"dex": "+6",
+				"wis": "+5"
+			},
+			"skill": {
+				"investigation": "+8",
+				"perception": "+5",
+				"stealth": "+6"
+			},
+			"passive": 15,
+			"languages": [
+				"通用语加上另外两种语言"
+			],
+			"cr": "5",
+			"trait": [
+				{
+					"ENG_name": "Avoidance",
+					"name": "豁免闪避",
+					"entries": [
+						"如果虚无受到允许它通过豁免检定来减少一半伤害的效果影响，它在成功进行豁免检定时实际上不受到伤害，而在失败时则受到一半的伤害。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"虚无体进行两次力量匕首攻击。"
+					]
+				},
+				{
+					"ENG_name": "Force Dagger",
+					"name": "力场匕首",
+					"entries": [
+						"{@atk mw,rw} {@hit 6} 命中，触及 5 尺或射程 20/60 尺，单一目标。{@h}5 ({@damage 1d4 + 3}) 穿刺伤害加 13 ({@damage 3d8}) 力场伤害。{@hom}匕首在远程攻击后立即魔法般地返回使用者手中。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Defier's Whim",
+					"name": "反抗者之愿",
+					"entries": [
+						"虚无体采取冲刺、脱离战斗或使用物品的动作。"
+					]
+				}
+			],
+			"reaction": [
+				{
+					"ENG_name": "Nullify Spell (3/Day)",
+					"name": "抹消法术（3/日）",
+					"entries": [
+						"空无生物念出一个魔法反制词来打断它能看到的正在施展法术的生物。若该法术为3环或更低，则法术失败且不产生效果。若该法术为4环或更高，空无生物需进行一次智力检定（{@dc 10} + 法术环数）。检定成功时，法术失败且不产生效果。"
+					]
+				}
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C",
+				"X"
+			],
+			"damageTags": [
+				"O",
+				"P"
+			],
+			"miscTags": [
+				"MLW",
+				"MW",
+				"RW",
+				"THW"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Aurumach Rilmani",
+			"name": "黄金卿",
+			"source": "MPP",
+			"page": 43,
+			"size": [
+				"L"
+			],
+			"type": "celestial",
+			"alignment": [
+				"N"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 18,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 285,
+				"formula": "30d10 + 120"
+			},
+			"speed": {
+				"walk": 0,
+				"fly": {
+					"number": 40,
+					"condition": "(悬浮)"
+				},
+				"canHover": true
+			},
+			"str": 20,
+			"dex": 21,
+			"con": 18,
+			"int": 21,
+			"wis": 18,
+			"cha": 16,
+			"save": {
+				"dex": "+11",
+				"int": "+11"
+			},
+			"skill": {
+				"arcana": "+11",
+				"history": "+11",
+				"perception": "+10"
+			},
+			"senses": [
+				"真实视觉 120 尺"
+			],
+			"passive": 20,
+			"resist": [
+				"心灵",
+				{
+					"resist": [
+						"钝击",
+						"穿刺",
+						"斩击"
+					],
+					"note": "来自非魔法攻击",
+					"cond": true
+				}
+			],
+			"languages": [
+				"所有",
+				"心灵感应 120 尺"
+			],
+			"cr": "17",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"奥鲁马克施放以下任意一个法术，无需材料组件，使用智力作为施法能力（法术豁免{@dc 19}）："
+					],
+					"will": [
+						"{@spell 侦测魔法}",
+						"{@spell 侦测思想}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 飞行术}",
+							"{@spell 指使术}（作为动作）",
+							"{@spell 缓慢术}",
+							"{@spell 暗示术}"
+						]
+					},
+					"ability": "int",
+					"displayAs": "action"
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"金甲虫进行三次显化刀刃或闪耀射线攻击。"
+					]
+				},
+				{
+					"ENG_name": "Manifested Blade",
+					"name": "显现剑刃",
+					"entries": [
+						"{@atk mw} 命中{@hit 11}，触及范围10尺，单一目标。{@h}23点（{@damage 4d8 + 5}）力场伤害。"
+					]
+				},
+				{
+					"ENG_name": "Gleaming Ray",
+					"name": "光辉射线",
+					"entries": [
+						"{@atk rs} 命中{@hit 11}，射程：120尺，单一目标。{@h}24 ({@damage 3d12 + 5}) 力场伤害。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Aura of Blades",
+					"name": "刀刃光环",
+					"entries": [
+						"奥鲁马克在自身周围显化出一圈金色的灵体刀锋光环。当此光环显化时，每个在其10英尺范围内开始回合的生物都必须进行一次{@dc 19}敏捷豁免，豁免失败会受到16（{@damage 3d10})的力场伤害，成功则只承受一半伤害。光环在1分钟后消失，当奥鲁马克处于{@condition 失能}状态或死亡时，或当奥鲁马克使用一个附加动作来结束它时，光环也会消失。"
+					]
+				},
+				{
+					"ENG_name": "Invoke Weakness {@recharge 5}",
+					"name": "唤起弱点 {@recharge 5}",
+					"entries": [
+						"金魔像试图使用其魔法削弱其自身120尺范围内能看到的生物的防御。目标必须成功进行一次{@dc 19}感知豁免，否则在金魔像下一回合结束前被诅咒。下一次金魔像用显灵之刃或闪耀射线攻击被诅咒的目标时，目标将额外受到27点（{@damage 6d8}）力场伤害。"
+					]
+				}
+			],
+			"senseTags": [
+				"U"
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"TP",
+				"XX"
+			],
+			"damageTags": [
+				"O"
+			],
+			"damageTagsSpell": [
+				"Y"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"CUR",
+				"MW",
+				"RCH"
+			],
+			"conditionInflictSpell": [
+				"魅惑"
+			],
+			"savingThrowForced": [
+				"敏捷",
+				"感知"
+			],
+			"savingThrowForcedSpell": [
+				"感知"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Avoral Guardinal",
+			"name": "鹏羽天",
+			"source": "MPP",
+			"page": 32,
+			"otherSources": [
+				{
+					"source": "SatO"
+				}
+			],
+			"size": [
+				"M"
+			],
+			"type": "celestial",
+			"alignment": [
+				"N",
+				"G"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 16,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 172,
+				"formula": "23d8 + 69"
+			},
+			"speed": {
+				"walk": 30,
+				"fly": 50
+			},
+			"str": 16,
+			"dex": 19,
+			"con": 17,
+			"int": 16,
+			"wis": 16,
+			"cha": 18,
+			"save": {
+				"dex": "+8",
+				"cha": "+8"
+			},
+			"skill": {
+				"perception": "+11",
+				"religion": "+7"
+			},
+			"senses": [
+				"黑暗视觉 120 尺"
+			],
+			"passive": 21,
+			"resist": [
+				"光耀"
+			],
+			"conditionImmune": [
+				"恐慌"
+			],
+			"languages": [
+				"天界生物",
+				"通用语"
+			],
+			"cr": "9",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"阿沃尔施展以下法术之一，无需材料组件，并使用魅力作为施法能力（法术豁免{@dc 16}）："
+					],
+					"daily": {
+						"1e": [
+							"{@spell 命令术}",
+							"{@spell 定身类人}"
+						]
+					},
+					"ability": "cha",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Dive Attack",
+					"name": "俯冲攻击",
+					"entries": [
+						"如果阿瓦尔在飞行，并且至少直线下潜30尺朝一个中等大小或更小的生物俯冲，并且在其5尺内结束，那个生物必须成功进行一次{@dc 15}力量豁免检定，否则将受到14（{@damage 4d6}）点穿刺伤害并处于{@condition 倒地}状态。"
+					]
+				},
+				{
+					"ENG_name": "Flyby",
+					"name": "飞掠",
+					"entries": [
+						"当阿沃尔从敌人的攻击范围内飞出时，不会引起借机攻击。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"阿沃拉进行两次爪击攻击。它可以将一次攻击替换为施法。"
+					]
+				},
+				{
+					"ENG_name": "Talon",
+					"name": "禽爪",
+					"entries": [
+						"{@atk mw} 命中{@hit 8}，触及范围5尺，单一目标。{@h}11点（{@damage 2d6 + 4}）点穿刺伤害加上13点（{@damage 2d12}）光耀伤害。"
+					]
+				}
+			],
+			"traitTags": [
+				"飞掠"
+			],
+			"senseTags": [
+				"SD"
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C",
+				"CE"
+			],
+			"damageTags": [
+				"P",
+				"R"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"conditionInflictSpell": [
+				"麻痹",
+				"倒地"
+			],
+			"savingThrowForced": [
+				"力量"
+			],
+			"savingThrowForcedSpell": [
+				"感知"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Baernaloth",
+			"name": "贝纳罗斯魔",
+			"source": "MPP",
+			"page": 20,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"L"
+			],
+			"type": {
+				"type": "fiend",
+				"tags": [
+					"yugoloth"
+				]
+			},
+			"alignment": [
+				"N",
+				"E"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 17,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 256,
+				"formula": "27d10 + 108"
+			},
+			"speed": {
+				"walk": 40
+			},
+			"str": 19,
+			"dex": 14,
+			"con": 18,
+			"int": 22,
+			"wis": 16,
+			"cha": 21,
+			"save": {
+				"con": "+10",
+				"wis": "+9"
+			},
+			"skill": {
+				"arcana": "+12",
+				"insight": "+9",
+				"perception": "+9"
+			},
+			"senses": [
+				"真实视觉 120 尺"
+			],
+			"passive": 19,
+			"resist": [
+				"冷冻",
+				"火焰",
+				"闪电",
+				"黯蚀",
+				"心灵",
+				{
+					"resist": [
+						"钝击",
+						"穿刺",
+						"斩击"
+					],
+					"note": "来自非魔法攻击",
+					"cond": true
+				}
+			],
+			"immune": [
+				"强酸",
+				"毒素"
+			],
+			"conditionImmune": [
+				"魅惑",
+				"恐慌",
+				"中毒"
+			],
+			"languages": [
+				"所有",
+				"心灵感应 120 尺"
+			],
+			"cr": "17",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"巴恩罗斯施展以下法术之一，无需材料组件，并使用智力作为施法能力（法术豁免{@dc 20}）："
+					],
+					"will": [
+						"{@spell 侦测思想}",
+						"{@spell 魅影之力}",
+						"{@spell 暗示术}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 死云术}",
+							"{@spell 异界传送}（仅自身）",
+							"{@spell 探知术}（作为动作）"
+						]
+					},
+					"ability": "int",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Legendary Resistance (4/Day)",
+					"name": "传奇抗性（4/天）",
+					"entries": [
+						"如果巴恩洛斯未能通过豁免检定，它可以选择成功。"
+					]
+				},
+				{
+					"ENG_name": "Magic Resistance",
+					"name": "魔法抗性",
+					"entries": [
+						"巴恩罗斯对法术和其他魔法效果的豁免检定具有优势。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"巴恩罗斯进行一次痛苦之咬攻击和一次爪击攻击。它还可以使用传送。"
+					]
+				},
+				{
+					"ENG_name": "Anguishing Bite",
+					"name": "痛苦啃咬",
+					"entries": [
+						"{@atk mw} 命中{@hit 10}，触及范围5尺，单一目标。{@h}9点（{@damage 1d10 + 4}）点穿刺伤害加上10点（{@damage 3d6}）心灵伤害。如果目标是一个生物，直到巴恩罗思的下一回合开始之前，它不能恢复生命值。"
+					]
+				},
+				{
+					"ENG_name": "Claw",
+					"name": "爪击",
+					"entries": [
+						"{@atk mw} 命中{@hit 10}，触及：10尺，单一目标。{@h}11（{@damage 2d6 + 4}）挥砍伤害加上17（{@damage 5d6}）黯蚀伤害。"
+					]
+				},
+				{
+					"ENG_name": "Miasma of Discord {@recharge 5}",
+					"name": "不谐瘴气{@recharge 5}",
+					"entries": [
+						"巴恩罗斯呼出灰色的蒸汽，这些蒸汽在它能看到的120尺内的某点凝聚。蒸汽填满以该点为中心的20尺半径球体，然后消失。该区域内的每个非尤戈罗斯生物必须进行一次{@dc 19}感知豁免检定。豁免失败的生物会受到35 ({@damage 10d6}) 心灵伤害，并在下一个回合结束前处于{@condition 魅惑}状态。以这种方式{@condition 魅惑}的生物将其盟友视为敌人，其身体和装备的颜色变为灰色。成功通过豁免的生物只受到一半的伤害。"
+					]
+				},
+				{
+					"ENG_name": "Summon Yugoloth (1/Day)",
+					"name": "召唤尤格罗斯魔 (1/日)",
+					"entries": [
+						"巴恩洛斯有50%的几率召唤其选择的{@dice 1d4}个麦泽罗斯魔、1个奥法罗斯魔或1个巴恩洛斯（麦泽罗斯魔和奥法罗斯魔出现在《怪物手册》中）。召唤的尤格罗斯出现在巴恩洛斯60尺范围内的未被占据的空间内，作为巴恩洛斯的盟友行动，并且不能召唤其他尤格罗斯。它将持续存在1分钟，直到它或巴恩洛斯死亡，或者直到巴恩洛斯作为动作将其解散。"
+					]
+				},
+				{
+					"ENG_name": "Teleport",
+					"name": "传送术",
+					"entries": [
+						"巴恩罗斯可以传送，连同它所穿戴或携带的任何装备，最多120尺到它能看到的未被占据的空间。"
+					]
+				}
+			],
+			"reactionHeader": [
+				"巴恩罗思每轮最多可以进行三次反应，但每回合只能进行一次。"
+			],
+			"reaction": [
+				{
+					"ENG_name": "Afflict Despair",
+					"name": "诱发绝望",
+					"entries": [
+						"当巴恩拉斯在60尺范围内能看到的生物进行攻击检定或成功进行豁免检定时，巴恩拉斯迫使该生物重新掷骰{@dice d20}并使用新结果。"
+					]
+				},
+				{
+					"ENG_name": "Inescapable Pain",
+					"name": "绝对痛苦",
+					"entries": [
+						"当巴恩罗思受到另一生物的伤害时，那个生物必须进行一次{@dc 19}体质豁免，失败则受到14点（{@damage 4d6}）黯蚀伤害，成功则受到一半的伤害。"
+					]
+				}
+			],
+			"legendaryGroup": {
+				"ENG_name": "Baernaloth",
+				"name": "贝纳罗斯魔",
+				"source": "MPP"
+			},
+			"traitTags": [
+				"传奇抗性",
+				"魔法抗性"
+			],
+			"senseTags": [
+				"U"
+			],
+			"actionTags": [
+				"多重攻击",
+				"传送术"
+			],
+			"languageTags": [
+				"TP",
+				"XX"
+			],
+			"damageTags": [
+				"N",
+				"P",
+				"S",
+				"Y"
+			],
+			"damageTagsSpell": [
+				"I",
+				"Y"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"AOE",
+				"MW",
+				"RCH"
+			],
+			"conditionInflict": [
+				"魅惑"
+			],
+			"savingThrowForced": [
+				"体质",
+				"感知"
+			],
+			"savingThrowForcedLegendary": [
+				"体质"
+			],
+			"savingThrowForcedSpell": [
+				"魅力",
+				"体质",
+				"智力",
+				"感知"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Bariaur Wanderer",
+			"name": "人羊漂泊者",
+			"source": "MPP",
+			"page": 21,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"M"
+			],
+			"type": "celestial",
+			"alignment": [
+				"C",
+				"G"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 14,
+					"from": [
+						"{@item 镶钉皮甲|PHB|镶钉皮甲}"
+					]
+				}
+			],
+			"hp": {
+				"average": 71,
+				"formula": "11d8 + 22"
+			},
+			"speed": {
+				"walk": 40
+			},
+			"str": 18,
+			"dex": 14,
+			"con": 15,
+			"int": 11,
+			"wis": 15,
+			"cha": 10,
+			"save": {
+				"str": "+6",
+				"dex": "+4"
+			},
+			"skill": {
+				"athletics": "+6",
+				"perception": "+4",
+				"stealth": "+4",
+				"survival": "+6"
+			},
+			"senses": [
+				"黑暗视觉 60 尺"
+			],
+			"passive": 14,
+			"languages": [
+				"天界生物",
+				"通用语"
+			],
+			"cr": "3",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"巴里亚乌施放以下法术之一，不需要材料成分，使用感知作为施法能力："
+					],
+					"will": [
+						"{@spell 舞光术}",
+						"{@spell 德鲁伊伎俩}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 神莓术}",
+							"{@spell 行动无踪}",
+							"{@spell 巧言术}"
+						]
+					},
+					"ability": "wis",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Portal Sense",
+					"name": "传送门感知",
+					"entries": [
+						"巴里亚兽能感知到自身周围30尺内的传送门，包括未激活的传送门，并且本能地知道每一个传送门的目的地。只要它们在同一位面上，巴里亚兽知道到它最后使用过的传送门的距离和方向。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"巴里亚乌进行两次带刺标枪或短弓攻击。"
+					]
+				},
+				{
+					"ENG_name": "Barbed Javelin",
+					"name": "棘刺标枪",
+					"entries": [
+						"{@atk mw,rw} 命中{@hit 6}，触及5尺或30/120尺，单一目标。{@h}9（{@damage 1d10 + 4}）点穿刺伤害。如果目标是一个生物，其速度在巴里亚乌下一个回合开始前减少10尺。"
+					]
+				},
+				{
+					"ENG_name": "Ram",
+					"name": "冲撞",
+					"entries": [
+						"{@atk mw} {@hit 6} 命中，射程 5 尺，一个目标。{@h}8（{@damage 1d8 + 4}）钝击伤害。如果巴拉尔在命中前径直朝目标移动了至少 20 尺，则目标额外受到 10（{@damage 3d6}）钝击伤害，并且目标必须成功通过一次 {@dc 14} 力量豁免，否则将获得 {@condition 倒地} 状态。"
+					]
+				},
+				{
+					"ENG_name": "Shortbow",
+					"name": "短弓",
+					"entries": [
+						"{@atk rw} 命中{@hit 4}，射程 80/320 尺，单一目标。{@h}5 ({@damage 1d6 + 2}) 点穿刺伤害，如果目标的生命值没有全满，额外造成 4 ({@damage 1d8}) 点穿刺伤害。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Mighty Leap",
+					"name": "大步飞跃",
+					"entries": [
+						"巴里亚乌可以跳到其步行速度的距离。"
+					]
+				}
+			],
+			"attachedItems": [
+				"短弓|PHB"
+			],
+			"senseTags": [
+				"D"
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C",
+				"CE"
+			],
+			"damageTags": [
+				"B",
+				"P"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"MLW",
+				"MW",
+				"RW",
+				"THW"
+			],
+			"conditionInflict": [
+				"倒地"
+			],
+			"savingThrowForced": [
+				"力量"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Bleak Cabal Void Soother",
+			"name": "无望党·虚无医师",
+			"source": "MPP",
+			"page": 54,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"S",
+				"M"
+			],
+			"type": "humanoid",
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				{
+					"ac": 16,
+					"from": [
+						"{@item 胸甲|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 55,
+				"formula": "10d8 + 10"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 16,
+			"dex": 14,
+			"con": 12,
+			"int": 12,
+			"wis": 15,
+			"cha": 10,
+			"save": {
+				"con": "+3",
+				"wis": "+4"
+			},
+			"skill": {
+				"medicine": "+4"
+			},
+			"passive": 12,
+			"languages": [
+				"通用语加上一种额外语言"
+			],
+			"cr": "3",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"虚空安抚者施放以下法术之一，使用感知作为施法能力（法术豁免{@dc 12}）："
+					],
+					"will": [
+						"{@spell 神导术}",
+						"{@spell 光亮术}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 安定心神}",
+							"{@spell 次级复原术}",
+							"{@spell 移除诅咒}",
+							"{@spell 防护能量伤害}"
+						]
+					},
+					"ability": "wis",
+					"displayAs": "action"
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"虚空安抚者进行两次钉头锤或虚空弹攻击。"
+					]
+				},
+				{
+					"ENG_name": "Mace",
+					"name": "硬头锤",
+					"entries": [
+						"{@atk mw} 命中{@hit 5}，触及：5尺，单一目标。{@h}6 ({@damage 1d6 + 3}) 钝击伤害加上3 ({@damage 1d6}) 力场伤害。"
+					]
+				},
+				{
+					"ENG_name": "Void Bolt",
+					"name": "虚空之矢",
+					"entries": [
+						"{@atk rs} 命中{@hit 4}，射程90尺，单一目标。{@h}9（{@damage 2d8}）力场伤害。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Soothing Word (3/Day)",
+					"name": "安抚之词（每日3次）",
+					"entries": [
+						"虚空安抚者说出一个具有魔力的仁慈之词，治愈其自身60尺范围内能看到的一个生物。目标恢复4点（{@dice 1d4 + 2}）生命值。"
+					]
+				}
+			],
+			"attachedItems": [
+				"硬头锤|PHB"
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"B",
+				"O"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"MLW",
+				"MW"
+			],
+			"savingThrowForcedSpell": [
+				"魅力",
+				"敏捷"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Cranium Rat Squeaker",
+			"name": "吱语颅鼠",
+			"source": "MPP",
+			"page": 22,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"T"
+			],
+			"type": "aberration",
+			"alignment": [
+				"U"
+			],
+			"ac": [
+				12
+			],
+			"hp": {
+				"average": 2,
+				"formula": "1d4"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 2,
+			"dex": 14,
+			"con": 10,
+			"int": 4,
+			"wis": 11,
+			"cha": 8,
+			"senses": [
+				"黑暗视觉 30 尺"
+			],
+			"passive": 10,
+			"languages": [
+				"心灵感应 30 尺（仅情绪）"
+			],
+			"cr": "0",
+			"trait": [
+				{
+					"ENG_name": "Shared Telepathy",
+					"name": "共享传心",
+					"entries": [
+						"任何触摸到颅骨鼠的生物，如果鼠允许，都可以使用鼠的心灵感应。如果生物知道任何语言，生物可以使用心灵感应来交流词语和情感。"
+					]
+				},
+				{
+					"ENG_name": "Telepathic Shroud",
+					"name": "读心屏障",
+					"entries": [
+						"颅鼠对任何感知其情感或读取其思维的效果免疫，以及对占卜法术也免疫。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Bite",
+					"name": "啃咬",
+					"entries": [
+						"{@atk mw} 命中{@hit 4}，触及5尺，单一目标。{@h}造成1点穿刺伤害。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Illumination",
+					"name": "照明",
+					"entries": [
+						"颅鼠从其暴露的大脑发出微弱的光芒，照亮5尺半径的范围，或者熄灭这光芒。"
+					]
+				}
+			],
+			"senseTags": [
+				"D"
+			],
+			"languageTags": [
+				"TP"
+			],
+			"damageTags": [
+				"P"
+			],
+			"miscTags": [
+				"AOE",
+				"MW"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Cranium Rat Squeaker Swarm",
+			"name": "吱语颅鼠集群",
+			"source": "MPP",
+			"page": 22,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "aberration",
+				"swarmSize": "T"
+			},
+			"alignment": [
+				"N"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				12
+			],
+			"hp": {
+				"average": 76,
+				"formula": "17d8"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 9,
+			"dex": 14,
+			"con": 10,
+			"int": 15,
+			"wis": 11,
+			"cha": 14,
+			"senses": [
+				"黑暗视觉 30 尺"
+			],
+			"passive": 10,
+			"resist": [
+				"钝击",
+				"穿刺",
+				"斩击"
+			],
+			"conditionImmune": [
+				"魅惑",
+				"恐慌",
+				"受擒",
+				"麻痹",
+				"石化",
+				"倒地",
+				"束缚",
+				"震慑"
+			],
+			"languages": [
+				"心灵感应 30 尺"
+			],
+			"cr": "5",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting (Psionics)",
+					"name": "施法（灵能）",
+					"type": "spellcasting",
+					"headerEntries": [
+						"这个群体施展以下法术之一，无需法术材料，并使用智力作为施法能力（法术豁免{@dc 13}）："
+					],
+					"will": [
+						"{@spell 命令术} *",
+						"{@spell 侦测思想} *",
+						"{@spell 短讯术} *"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 困惑术} *",
+							"{@spell 支配怪物} *"
+						]
+					},
+					"footerEntries": [
+						"*施放此法术时，虫群必须保留超过一半的生命值。"
+					],
+					"ability": "int",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Psychic Messenger",
+					"name": "心灵信使",
+					"entries": [
+						"这个虫群可以使用它的{@spell 短讯术}法术来针对与虫群心灵感应的生物熟悉的人。"
+					]
+				},
+				{
+					"ENG_name": "Swarm",
+					"name": "集群",
+					"entries": [
+						"集群可以进驻另一生物身处的空间位置，反之亦然。而且集群可以通过任何足够一只微型老鼠通过的通道。集群不能恢复生命值也不能获得临时生命值。"
+					]
+				},
+				{
+					"ENG_name": "Telepathic Shroud",
+					"name": "读心屏障",
+					"entries": [
+						"这个群体对任何感应其情感或读取其思想的效果免疫，以及对占卜法术也免疫。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Bites",
+					"name": "啃咬",
+					"entries": [
+						"{@atk mw} 命中{@hit 5}，触及：0尺，一群空间内的目标。{@h}14（{@damage 4d6}）点穿刺伤害，如果群体的生命值或更少为最大生命值的一半，则为7（{@damage 2d6}）点穿刺伤害，外加22（{@damage 5d8}）心灵伤害。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Illumination",
+					"name": "照明",
+					"entries": [
+						"这个虫群从它的大脑发出微弱的光线，覆盖5尺半径的范围，将5尺到20尺半径内的照明增强为明亮光线，并将额外的尺数等于所选半径的范围内照明变为微弱光线，或者熄灭光线。"
+					]
+				}
+			],
+			"senseTags": [
+				"D"
+			],
+			"languageTags": [
+				"TP"
+			],
+			"damageTags": [
+				"P",
+				"Y"
+			],
+			"spellcastingTags": [
+				"P"
+			],
+			"miscTags": [
+				"AOE",
+				"MW"
+			],
+			"conditionInflictSpell": [
+				"魅惑",
+				"倒地"
+			],
+			"savingThrowForcedSpell": [
+				"感知"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Cuprilach Rilmani",
+			"name": "紫铜卿",
+			"source": "MPP",
+			"page": 44,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"M"
+			],
+			"type": "celestial",
+			"alignment": [
+				"N"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 16,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 202,
+				"formula": "27d8 + 81"
+			},
+			"speed": {
+				"walk": 40
+			},
+			"str": 12,
+			"dex": 20,
+			"con": 16,
+			"int": 16,
+			"wis": 15,
+			"cha": 14,
+			"save": {
+				"dex": "+9",
+				"cha": "+6"
+			},
+			"skill": {
+				"perception": "+6",
+				"stealth": "+13"
+			},
+			"senses": [
+				"真实视觉 120 尺"
+			],
+			"passive": 16,
+			"resist": [
+				"心灵"
+			],
+			"languages": [
+				"心灵感应 120 尺",
+				"任意四种语言"
+			],
+			"cr": "12",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"库普里拉克施放以下法术之一，不需要材料成分，使用智力作为施法能力（法术豁免{@dc 15}）："
+					],
+					"will": [
+						"{@spell 侦测魔法}",
+						"{@spell 易容术}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 变身术}",
+							"{@spell 云雾术}",
+							"{@spell 沉默术}"
+						]
+					},
+					"ability": "int",
+					"displayAs": "action"
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"铜蜂女进行三次抛光刀刃或箭矢攻击。"
+					]
+				},
+				{
+					"ENG_name": "Burnished Blade",
+					"name": "锋芒剑刃",
+					"entries": [
+						"{@atk mw} 命中{@hit 9}，触及：5尺，单一目标。{@h}8（{@damage 1d6 + 5}）点穿刺伤害加上13（{@damage 2d12}）心灵伤害。"
+					]
+				},
+				{
+					"ENG_name": "Bolt",
+					"name": "弩失",
+					"entries": [
+						"{@atk rw} 命中{@hit 9}，射程20/60尺，单一目标。{@h}7（{@damage 1d4 + 5}）点穿刺伤害加上13（{@damage 2d12}）心灵伤害。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Assassin's Agility",
+					"name": "刺客的敏捷",
+					"entries": [
+						"库普瑞拉赫采取冲刺或解除行动，或者进行一次抛光利刃攻击。"
+					]
+				}
+			],
+			"reaction": [
+				{
+					"ENG_name": "Uncanny Dodge",
+					"name": "直觉闪避",
+					"entries": [
+						"如果杯瑞拉克能看到攻击者，它受到的攻击伤害减半。"
+					]
+				}
+			],
+			"senseTags": [
+				"U"
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"TP",
+				"X"
+			],
+			"damageTags": [
+				"P",
+				"Y"
+			],
+			"damageTagsSpell": [
+				"B",
+				"P",
+				"S"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"MW",
+				"RW"
+			],
+			"conditionInflictSpell": [
+				"耳聋"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Dabus",
+			"name": "监护者",
+			"source": "MPP",
+			"page": 23,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"M"
+			],
+			"type": "celestial",
+			"alignment": [
+				"L",
+				"N"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				12
+			],
+			"hp": {
+				"average": 44,
+				"formula": "8d8 + 8"
+			},
+			"speed": {
+				"walk": 20,
+				"fly": {
+					"number": 30,
+					"condition": "(悬浮)"
+				},
+				"canHover": true
+			},
+			"str": 8,
+			"dex": 14,
+			"con": 12,
+			"int": 16,
+			"wis": 15,
+			"cha": 14,
+			"save": {
+				"int": "+5",
+				"wis": "+4"
+			},
+			"skill": {
+				"insight": "+4",
+				"perception": "+6"
+			},
+			"senses": [
+				"黑暗视觉 60 尺"
+			],
+			"passive": 16,
+			"conditionImmune": [
+				"力竭"
+			],
+			"languages": [
+				"能理解所有语言但不能说话；通过符号语言进行交流。"
+			],
+			"cr": "2",
+			"trait": [
+				{
+					"ENG_name": "Physical Restraint",
+					"name": "身体约束",
+					"entries": [
+						"达布斯不会进行近战攻击或借机攻击，即使在自卫时也是如此。"
+					]
+				},
+				{
+					"ENG_name": "Symbol Speech",
+					"name": "符号语",
+					"entries": [
+						"一个达布斯通过创建飘浮在自己面前的虚幻符号和图片来交流，这些符号和图片几秒钟后会消失。能够看到这种信息的生物可以通过一次成功的{@dc 10}智力（{@skill 调查}）检定来解读（无需动作）。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"达布斯进行两次飞行砖块攻击。"
+					]
+				},
+				{
+					"ENG_name": "Flying Brick",
+					"name": "飞砖袭",
+					"entries": [
+						"{@atk rs} 命中{@hit 5}，射程：90尺，单一目标。{@h}7 ({@damage 1d8 + 3}) 钝击伤害。"
+					]
+				},
+				{
+					"ENG_name": "Grasping Ground {@recharge}",
+					"name": "地之攫 {@recharge}",
+					"entries": [
+						"达巴斯使一个它可以看到的20英尺见方的地面区域在其60英尺范围内长出由石头构成的抓握触手。该区域内达巴斯选择的每个生物必须成功通过一次{@dc 13}敏捷豁免，否则会受到9（{@damage 2d8}）点钝击伤害并陷入{@condition 受擒}状态（逃脱{@dc 13}）。当以这种方式陷入{@condition 受擒}时，该生物还会处于{@condition 束缚}状态。这些触手会在1分钟后消失，或者达巴斯的{@status 专注}结束（如同{@status 专注||专注于}于一个法术）时消失。"
+					]
+				}
+			],
+			"senseTags": [
+				"D"
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"CS",
+				"XX"
+			],
+			"damageTags": [
+				"B"
+			],
+			"conditionInflict": [
+				"受擒"
+			],
+			"savingThrowForced": [
+				"敏捷"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Darkweaver",
+			"name": "暗织蛛",
+			"source": "MPP",
+			"page": 25,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"M"
+			],
+			"type": "aberration",
+			"alignment": [
+				"C",
+				"E"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 16,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 149,
+				"formula": "23d8 + 46"
+			},
+			"speed": {
+				"walk": 50,
+				"climb": 50
+			},
+			"str": 10,
+			"dex": 17,
+			"con": 14,
+			"int": 17,
+			"wis": 14,
+			"cha": 15,
+			"save": {
+				"dex": "+7",
+				"wis": "+6"
+			},
+			"skill": {
+				"perception": "+6",
+				"stealth": "+7"
+			},
+			"senses": [
+				"黑暗视觉 120 尺"
+			],
+			"passive": 16,
+			"resist": [
+				"冷冻"
+			],
+			"immune": [
+				"黯蚀"
+			],
+			"languages": [
+				"深渊语",
+				"深潜语",
+				"心灵感应 120 尺"
+			],
+			"cr": "10",
+			"trait": [
+				{
+					"ENG_name": "Shadowy Form",
+					"name": "影绰之形",
+					"entries": [
+						"当暗织者处于微光或黑暗中时，除非暗织者处于{@condition 失能}状态，否则对其的攻击检定都会受到劣势影响。"
+					]
+				},
+				{
+					"ENG_name": "Spider Climb",
+					"name": "蛛行术",
+					"entries": [
+						"暗织者可以攀爬困难的表面，包括在天花板上倒挂着，而无需进行属性检定。"
+					]
+				},
+				{
+					"ENG_name": "Sunlight Hypersensitivity",
+					"name": "日照过敏",
+					"entries": [
+						"暗织者在其回合开始时处于阳光下，将受到10点光耀伤害。在阳光中时，其攻击骰和属性检定具有劣势。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"暗织者进行两次暗影网攻击和一次咬击。它可以在这些攻击中的任意一次之后使用收网。"
+					]
+				},
+				{
+					"ENG_name": "Bite",
+					"name": "啃咬",
+					"entries": [
+						"{@atk mw} 命中{@hit 7}，触及：10尺，单一目标。{@h}13 ({@damage 3d6 + 3}) 点穿刺伤害加上17 ({@damage 5d6}) 黯蚀伤害，如果目标是一个生物，目标的生命值上限将减少，减少量等于所受黯蚀伤害。这种减少持续到目标完成一次长休。如果目标的生命值上限被减少到0，目标将死亡。"
+					]
+				},
+				{
+					"ENG_name": "Shadow Web",
+					"name": "幽影蛛网",
+					"entries": [
+						"{@atk rw} 命中{@hit 7}，触及：120尺，单一生物。{@h}16（{@damage 3d10}）黯蚀伤害，并且目标处于{@condition 受擒}状态（逃脱{@dc 15}）。暗影网可以被攻击并摧毁（AC 16；20生命值；对光耀伤害易损；对钝击、死灵、毒素和心灵伤害免疫）。暗织者可以使用其暗影网同时缠绕最多六个生物。"
+					]
+				},
+				{
+					"ENG_name": "Reel",
+					"name": "拖拽",
+					"entries": [
+						"暗织者将其{@condition 受擒}的每个生物拉向自己，最多60尺。"
+					]
+				}
+			],
+			"legendaryGroup": {
+				"ENG_name": "Darkweaver",
+				"name": "暗织蛛",
+				"source": "MPP"
+			},
+			"traitTags": [
+				"蛛行术",
+				"日照敏感"
+			],
+			"senseTags": [
+				"SD"
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"AB",
+				"DS",
+				"TP"
+			],
+			"damageTags": [
+				"N",
+				"P",
+				"R"
+			],
+			"miscTags": [
+				"HPR",
+				"MW",
+				"RCH",
+				"RW"
+			],
+			"savingThrowForcedLegendary": [
+				"感知"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Decaton Modron",
+			"name": "十次魔冢",
+			"source": "MPP",
+			"page": 36,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"L"
+			],
+			"type": "construct",
+			"alignment": [
+				"L",
+				"N"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 16,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 144,
+				"formula": "17d10 + 51"
+			},
+			"speed": {
+				"walk": 30,
+				"fly": {
+					"number": 30,
+					"condition": "(悬浮)"
+				},
+				"canHover": true
+			},
+			"initiative": {
+				"advantageMode": "ADV"
+			},
+			"str": 18,
+			"dex": 12,
+			"con": 16,
+			"int": 15,
+			"wis": 15,
+			"cha": 11,
+			"save": {
+				"int": "+5",
+				"wis": "+5"
+			},
+			"skill": {
+				"perception": "+8"
+			},
+			"senses": [
+				"真实视觉 120 尺"
+			],
+			"passive": 18,
+			"conditionImmune": [
+				"魅惑",
+				"恐慌"
+			],
+			"languages": [
+				"魔冢",
+				"心灵感应 120 尺"
+			],
+			"cr": "8",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"十吨重的生物施展以下法术之一，无需材料组件，并使用智力作为施法能力（法术豁免{@dc 13}）："
+					],
+					"will": [
+						"{@spell 侦测魔法}",
+						"{@spell 解除魔法}",
+						"{@spell 修复术}（作为动作）"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 异界传送}（仅自身）",
+							"{@spell 防护善恶}"
+						]
+					},
+					"ability": "int",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Axiomatic Mind",
+					"name": "公理之念",
+					"entries": [
+						"十爪兽不能被迫以违背其本性或指令的方式行动。"
+					]
+				},
+				{
+					"ENG_name": "Combat Ready",
+					"name": "战斗预备",
+					"entries": [
+						"十吨重有先攻骰的优势。"
+					]
+				},
+				{
+					"ENG_name": "Disintegration",
+					"name": "解体",
+					"entries": [
+						"如果十吨重的生物死亡，它的身体会分解成尘土，留下它所携带的任何物品。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"十爪兽进行三次触手攻击。"
+					]
+				},
+				{
+					"ENG_name": "Tentacle",
+					"name": "触须",
+					"entries": [
+						"{@atk mw} {@hit 7} 命中，触及 10 尺，一个目标。 {@h}15 ({@damage 2d10 + 4}) 穿刺伤害，如果目标是中型或更小的生物，它将处于{@condition 受擒}状态（逃脱 {@dc 14}）。直到擒抱结束，德卡顿无法用此触手攻击其他目标。德卡顿有十条触手，每条触手可以擒抱一个目标。"
+					]
+				},
+				{
+					"ENG_name": "Lightning Rays {@recharge}",
+					"name": "闪电光束{@recharge}",
+					"entries": [
+						"十吨重的生物从其眼中释放出一连串的闪电。十吨重生物周围30尺内的每个生物都必须进行一次{@dc 13}敏捷豁免检定，若失败则受到38（{@damage 7d10}）闪电伤害，若成功则受到一半的伤害。"
+					]
+				}
+			],
+			"senseTags": [
+				"U"
+			],
+			"actionTags": [
+				"多重攻击",
+				"触须"
+			],
+			"languageTags": [
+				"OTH",
+				"TP"
+			],
+			"damageTags": [
+				"L",
+				"P"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"AOE",
+				"MW",
+				"RCH"
+			],
+			"savingThrowForced": [
+				"敏捷"
+			],
+			"savingThrowForcedSpell": [
+				"魅力"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Doomguard Doom Lord",
+			"name": "末日守卫·末日领主",
+			"source": "MPP",
+			"page": 54,
+			"otherSources": [
+				{
+					"source": "SatO"
+				}
+			],
+			"size": [
+				"S",
+				"M"
+			],
+			"type": "humanoid",
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				{
+					"ac": 18,
+					"from": [
+						"{@item 板甲|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 202,
+				"formula": "27d8 + 81"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 20,
+			"dex": 12,
+			"con": 16,
+			"int": 15,
+			"wis": 14,
+			"cha": 18,
+			"save": {
+				"str": "+9",
+				"con": "+7"
+			},
+			"skill": {
+				"perception": "+6"
+			},
+			"passive": 16,
+			"immune": [
+				"黯蚀"
+			],
+			"languages": [
+				"通用语加上另外三种语言"
+			],
+			"cr": "12",
+			"trait": [
+				{
+					"ENG_name": "Aura of Doom",
+					"name": "毁灭灵光",
+					"entries": [
+						"任何在其回合开始时处于末日领主10尺范围内的生物必须进行一次{@dc 16}体质豁免，失败则受到18点（{@damage 4d8}）黯蚀伤害，成功则受到一半的伤害。如果末日领主没有处于{@condition 失能}状态，它可以在其回合开始时（无需动作）抑制或恢复这个光环。"
+					]
+				},
+				{
+					"ENG_name": "Siege Monster",
+					"name": "攻城怪物",
+					"entries": [
+						"厄运领主对物体和建筑物造成双倍伤害。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"毁灭领主进行两次混乱巨剑或混乱标枪攻击。"
+					]
+				},
+				{
+					"ENG_name": "Entropic Greatsword",
+					"name": "熵能巨剑",
+					"entries": [
+						"{@atk mw} 命中{@hit 9}，触及5尺，单一目标。{@h}12（{@damage 2d6 + 5}）挥砍伤害加上10（{@damage 3d6}）黯蚀伤害。被这次攻击杀死的生物，其身体以及它穿戴或携带的一切物品（魔法物品除外）将化为灰烬。"
+					]
+				},
+				{
+					"ENG_name": "Entropic Javelin",
+					"name": "熵能标枪",
+					"entries": [
+						"{@atk mw,rw} 命中{@hit 9}，触及范围5尺或射程30/120尺，单一目标。{@h}8点（{@damage 1d6 + 5}）点穿刺伤害加上14点（{@damage 4d6}）黯蚀伤害。被这次攻击杀死的生物，其身体以及它穿戴或携带的一切，除了魔法物品外，都会被化为灰烬。"
+					]
+				}
+			],
+			"traitTags": [
+				"攻城怪物"
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"N",
+				"P",
+				"S"
+			],
+			"miscTags": [
+				"MLW",
+				"MW",
+				"RW",
+				"THW"
+			],
+			"savingThrowForced": [
+				"体质"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Doomguard Rot Blade",
+			"name": "末日守卫·衰亡之刃",
+			"source": "MPP",
+			"page": 56,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"S",
+				"M"
+			],
+			"type": "humanoid",
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				{
+					"ac": 18,
+					"from": [
+						"{@item 板甲|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 97,
+				"formula": "13d8 + 39"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 18,
+			"dex": 12,
+			"con": 16,
+			"int": 12,
+			"wis": 10,
+			"cha": 15,
+			"save": {
+				"str": "+7",
+				"con": "+6"
+			},
+			"skill": {
+				"perception": "+3"
+			},
+			"passive": 13,
+			"resist": [
+				"黯蚀"
+			],
+			"languages": [
+				"通用语加上另外两种语言"
+			],
+			"cr": "6",
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"腐朽之刃进行两次熵能刃或熵能标枪攻击。"
+					]
+				},
+				{
+					"ENG_name": "Entropic Blade",
+					"name": "熵能之刃",
+					"entries": [
+						"{@atk mw} {@hit 7} 命中，范围5英尺，一个目标。{@h}9（{@damage 1d10 + 4}）点挥砍伤害加上7（{@damage 2d6}）点死灵伤害。被此攻击杀死的生物，其身体和所穿戴或携带的物品（除魔法物品外）将化为灰烬。{@hom}腐烂之刃可以使武器周围10英尺半径的球体内爆发熵能魔法。该区域内除腐烂之刃外的每个生物必须成功通过{@dc 13}体质豁免，否则受到6（{@damage 1d12}）点死灵伤害。腐烂之刃每回合只能以此方式释放一次熵能魔法。"
+					]
+				},
+				{
+					"ENG_name": "Entropic Javelin",
+					"name": "熵能标枪",
+					"entries": [
+						"{@atk mw,rw} 命中{@hit 7}，触及范围 5 尺或射程 30/120 尺，单一目标。{@h}7 ({@damage 1d6 + 4}) 点穿刺伤害加上 13 ({@damage 2d12}) 黯蚀伤害。被这个攻击杀死的生物，其身体以及它穿戴或携带的一切物品，除了魔法物品外，都会被化为灰烬。"
+					]
+				}
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C",
+				"X"
+			],
+			"damageTags": [
+				"N",
+				"P",
+				"S"
+			],
+			"miscTags": [
+				"AOE",
+				"MLW",
+				"MW",
+				"RW",
+				"THW"
+			],
+			"savingThrowForced": [
+				"体质"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Eater of Knowledge",
+			"name": "知识噬者",
+			"source": "MPP",
+			"page": 29,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"L"
+			],
+			"type": "aberration",
+			"alignment": [
+				"N",
+				"E"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 15,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 102,
+				"formula": "12d10 + 36"
+			},
+			"speed": {
+				"walk": 40
+			},
+			"str": 18,
+			"dex": 10,
+			"con": 17,
+			"int": 18,
+			"wis": 16,
+			"cha": 15,
+			"save": {
+				"str": "+7",
+				"int": "+7"
+			},
+			"skill": {
+				"arcana": "+7",
+				"perception": "+6"
+			},
+			"passive": 16,
+			"immune": [
+				"心灵"
+			],
+			"conditionImmune": [
+				"魅惑",
+				"恐慌"
+			],
+			"languages": [
+				"心灵感应 120 尺"
+			],
+			"cr": "6",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting (Psionics)",
+					"name": "施法（灵能）",
+					"type": "spellcasting",
+					"headerEntries": [
+						"知识吞噬者施放以下法术之一，不需要法术材料，使用智力作为其施法能力（法术豁免{@dc 15}）。它必须已经消耗了相应的大脑数量才能施放法术，如下所示："
+					],
+					"daily": {
+						"1e": [
+							"{@spell 异界传送}（仅限自身，0个脑髓）",
+							"{@spell 侦测魔法}（1个大脑）",
+							"{@spell 无声幻影} (2个大脑)",
+							"{@spell 隐形术}（3个脑髓）",
+							"{@spell 催眠图纹}（4个大脑）",
+							"{@spell 高等幻影}（5个大脑）",
+							"{@spell 心灵遥控} (6个大脑)",
+							"{@spell 秘法眼}（7个大脑）",
+							"{@spell 假象术}（8个大脑）",
+							"{@spell 高等隐形术} (9个大脑)",
+							"{@spell 群体暗示术}（10个或更多的大脑）"
+						]
+					},
+					"ability": "int",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Brains Devoured",
+					"name": "已食脑髓",
+					"entries": [
+						"当知识吞噬者首次遭遇时，投掷{@dice 1d10}来确定它已经吞噬了多少个大脑。"
+					]
+				},
+				{
+					"ENG_name": "Magic Resistance",
+					"name": "魔法抗性",
+					"entries": [
+						"知识吞噬者对法术和其他魔法效果的豁免检定具有优势。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"知识吞噬者进行两次猛击攻击。如果两次攻击都击中了同一个生物，并且目标是大型或更小，它将处于{@condition 受擒}状态（逃脱{@dc 14}），并且必须在一次智力豁免上成功（{@dc 15}），否则将处于{@condition 震慑}状态，直到被擒状态结束。"
+					]
+				},
+				{
+					"ENG_name": "Slam",
+					"name": "猛击",
+					"entries": [
+						"{@atk mw} 命中{@hit 7}，触及 5 尺，单一目标。{@h}11 ({@damage 2d6 + 4}) 点钝击伤害。"
+					]
+				},
+				{
+					"ENG_name": "Extract Brain",
+					"name": "采脑",
+					"entries": [
+						"{@atk mw} 命中{@hit 7}，触及5尺，单一具有{@condition 失能}状态的人型生物。{@h}45（{@damage 10d8}）点穿刺伤害。如果这伤害使目标生命值降至0点，知识吞噬者将通过提取并消耗其大脑杀死目标。"
+					]
+				}
+			],
+			"traitTags": [
+				"魔法抗性"
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"TP"
+			],
+			"damageTags": [
+				"B",
+				"P"
+			],
+			"spellcastingTags": [
+				"P"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"conditionInflict": [
+				"受擒"
+			],
+			"conditionInflictSpell": [
+				"目盲",
+				"魅惑",
+				"耳聋",
+				"失能",
+				"隐形",
+				"束缚"
+			],
+			"savingThrowForced": [
+				"智力"
+			],
+			"savingThrowForcedSpell": [
+				"魅力",
+				"感知"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Equinal Guardinal",
+			"name": "马首天",
+			"source": "MPP",
+			"page": 33,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"L"
+			],
+			"type": "celestial",
+			"alignment": [
+				"N",
+				"G"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 15,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 93,
+				"formula": "11d10 + 33"
+			},
+			"speed": {
+				"walk": 50
+			},
+			"str": 23,
+			"dex": 16,
+			"con": 17,
+			"int": 15,
+			"wis": 14,
+			"cha": 12,
+			"save": {
+				"str": "+9",
+				"con": "+6"
+			},
+			"skill": {
+				"athletics": "+9",
+				"perception": "+5",
+				"religion": "+5"
+			},
+			"passive": 15,
+			"resist": [
+				"光耀"
+			],
+			"conditionImmune": [
+				"魅惑",
+				"恐慌"
+			],
+			"languages": [
+				"天界生物",
+				"通用语"
+			],
+			"cr": "6",
+			"trait": [
+				{
+					"ENG_name": "Headfirst Charge",
+					"name": "埋头冲锋",
+					"entries": [
+						"如果伊奎纳直线移动至少30尺，朝向一个生物，并在5尺内结束移动，那个生物必须成功进行一次{@dc 17}力量豁免检定，否则会受到14 ({@damage 4d6}) 钝击伤害并进入{@condition 倒地}状态。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"伊奎纳进行两次拳击攻击。"
+					]
+				},
+				{
+					"ENG_name": "Fist",
+					"name": "拳击",
+					"entries": [
+						"{@atk mw} 命中{@hit 9}，触及：5尺，单一目标。{@h}13（{@damage 2d6 + 6}）钝击伤害加上3（{@damage 1d6}）光耀伤害。"
+					]
+				},
+				{
+					"ENG_name": "Rock",
+					"name": "掷石",
+					"entries": [
+						"{@atk rw} 命中{@hit 9}，射程60/180尺，单一目标。{@h}22点（{@damage 3d10 + 6}）钝击伤害。如果目标是一个生物，它必须在一次力量豁免上成功（{@dc 17}），否则将处于{@condition 倒地}状态。"
+					]
+				},
+				{
+					"ENG_name": "Shout {@recharge}",
+					"name": "咆哮{@recharge}",
+					"entries": [
+						"马形生物发出一声震耳欲聋的吼叫。距离马形生物30英尺范围内的每个生物必须成功通过一次{@dc 14}体质豁免，否则将获得{@condition 震慑}状态，直到马形生物的下一个回合结束。"
+					]
+				}
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C",
+				"CE"
+			],
+			"damageTags": [
+				"B",
+				"R"
+			],
+			"miscTags": [
+				"AOE",
+				"MW",
+				"RW"
+			],
+			"conditionInflict": [
+				"倒地"
+			],
+			"savingThrowForced": [
+				"体质",
+				"力量"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Farastu Demodand",
+			"name": "法拉斯特魔",
+			"source": "MPP",
+			"page": 26,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"M"
+			],
+			"type": "fiend",
+			"alignment": [
+				"N",
+				"E"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 17,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 195,
+				"formula": "26d8 + 78"
+			},
+			"speed": {
+				"walk": 40,
+				"climb": 40
+			},
+			"str": 20,
+			"dex": 13,
+			"con": 16,
+			"int": 8,
+			"wis": 12,
+			"cha": 16,
+			"save": {
+				"dex": "+5",
+				"wis": "+5"
+			},
+			"skill": {
+				"perception": "+9",
+				"stealth": "+5",
+				"survival": "+5"
+			},
+			"senses": [
+				"黑暗视觉 120 尺"
+			],
+			"passive": 19,
+			"resist": [
+				"冷冻",
+				"火焰"
+			],
+			"immune": [
+				"强酸",
+				"毒素"
+			],
+			"conditionImmune": [
+				"麻痹",
+				"中毒",
+				"束缚"
+			],
+			"languages": [
+				"深渊语",
+				"迪莫丹",
+				"心灵感应 120 尺"
+			],
+			"cr": "11",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"法拉斯特施放以下法术之一，不需要材料成分，使用魅力作为施法能力："
+					],
+					"will": [
+						"{@spell 隐形术}（仅自身）"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 解除魔法}",
+							"{@spell 云雾术}"
+						]
+					},
+					"ability": "cha",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Boundless Movement",
+					"name": "无拘移动",
+					"entries": [
+						"法拉斯图忽略困难地形，魔法效果不能降低其速度。它可以消耗5尺的移动距离来自动作地移除自身的{@condition 受擒}状态。"
+					]
+				},
+				{
+					"ENG_name": "Magic Resistance",
+					"name": "魔法抗性",
+					"entries": [
+						"法拉斯图在对抗法术和其他魔法效果的豁免检定中具有优势。"
+					]
+				},
+				{
+					"ENG_name": "Spider Climb",
+					"name": "蛛行术",
+					"entries": [
+						"法拉斯图能攀爬困难的表面，包括在天花板上倒挂，无需属性检定。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"法拉斯图进行两次爪击攻击和一次咬击攻击。"
+					]
+				},
+				{
+					"ENG_name": "Claw",
+					"name": "爪击",
+					"entries": [
+						"{@atk mw} 命中{@hit 9}，触及范围5尺，单一目标。{@h}16点（{@damage 2d10 + 5}）挥砍伤害。如果目标是大型或更小的生物，它将处于{@condition 受擒}状态（逃脱{@dc 15}，处于不利状态）。法拉斯特有两个爪子，每个爪子可以擒住一个生物。"
+					]
+				},
+				{
+					"ENG_name": "Bite",
+					"name": "啃咬",
+					"entries": [
+						"{@atk mw} {@hit 9} 命中（对法拉斯图正在擒抱的生物有优势），触及 5 尺，一个目标。{@h}12（{@damage 2d6 + 5}）穿刺伤害外加 24（{@damage 7d6}）强酸伤害。"
+					]
+				},
+				{
+					"ENG_name": "Summon Demodand (1/Day)",
+					"name": "召唤妖魔（1/日）",
+					"entries": [
+						"法拉斯特有40%的几率召唤1个法拉斯特小恶魔。召唤出的小恶魔出现在法拉斯特60尺内的未被占据的空间，作为法拉斯特的盟友行动，并且不能召唤其他小恶魔。它将持续存在1分钟，直到它或法拉斯特死亡，或者直到法拉斯特作为动作将其解散。"
+					]
+				}
+			],
+			"traitTags": [
+				"魔法抗性",
+				"蛛行术"
+			],
+			"senseTags": [
+				"SD"
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"AB",
+				"TP"
+			],
+			"damageTags": [
+				"A",
+				"P",
+				"S"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"conditionInflictSpell": [
+				"隐形"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Fated Shaker",
+			"name": "定命盟·缴债税官",
+			"source": "MPP",
+			"page": 56,
+			"otherSources": [
+				{
+					"source": "SatO"
+				}
+			],
+			"size": [
+				"S",
+				"M"
+			],
+			"type": "humanoid",
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				13,
+				{
+					"ac": 16,
+					"condition": "带{@spell 法师护甲}",
+					"braces": true
+				}
+			],
+			"hp": {
+				"average": 76,
+				"formula": "17d8"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 10,
+			"dex": 16,
+			"con": 10,
+			"int": 15,
+			"wis": 16,
+			"cha": 15,
+			"save": {
+				"int": "+5",
+				"wis": "+6"
+			},
+			"skill": {
+				"insight": "+6",
+				"investigation": "+5",
+				"perception": "+6"
+			},
+			"passive": 16,
+			"languages": [
+				"通用语加上另外两种语言"
+			],
+			"cr": "5",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"摇动者施展以下法术之一，无需材料组件，并使用感知作为施法能力（法术豁免{@dc 14}）："
+					],
+					"will": [
+						"{@spell 法师护甲}",
+						"{@spell 法师之手}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 变巨/缩小术}",
+							"{@spell 飞行术}",
+							"{@spell 暗示术}"
+						]
+					},
+					"ability": "wis",
+					"displayAs": "action"
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"摇动者进行两次金棒或辐射光束攻击。"
+					]
+				},
+				{
+					"ENG_name": "Golden Rod",
+					"name": "金权杖",
+					"entries": [
+						"{@atk mw} 命中{@hit 6}，触及范围5尺，单一目标。{@h}6点（{@damage 1d6 + 3}）钝击伤害加上9点（{@damage 2d8}）光耀伤害。"
+					]
+				},
+				{
+					"ENG_name": "Radiant Bolt",
+					"name": "光耀箭",
+					"entries": [
+						"{@atk rs} 命中{@hit 6}，射程：120尺，单一目标。{@h}14（{@damage 2d10 + 3}）光耀伤害。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Commanding Words",
+					"name": "命令真言",
+					"entries": [
+						"摇动者念出魔法咒语，命令它能看到的30尺范围内的生物。目标必须成功进行一次{@dc 14}感知豁免检定，否则会受到以下效果之一的影响（选择一个或掷一个{@dice d4}）：",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"ENG_name": "1-2: Grovel",
+									"name": "1-2: 卑躬屈膝",
+									"type": "item",
+									"entries": [
+										"目标受到14（{@damage 4d6}）点心灵伤害，放下它所持有的任何物品，并处于{@condition 倒地}状态。"
+									]
+								},
+								{
+									"ENG_name": "3-4: Cower",
+									"name": "3-4: 畏缩",
+									"type": "item",
+									"entries": [
+										"目标受到10（{@damage 3d6}）点心灵伤害，并在下一个回合结束前处于{@condition 恐慌}状态。"
+									]
+								}
+							]
+						}
+					]
+				}
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C",
+				"X"
+			],
+			"damageTags": [
+				"B",
+				"R",
+				"Y"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"conditionInflict": [
+				"恐慌",
+				"倒地"
+			],
+			"savingThrowForced": [
+				"感知"
+			],
+			"savingThrowForcedSpell": [
+				"体质",
+				"感知"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Ferrumach Rilmani",
+			"name": "黑铁卿",
+			"source": "MPP",
+			"page": 44,
+			"otherSources": [
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"M"
+			],
+			"type": "celestial",
+			"alignment": [
+				"N"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 18,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 136,
+				"formula": "16d8 + 64"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 19,
+			"dex": 14,
+			"con": 18,
+			"int": 15,
+			"wis": 14,
+			"cha": 10,
+			"save": {
+				"str": "+8",
+				"con": "+8"
+			},
+			"skill": {
+				"athletics": "+8",
+				"perception": "+6"
+			},
+			"senses": [
+				"真实视觉 120 尺"
+			],
+			"passive": 16,
+			"resist": [
+				"心灵"
+			],
+			"languages": [
+				"心灵感应 120 尺",
+				"任意两种语言"
+			],
+			"cr": "9",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"铁魔像施放以下法术之一，不需要材料成分，使用智力作为施法能力（法术豁免{@dc 14}）："
+					],
+					"will": [
+						"{@spell 侦测魔法}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 解除魔法}",
+							"{@spell 冰风暴}"
+						]
+					},
+					"ability": "int",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Bladed Edges",
+					"name": "剑刃锋躯",
+					"entries": [
+						"如果生物在其回合开始时正在与铁魔（ferrumach）进行摔跤或{@condition 受擒}，它将受到10（{@damage 3d6}）点挥砍伤害。"
+					]
+				},
+				{
+					"ENG_name": "Skewering Charge",
+					"name": "穿刺冲锋",
+					"entries": [
+						"如果铁魔像直线移动至少20尺，朝向一个大型或更小的生物，并在5尺内结束移动，那个生物必须成功进行一次{@dc 16}力量豁免检定，否则会进入{@condition 受擒}状态（逃脱{@dc 18}）并受到10 ({@damage 3d6}) 点穿刺伤害。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"铁甲虫进行三次锐化肢体或弹射攻击。"
+					]
+				},
+				{
+					"ENG_name": "Sharpened Limb",
+					"name": "锋锐肢体",
+					"entries": [
+						"{@atk mw} 命中{@hit 8}，触及范围10尺，单一目标。{@h}9点（{@damage 1d10 + 4}）挥砍伤害加上11点（{@damage 2d10}）心灵伤害。"
+					]
+				},
+				{
+					"ENG_name": "Bolt",
+					"name": "弩失",
+					"entries": [
+						"{@atk rw} 命中{@hit 8}，射程 20/60 尺，单一目标。{@h}7 ({@damage 1d6 + 4}) 点穿刺伤害加上 11 ({@damage 2d10}) 心灵伤害。"
+					]
+				}
+			],
+			"senseTags": [
+				"U"
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"TP",
+				"X"
+			],
+			"damageTags": [
+				"P",
+				"S",
+				"Y"
+			],
+			"damageTagsSpell": [
+				"B",
+				"C"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"MW",
+				"RCH",
+				"RW"
+			],
+			"savingThrowForced": [
+				"力量"
+			],
+			"savingThrowForcedSpell": [
+				"敏捷"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Fraternity of Order Law Bender",
+			"name": "秩序厅·曲法律师",
+			"source": "MPP",
+			"page": 57,
+			"otherSources": [
+				{
+					"source": "SatO"
+				}
+			],
+			"size": [
+				"S",
+				"M"
+			],
+			"type": "humanoid",
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				12,
+				{
+					"ac": 15,
+					"condition": "带{@spell 法师护甲}",
+					"braces": true
+				}
+			],
+			"hp": {
+				"average": 137,
+				"formula": "25d8 + 25"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 8,
+			"dex": 15,
+			"con": 12,
+			"int": 19,
+			"wis": 16,
+			"cha": 14,
+			"save": {
+				"con": "+5",
+				"wis": "+7"
+			},
+			"skill": {
+				"insight": "+7",
+				"perception": "+7"
+			},
+			"passive": 17,
+			"languages": [
+				"通用语加上另外三种语言"
+			],
+			"cr": "9",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"法则弯曲者施放以下法术之一，不需要材料成分，使用智力作为施法能力："
+					],
+					"will": [
+						"{@spell 解除魔法}",
+						"{@spell 飞行术}",
+						"{@spell 法师护甲}",
+						"{@spell 法师之手}",
+						"{@spell 魔法伎俩}"
+					],
+					"ability": "int",
+					"displayAs": "action"
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"法律扭曲者进行三次奥术爆发攻击，并使用权威之力或施法。"
+					]
+				},
+				{
+					"ENG_name": "Arcane Burst",
+					"name": "奥能爆发",
+					"entries": [
+						"{@atk ms,rs} 命中{@hit 8}，触及5尺或远程90尺，单一目标。{@h}17（{@damage 2d12 + 4}）力场伤害。"
+					]
+				},
+				{
+					"ENG_name": "Power of Authority",
+					"name": "权威之力",
+					"entries": [
+						"法律扭曲者以自身60尺范围内可以看到的一个生物为目标。目标必须成功进行一次{@dc 16}智力豁免检定，否则将受到10（{@damage 3d6}）点心灵伤害，并在1分钟内处于{@condition 失能}状态。在目标的每个回合结束时，它可以重新进行豁免检定，成功则结束自身的{@condition 失能}状态。成功通过豁免检定的目标将对该法律扭曲者的权威力量免疫24小时。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Spatial Loophole",
+					"name": "空间漏洞",
+					"entries": [
+						"法则弯曲者连同其穿戴或携带的任何装备一起传送，至多30尺到它能看到的未被占据的空间。"
+					]
+				}
+			],
+			"reaction": [
+				{
+					"ENG_name": "Probability Loophole (3/Day)",
+					"name": "概率漏洞（3/日）",
+					"entries": [
+						"当法律扭曲者或它能看到的生物进行攻击检定、豁免检定或属性检定时，法律扭曲者可以使该检定获得优势或劣势。"
+					]
+				}
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"O",
+				"Y"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"conditionInflict": [
+				"失能"
+			],
+			"savingThrowForced": [
+				"智力"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Githzerai Futurist",
+			"name": "吉斯泽莱预视者",
+			"source": "MPP",
+			"page": 30,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "aberration",
+				"tags": [
+					"gith"
+				]
+			},
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				{
+					"ac": 16,
+					"from": [
+						"灵能护体"
+					]
+				}
+			],
+			"hp": {
+				"average": 149,
+				"formula": "23d8 + 46"
+			},
+			"speed": {
+				"walk": 40
+			},
+			"str": 14,
+			"dex": 17,
+			"con": 15,
+			"int": 17,
+			"wis": 17,
+			"cha": 13,
+			"save": {
+				"str": "+6",
+				"dex": "+7",
+				"int": "+7",
+				"wis": "+7"
+			},
+			"skill": {
+				"arcana": "+7",
+				"insight": "+7",
+				"perception": "+7"
+			},
+			"senses": [
+				"真实视觉 30 尺"
+			],
+			"passive": 17,
+			"languages": [
+				"通用语",
+				"吉斯人"
+			],
+			"cr": "9",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting (Psionics)",
+					"name": "施法（灵能）",
+					"type": "spellcasting",
+					"headerEntries": [
+						"吉斯人施展以下法术之一，无需法术材料，使用感知作为施法能力（法术豁免{@dc 15}）："
+					],
+					"will": [
+						"{@spell 解除魔法}",
+						"{@spell 浮空术}（仅自身）",
+						"{@spell 法师之手}（生成隐形的手）",
+						"{@spell 识破隐形}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 异界传送}（仅自身）",
+							"{@spell 探知术}（作为动作）",
+							"{@spell 缓慢术}",
+							"{@spell 心灵遥控}"
+						]
+					},
+					"ability": "wis",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Psychic Defense",
+					"name": "灵能护体",
+					"entries": [
+						"当吉斯泽莱人未着装任何护甲也未持用盾牌时，它的AC将加上它的感知调整值。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"吉斯泽莱人进行三次徒手打击或心灵冲击攻击。"
+					]
+				},
+				{
+					"ENG_name": "Unarmed Strike",
+					"name": "徒手打击",
+					"entries": [
+						"{@atk mw} 命中{@hit 7}，触及5尺，单一目标。{@h}12（{@damage 2d8 + 3}）钝击伤害加上11（{@damage 2d10}）心灵伤害。"
+					]
+				},
+				{
+					"ENG_name": "Psychic Bolt",
+					"name": "灵能矢",
+					"entries": [
+						"{@atk rs} 命中{@hit 7}，射程60尺，单一生物。{@h}21点（{@damage 4d8 + 3}）心灵伤害。"
+					]
+				}
+			],
+			"reaction": [
+				{
+					"ENG_name": "Future Insight (3/Day)",
+					"name": "洞见未来（3/日）",
+					"entries": [
+						"当吉斯泽莱人或它能看到的生物进行攻击检定、豁免检定或属性检定时，吉斯泽莱人可以使这次检定获得优势或劣势。"
+					]
+				}
+			],
+			"senseTags": [
+				"U"
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C",
+				"GTH"
+			],
+			"damageTags": [
+				"B",
+				"Y"
+			],
+			"spellcastingTags": [
+				"P"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"conditionInflictSpell": [
+				"束缚"
+			],
+			"savingThrowForcedSpell": [
+				"魅力",
+				"体质",
+				"感知"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Githzerai Traveler",
+			"name": "吉斯泽莱旅行者",
+			"source": "MPP",
+			"page": 31,
+			"otherSources": [
+				{
+					"source": "SatO"
+				}
+			],
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "aberration",
+				"tags": [
+					"gith"
+				]
+			},
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				{
+					"ac": 15,
+					"from": [
+						"灵能护体"
+					]
+				}
+			],
+			"hp": {
+				"average": 44,
+				"formula": "8d8 + 8"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 12,
+			"dex": 15,
+			"con": 12,
+			"int": 14,
+			"wis": 16,
+			"cha": 10,
+			"save": {
+				"str": "+3",
+				"dex": "+4",
+				"int": "+4",
+				"wis": "+5"
+			},
+			"skill": {
+				"perception": "+5",
+				"survival": "+5"
+			},
+			"passive": 15,
+			"languages": [
+				"通用语",
+				"吉斯人"
+			],
+			"cr": "3",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting (Psionics)",
+					"name": "施法（灵能）",
+					"type": "spellcasting",
+					"headerEntries": [
+						"吉斯泽莱施放以下法术之一，不需要法术材料，使用感知作为施法能力（法术豁免{@dc 13}）："
+					],
+					"will": [
+						"{@spell 法师之手}（生成隐形的手）"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 跳跃术}",
+							"{@spell 异界传送}（仅自身）",
+							"{@spell 识破隐形}"
+						]
+					},
+					"ability": "wis",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Psychic Defense",
+					"name": "灵能护体",
+					"entries": [
+						"当吉斯泽莱人未着装任何护甲也未持用盾牌时，它的AC将加上它的感知调整值。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"吉斯亚人进行三次徒手攻击。"
+					]
+				},
+				{
+					"ENG_name": "Unarmed Strike",
+					"name": "徒手打击",
+					"entries": [
+						"{@atk mw} 命中{@hit 4}，触及5尺，单一目标。{@h}6（{@damage 1d8 + 2}）钝击伤害加上4（{@damage 1d8}）心灵伤害。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Matter Manipulation {@recharge 4}",
+					"name": "物质操控 {@recharge 4}",
+					"entries": [
+						"吉斯人操纵其存在的位面的能源，以产生以下效果之一（选择一个或掷一个{@dice d6}）：",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"ENG_name": "1-2: Astral Step",
+									"name": "1-2: 星界步",
+									"type": "item",
+									"entries": [
+										"吉斯泽莱人可以传送，连同它所穿戴或携带的任何装备，最多40尺到它能看到的未被占据的空间。此外，它的行走速度增加到40尺，直到其下一个回合开始。"
+									]
+								},
+								{
+									"ENG_name": "3-4: Growth",
+									"name": "3-4: 成长",
+									"type": "item",
+									"entries": [
+										"花朵和藤蔓在吉斯族人周围生长，直到其下一个回合开始时消失；在花朵和藤蔓存在时，吉斯族人周围15尺范围内的地面对其他生物来说是困难地形。"
+									]
+								},
+								{
+									"ENG_name": "5-6: Retaliating Light",
+									"name": "5-6: 反击之光",
+									"type": "item",
+									"entries": [
+										"彩色光芒环绕着吉斯人，直到其下一个回合开始。在效果持续期间，每当一个生物在吉斯人5尺范围内对其进行近战攻击骰时，那个生物会受到3 ({@damage 1d6}) 力场伤害，因为魔法以报复的形式爆发出来。"
+									]
+								}
+							]
+						}
+					]
+				}
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C",
+				"GTH"
+			],
+			"damageTags": [
+				"B",
+				"O",
+				"Y"
+			],
+			"spellcastingTags": [
+				"P"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"savingThrowForcedSpell": [
+				"魅力"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Githzerai Uniter",
+			"name": "吉斯泽莱统念者",
+			"source": "MPP",
+			"page": 31,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "aberration",
+				"tags": [
+					"gith"
+				]
+			},
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				{
+					"ac": 16,
+					"from": [
+						"灵能护体"
+					]
+				}
+			],
+			"hp": {
+				"average": 123,
+				"formula": "19d8 + 38"
+			},
+			"speed": {
+				"walk": 40
+			},
+			"str": 13,
+			"dex": 17,
+			"con": 15,
+			"int": 15,
+			"wis": 17,
+			"cha": 16,
+			"save": {
+				"str": "+4",
+				"dex": "+6",
+				"int": "+5",
+				"wis": "+6"
+			},
+			"skill": {
+				"insight": "+6",
+				"perception": "+6"
+			},
+			"passive": 16,
+			"languages": [
+				"通用语",
+				"吉斯人"
+			],
+			"cr": "7",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting (Psionics)",
+					"name": "施法（灵能）",
+					"type": "spellcasting",
+					"headerEntries": [
+						"吉斯泽莱人施展以下一道法术，无需法术成分并使用感知作为施法属性（法术豁免{@dc 14}）："
+					],
+					"will": [
+						"{@spell 法师之手}（生成隐形的手）",
+						"{@spell 识破隐形}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 异界传送}（仅自身）",
+							"{@spell 心灵遥控}"
+						]
+					},
+					"ability": "wis",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Psychic Defense",
+					"name": "灵能护体",
+					"entries": [
+						"当吉斯泽莱人未着装任何护甲也未持用盾牌时，它的AC将加上它的感知调整值。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"吉斯泽莱进行三次徒手打击或心灵冲击攻击。它可以将其中任何一次攻击替换为其安抚触摸的使用。"
+					]
+				},
+				{
+					"ENG_name": "Unarmed Strike",
+					"name": "徒手打击",
+					"entries": [
+						"{@atk mw} 命中{@hit 6}，触及：5尺，单一目标。{@h}7 ({@damage 1d8 + 3}) 钝击伤害加上10 ({@damage 3d6}) 心灵伤害。"
+					]
+				},
+				{
+					"ENG_name": "Psychic Bolt",
+					"name": "灵能矢",
+					"entries": [
+						"{@atk rs} 命中{@hit 6}，射程 60 尺，单一生物。{@h}17 ({@damage 5d6}) 心灵伤害。"
+					]
+				},
+				{
+					"ENG_name": "Pacifying Touch",
+					"name": "抚慰之触",
+					"entries": [
+						"吉斯泽莱触摸其5英尺范围内的一个可见生物。目标必须成功通过一次{@dc 14}智力豁免检定，否则吉斯泽莱将为目标选择一个行动：攻击、施法或疾走。受影响的生物在1分钟内无法执行该行动。在目标每回合结束时，它可以重复豁免检定，成功则结束此效果。成功通过豁免检定的目标在24小时内对此吉斯泽莱的安抚之触免疫。"
+					]
+				}
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C",
+				"GTH"
+			],
+			"damageTags": [
+				"B",
+				"Y"
+			],
+			"spellcastingTags": [
+				"P"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"conditionInflictSpell": [
+				"束缚"
+			],
+			"savingThrowForced": [
+				"智力"
+			],
+			"savingThrowForcedSpell": [
+				"魅力"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Hands of Havoc Fire Starter",
+			"name": "祸乱之手·纵火狂徒",
+			"source": "MPP",
+			"page": 58,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"S",
+				"M"
+			],
+			"type": "humanoid",
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				{
+					"ac": 16,
+					"from": [
+						"{@item 胸甲|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 65,
+				"formula": "10d8 + 20"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 16,
+			"dex": 14,
+			"con": 14,
+			"int": 10,
+			"wis": 16,
+			"cha": 11,
+			"save": {
+				"str": "+5",
+				"con": "+4"
+			},
+			"passive": 13,
+			"resist": [
+				"火焰"
+			],
+			"languages": [
+				"通用语加上一种额外语言"
+			],
+			"cr": "4",
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"火种投掷者进行两次混乱之锤或混乱之瓶攻击。"
+					]
+				},
+				{
+					"ENG_name": "Havoc Hammer",
+					"name": "暴乱之锤",
+					"entries": [
+						"{@atk mw} 命中{@hit 5}，触及：5尺，单一目标。{@h}7（{@damage 1d8 + 3}）钝击伤害加上9（{@damage 2d8}）火焰伤害。如果目标是一个生物，魔法火焰会附着在它身上，导致它在每个回合开始时受到3（{@damage 1d6}）火焰伤害。在它的回合上立即受到此伤害后，目标可以进行一次{@dc 13}敏捷豁免，成功则结束此效果。"
+					]
+				},
+				{
+					"ENG_name": "Havoc Flask",
+					"name": "暴乱燃烧瓶",
+					"entries": [
+						"{@atk rw} 命中{@hit 4}，射程 30/90 尺，单一目标。{@h}13 ({@damage 2d12}) 火焰伤害。如果目标是一个生物，魔法火焰会附着在其身上，在它每个回合开始时造成 3 ({@damage 1d6}) 火焰伤害。在它的回合上立即承受此伤害后，目标可以进行一次 {@dc 13} 敏捷豁免检定，成功则结束此效果。",
+						"火种投掷者投掷瓶子后，掷一个{@dice d6}；如果是3或以下，火种投掷者没有更多的瓶子可以投掷。"
+					]
+				}
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"B",
+				"F"
+			],
+			"miscTags": [
+				"MW",
+				"RW"
+			],
+			"savingThrowForced": [
+				"敏捷"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Harmonium Captain",
+			"name": "和谐营·军士队长",
+			"source": "MPP",
+			"page": 58,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"S",
+				"M"
+			],
+			"type": "humanoid",
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				{
+					"ac": 20,
+					"from": [
+						"{@item 板甲|PHB}",
+						"{@item 盾牌|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 110,
+				"formula": "17d8 + 34"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 19,
+			"dex": 10,
+			"con": 14,
+			"int": 12,
+			"wis": 16,
+			"cha": 16,
+			"save": {
+				"str": "+7",
+				"wis": "+6"
+			},
+			"skill": {
+				"perception": "+6"
+			},
+			"passive": 16,
+			"conditionImmune": [
+				"魅惑",
+				"恐慌"
+			],
+			"languages": [
+				"通用语加上一种额外语言"
+			],
+			"cr": "8",
+			"trait": [
+				{
+					"ENG_name": "Aura of Command",
+					"name": "命令灵光",
+					"entries": [
+						"船长周围30尺内的盟友对{@condition 魅惑}和{@condition 恐慌}状态免疫。当船长处于{@condition 失能}状态时，这个光环会被抑制。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"队长进行三次和谐之刃攻击。如果可用，队长还可以使用命令。"
+					]
+				},
+				{
+					"ENG_name": "Harmonium Blade",
+					"name": "和谐之刃",
+					"entries": [
+						"{@atk mw} 命中{@hit 7}，触及：5尺，单一目标。{@h}9 ({@damage 1d10 + 4}) 点穿刺伤害加上10 ({@damage 3d6}) 闪电伤害。"
+					]
+				},
+				{
+					"ENG_name": "Dictate {@recharge 5}",
+					"name": "强令执行{@recharge 5}",
+					"entries": [
+						"船长可以口头命令其60尺范围内能够看到的最多三个生物。这个魔法命令必须是采取行动或克制不采取行动（例如，\"放下你们的武器\"）。",
+						"目标必须成功通过一个 {@dc 14} 感知豁免检定，否则会陷入 {@condition 魅惑} 状态，持续1分钟。在此期间，目标会遵循船长的命令。如果目标受到伤害或成功完成了命令，效果会提前结束。如果命令对目标自身有直接危害，例如命令它走入火中，目标将自动通过豁免检定。",
+						"生物可以在每个回合结束时重复进行豁免检定，成功时结束自身上的效果。"
+					]
+				}
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"L",
+				"P"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"conditionInflict": [
+				"魅惑"
+			],
+			"savingThrowForced": [
+				"感知"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Harmonium Peacekeeper",
+			"name": "和谐营·和平卫士",
+			"source": "MPP",
+			"page": 59,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"S",
+				"M"
+			],
+			"type": "humanoid",
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				{
+					"ac": 18,
+					"from": [
+						"{@item 板甲|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 45,
+				"formula": "7d8 + 14"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 16,
+			"dex": 10,
+			"con": 14,
+			"int": 12,
+			"wis": 14,
+			"cha": 11,
+			"skill": {
+				"perception": "+4"
+			},
+			"passive": 14,
+			"languages": [
+				"通用语加上一种额外语言"
+			],
+			"cr": "3",
+			"trait": [
+				{
+					"ENG_name": "Pack Tactics",
+					"name": "集群战术",
+					"entries": [
+						"如果至少有一个和平使者的盟友在生物的5尺范围内，并且该盟友没有处于{@condition 失能}状态，那么和平使者在对生物进行攻击检定时具有优势。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Electrified Mancatcher",
+					"name": "电能捕叉",
+					"entries": [
+						"{@atk mw} {@hit 5} 命中，射程 10 英尺，一个目标。 {@h}8（{@damage 1d10 + 3}）点穿刺伤害加上 4（{@damage 1d8}）点闪电伤害。如果目标为大型或更小的生物，则其陷入{@condition 受擒}状态（逃脱 {@dc 13}）。直到{@condition 受擒}状态结束，目标处于{@condition 束缚}状态且无法传送，卫兵无法进行电气化捕人攻击，且目标在其每回合开始时受到 8（{@damage 1d10 + 3}）点闪电伤害。"
+					]
+				}
+			],
+			"traitTags": [
+				"集群战术"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"L",
+				"P"
+			],
+			"miscTags": [
+				"MW",
+				"RCH"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Heralds of Dust Remnant",
+			"name": "灰烬先驱·驻世余烬",
+			"source": "MPP",
+			"page": 59,
+			"otherSources": [
+				{
+					"source": "AATM"
+				},
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"S",
+				"M"
+			],
+			"type": "humanoid",
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				12,
+				{
+					"ac": 15,
+					"condition": "带{@spell 法师护甲}",
+					"braces": true
+				}
+			],
+			"hp": {
+				"average": 45,
+				"formula": "7d8 + 14"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 8,
+			"dex": 14,
+			"con": 15,
+			"int": 17,
+			"wis": 14,
+			"cha": 11,
+			"skill": {
+				"arcana": "+5",
+				"perception": "+4",
+				"stealth": "+6"
+			},
+			"passive": 14,
+			"resist": [
+				"黯蚀"
+			],
+			"languages": [
+				"通用语加上另外三种语言"
+			],
+			"cr": "4",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"残余物施展以下法术之一，无需材料组件，并使用智力作为施法能力（法术豁免{@dc 13}）:"
+					],
+					"will": [
+						"{@spell 法师护甲}",
+						"{@spell 法师之手}",
+						"{@spell 魔法伎俩}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 灾祸术}",
+							"{@spell 任意门}",
+							"{@spell 蛛网术}"
+						]
+					},
+					"ability": "int",
+					"displayAs": "action"
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"残余进行两次死灵涌动攻击。"
+					]
+				},
+				{
+					"ENG_name": "Necrotic Surge",
+					"name": "黯流蚀涌",
+					"entries": [
+						"{@atk ms,rs} 命中{@hit 5}，触及范围 5 尺或射程 120 尺，单一目标。{@h}14 ({@damage 2d10 + 3}) 黯蚀伤害。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Phase (2/Day)",
+					"name": "相位移动（2/日）",
+					"entries": [
+						"遗迹在保持对效果的{@status 专注}期间（就像在{@status 专注||专注于}施法一样）部分变为非物质状态。在部分非物质状态下，遗迹对钝击、穿刺和挥砍伤害具有抗性。"
+					]
+				}
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"N"
+			],
+			"damageTagsSpell": [
+				"F",
+				"O"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"conditionInflictSpell": [
+				"束缚"
+			],
+			"savingThrowForcedSpell": [
+				"魅力",
+				"敏捷"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Hexton Modron",
+			"name": "六次魔冢",
+			"source": "MPP",
+			"page": 37,
+			"otherSources": [
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"H"
+			],
+			"type": "construct",
+			"alignment": [
+				"L",
+				"N"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 17,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 209,
+				"formula": "22d12 + 66"
+			},
+			"speed": {
+				"walk": 40,
+				"fly": {
+					"number": 40,
+					"condition": "(悬浮)"
+				},
+				"canHover": true
+			},
+			"initiative": {
+				"advantageMode": "ADV"
+			},
+			"str": 19,
+			"dex": 16,
+			"con": 17,
+			"int": 19,
+			"wis": 17,
+			"cha": 15,
+			"save": {
+				"int": "+9",
+				"wis": "+8"
+			},
+			"skill": {
+				"perception": "+13"
+			},
+			"senses": [
+				"真实视觉 120 尺"
+			],
+			"passive": 23,
+			"resist": [
+				"闪电",
+				"心灵"
+			],
+			"conditionImmune": [
+				"魅惑",
+				"恐慌"
+			],
+			"languages": [
+				"所有",
+				"心灵感应 120 尺"
+			],
+			"cr": "13",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"赫克斯顿施放以下法术之一，无需材料组件，并使用智力作为施法能力（法术豁免{@dc 17}）："
+					],
+					"will": [
+						"{@spell 侦测魔法}",
+						"{@spell 解除魔法}",
+						"{@spell 修复术}（作为动作）"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 异界传送}（仅自身）",
+							"{@spell 防护善恶}"
+						]
+					},
+					"ability": "int",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Axiomatic Mind",
+					"name": "公理之念",
+					"entries": [
+						"赫克斯顿不能被迫以违背其本性或指示的方式行动。"
+					]
+				},
+				{
+					"ENG_name": "Combat Ready",
+					"name": "战斗预备",
+					"entries": [
+						"赫克斯顿在主动性骰上有优势。"
+					]
+				},
+				{
+					"ENG_name": "Disintegration",
+					"name": "解体",
+					"entries": [
+						"如果赫克斯顿死亡，它的身体会化为尘土，留下它所携带的任何物品。"
+					]
+				},
+				{
+					"ENG_name": "Legendary Resistance (4/Day)",
+					"name": "传奇抗性（4/天）",
+					"entries": [
+						"如果赫克斯顿在豁免检定上失败，它可以选择成功。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"赫克斯顿进行一次螯击攻击和两次触手攻击。"
+					]
+				},
+				{
+					"ENG_name": "Pincer",
+					"name": "钳击",
+					"entries": [
+						"{@atk mw} 命中{@hit 9}，触及10尺，单一目标。{@h}13（{@damage 2d8 + 4}）钝击伤害加上10（{@damage 3d6}）力场伤害。如果目标是一个生物，它必须成功进行一次{@dc 17}体质豁免检定，否则直到其下一回合结束时处于{@condition 失能}状态。"
+					]
+				},
+				{
+					"ENG_name": "Tentacle",
+					"name": "触须",
+					"entries": [
+						"{@atk mw} 命中{@hit 9}，触及10尺，单一目标。{@h}15 ({@damage 2d10 + 4}) 点穿刺伤害，如果目标是中型或更小的生物，它将处于{@condition 受擒}状态（逃脱{@dc 14}）。直到这个缠绕结束，十六边形不能使用这个触手对抗其他目标。十六边形有六个触手，每个都可以缠绕单一目标。"
+					]
+				}
+			],
+			"reactionHeader": [
+				"赫克斯顿每轮最多可以进行三次反应，但每回合只能进行一次。"
+			],
+			"reaction": [
+				{
+					"ENG_name": "Counter Magic",
+					"name": "反制魔法",
+					"entries": [
+						"十六边形试图打断它能看到的正在施法的生物。如果法术是3级或更低级别，它失败并且没有效果。如果法术是4级或更高级别，十六边形进行智力检定（{@dc 10} + 法术等级）。成功时，法术失败并且没有效果。"
+					]
+				},
+				{
+					"ENG_name": "Lightning Rebuke",
+					"name": "闪电呵斥",
+					"entries": [
+						"当一个位于赫克顿120英尺内的生物对其造成伤害时，赫克顿会以一道闪电魔法反击。该生物必须进行一次{@dc 17}敏捷豁免，豁免失败则受到11（{@damage 2d10}）点闪电伤害，豁免成功则受到一半伤害。"
+					]
+				}
+			],
+			"traitTags": [
+				"传奇抗性"
+			],
+			"senseTags": [
+				"U"
+			],
+			"actionTags": [
+				"多重攻击",
+				"触须"
+			],
+			"languageTags": [
+				"TP",
+				"XX"
+			],
+			"damageTags": [
+				"B",
+				"L",
+				"O",
+				"P"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"MW",
+				"RCH"
+			],
+			"savingThrowForced": [
+				"体质",
+				"敏捷"
+			],
+			"savingThrowForcedSpell": [
+				"魅力"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Hound Archon",
+			"name": "獒首神使",
+			"source": "MPP",
+			"page": 16,
+			"otherSources": [
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"M"
+			],
+			"type": "celestial",
+			"alignment": [
+				"L",
+				"G"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 15,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 65,
+				"formula": "10d8 + 20"
+			},
+			"speed": {
+				"walk": 40
+			},
+			"str": 18,
+			"dex": 12,
+			"con": 15,
+			"int": 11,
+			"wis": 14,
+			"cha": 15,
+			"save": {
+				"int": "+2",
+				"wis": "+4"
+			},
+			"skill": {
+				"insight": "+4",
+				"perception": "+6",
+				"stealth": "+3"
+			},
+			"senses": [
+				"黑暗视觉 120 尺"
+			],
+			"passive": 16,
+			"immune": [
+				"闪电"
+			],
+			"conditionImmune": [
+				"力竭",
+				"麻痹"
+			],
+			"languages": [
+				"所有"
+			],
+			"cr": "4",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"天使施放以下法术之一，无需材料组件，并使用魅力作为施法能力："
+					],
+					"will": [
+						"{@spell 侦测善恶}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 援助术}",
+							"{@spell 不灭明焰}"
+						]
+					},
+					"ability": "cha",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Aura of Menace",
+					"name": "威慑灵光",
+					"entries": [
+						"只要天使没有处于{@condition 失能}状态，天使选择的每个生物在开始其回合时，如果位于天使20尺范围内，必须进行一次{@dc 12}感知豁免检定。豁免失败的生物直到其下一回合开始时将处于{@condition 恐慌}状态。豁免成功的生物在24小时内对所有天使的威胁光环免疫。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"天使进行两次咬击攻击。它可以将其中一次攻击替换为光辉之刃攻击。"
+					]
+				},
+				{
+					"ENG_name": "Bite",
+					"name": "啃咬",
+					"entries": [
+						"{@atk mw} 命中{@hit 6}，触及5尺，单一目标。{@h}7（{@damage 1d6 + 4}）点穿刺伤害。如果目标是大型或更小的生物，它必须成功进行一次{@dc 14}力量豁免检定，否则将处于{@condition 倒地}状态。"
+					]
+				},
+				{
+					"ENG_name": "Shining Blade (True Form Only)",
+					"name": "光辉之刃（仅真身形态）",
+					"entries": [
+						"{@atk mw} 命中{@hit 6}，触及5尺，单一目标。{@h}11（{@damage 2d6 + 4}）光耀伤害。"
+					]
+				},
+				{
+					"ENG_name": "Teleport",
+					"name": "传送术",
+					"entries": [
+						"天使连同它穿戴或携带的任何装备一起传送到它能看到的120尺范围内的未被占据的空间。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Change Shape",
+					"name": "变形",
+					"entries": [
+						"天使通过魔法转变成任何中型或大型的狗或狼，同时保留其游戏具体数值（除了其大小和失去其光辉之刃攻击）。如果天使的生命值降至0点，或如果它使用附赠动作这样做，它将恢复其真实形态。"
+					]
+				}
+			],
+			"senseTags": [
+				"SD"
+			],
+			"actionTags": [
+				"多重攻击",
+				"变形生物",
+				"传送术"
+			],
+			"languageTags": [
+				"XX"
+			],
+			"damageTags": [
+				"P",
+				"R"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"conditionInflict": [
+				"恐慌"
+			],
+			"savingThrowForced": [
+				"力量",
+				"感知"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Kelubar Demodand",
+			"name": "克努巴尔魔",
+			"source": "MPP",
+			"page": 27,
+			"otherSources": [
+				{
+					"source": "SatO"
+				}
+			],
+			"size": [
+				"M"
+			],
+			"type": "fiend",
+			"alignment": [
+				"N",
+				"E"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 18,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 187,
+				"formula": "22d8 + 88"
+			},
+			"speed": {
+				"walk": 30,
+				"fly": 60
+			},
+			"str": 22,
+			"dex": 13,
+			"con": 18,
+			"int": 14,
+			"wis": 15,
+			"cha": 18,
+			"save": {
+				"dex": "+6",
+				"wis": "+7"
+			},
+			"skill": {
+				"insight": "+7"
+			},
+			"senses": [
+				"黑暗视觉 120 尺"
+			],
+			"passive": 12,
+			"resist": [
+				"冷冻",
+				"火焰"
+			],
+			"immune": [
+				"强酸",
+				"毒素"
+			],
+			"conditionImmune": [
+				"麻痹",
+				"中毒",
+				"束缚"
+			],
+			"languages": [
+				"深渊语",
+				"迪莫丹",
+				"心灵感应 120 尺"
+			],
+			"cr": "13",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"克卢巴尔施放以下法术之一，不需要材料成分，并使用魅力作为施法能力（法术豁免{@dc 17}）："
+					],
+					"will": [
+						"{@spell 隐形术}（仅自身）"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 解除魔法}",
+							"{@spell 探知术}（作为动作）"
+						]
+					},
+					"ability": "cha",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Acidic Secretions",
+					"name": "酸性分泌",
+					"entries": [
+						"一个生物若在5英尺内接触到刻路巴或对其进行近战攻击，将受到5（{@damage 2d4}）点酸蚀伤害。"
+					]
+				},
+				{
+					"ENG_name": "Boundless Movement",
+					"name": "无拘移动",
+					"entries": [
+						"克鲁巴忽略困难地形，魔法效果不能降低其速度。它可以花费5尺的移动距离自动移除自身的{@condition 受擒}状态。"
+					]
+				},
+				{
+					"ENG_name": "Magic Resistance",
+					"name": "魔法抗性",
+					"entries": [
+						"凯卢巴在对抗法术和其他魔法效果的豁免检定中具有优势。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"克卢巴尔进行两次咬击攻击。"
+					]
+				},
+				{
+					"ENG_name": "Bite",
+					"name": "啃咬",
+					"entries": [
+						"{@atk mw} 命中{@hit 11}，触及5尺，单一目标。{@h}11（{@damage 1d10 + 6}）点穿刺伤害加上18（{@damage 4d8}）强酸伤害。"
+					]
+				},
+				{
+					"ENG_name": "Spit Acid",
+					"name": "酸液喷溅",
+					"entries": [
+						"克鲁巴沿一条60尺长、5尺宽的线喷射酸液。该区域内的每个生物都必须进行一次{@dc 17}敏捷豁免检定，豁免失败则受到27（{@damage 6d8}）点强酸伤害，豁免成功则只受到一半的伤害。"
+					]
+				},
+				{
+					"ENG_name": "Summon Demodand (1/Day)",
+					"name": "召唤妖魔（1/日）",
+					"entries": [
+						"克卢巴尔有40%的几率召唤它选择的{@dice 1d2}个法拉斯图斯恶魔仆从或1个克卢巴尔恶魔仆从。被召唤的恶魔仆从出现在克卢巴尔60尺范围内的未被占据的空间内，作为克卢巴尔的盟友行动，并且不能召唤其他恶魔仆从。它将持续存在1分钟，直到它或克卢巴尔死亡，或者直到克卢巴尔作为一个动作将其解散。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Nauseating Fog {@recharge}",
+					"name": "令人作呕的雾气 {@recharge}",
+					"entries": [
+						"克鲁巴通过魔法制造出一团绿色雾气，形成一个以自身为中心120尺范围内某点的20尺半径球体。雾气持续1分钟，或者直到克鲁巴再次使用这个附赠动作。雾气区域是重度遮蔽且为困难地形。任何在其回合开始时位于雾气中或在回合中首次进入雾气的生物必须成功进行一次{@dc 17}体质豁免检定，否则直到其下一回合结束时处于{@condition 中毒}状态。"
+					]
+				}
+			],
+			"traitTags": [
+				"魔法抗性"
+			],
+			"senseTags": [
+				"SD"
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"AB",
+				"TP"
+			],
+			"damageTags": [
+				"A",
+				"P"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"AOE",
+				"MW"
+			],
+			"conditionInflictSpell": [
+				"隐形"
+			],
+			"savingThrowForced": [
+				"体质",
+				"敏捷"
+			],
+			"savingThrowForcedSpell": [
+				"感知"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Kolyarut",
+			"name": "协约者",
+			"source": "MPP",
+			"page": 34,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "construct",
+				"tags": [
+					"inevitable"
+				]
+			},
+			"alignment": [
+				"L",
+				"N"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 18,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 297,
+				"formula": "35d8 + 140"
+			},
+			"speed": {
+				"walk": 50,
+				"fly": {
+					"number": 35,
+					"condition": "(悬浮)"
+				},
+				"canHover": true
+			},
+			"str": 25,
+			"dex": 12,
+			"con": 19,
+			"int": 25,
+			"wis": 22,
+			"cha": 18,
+			"save": {
+				"int": "+13",
+				"wis": "+12",
+				"cha": "+10"
+			},
+			"skill": {
+				"history": "+13",
+				"insight": "+12",
+				"perception": "+12"
+			},
+			"senses": [
+				"黑暗视觉 60 尺"
+			],
+			"passive": 22,
+			"resist": [
+				"雷鸣",
+				{
+					"resist": [
+						"钝击",
+						"穿刺",
+						"斩击"
+					],
+					"note": "来自非魔法攻击",
+					"cond": true
+				}
+			],
+			"immune": [
+				"毒素"
+			],
+			"conditionImmune": [
+				"魅惑",
+				"力竭",
+				"恐慌",
+				"麻痹",
+				"中毒",
+				"昏迷"
+			],
+			"languages": [
+				"所有"
+			],
+			"cr": "20",
+			"trait": [
+				{
+					"ENG_name": "Immutable Form",
+					"name": "不变形态",
+					"entries": [
+						"科利亚鲁特对任何会改变其形态的法术或效果免疫。"
+					]
+				},
+				{
+					"ENG_name": "Legendary Resistance (4/Day)",
+					"name": "传奇抗性（4/天）",
+					"entries": [
+						"如果科利亚鲁特未能通过一次豁免检定，它可以选择成功。"
+					]
+				},
+				{
+					"ENG_name": "Magic Resistance",
+					"name": "魔法抗性",
+					"entries": [
+						"科利亚鲁特在对抗法术和其他魔法效果的豁免检定上有优势。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"科利亚鲁特进行四次无误之刃攻击。"
+					]
+				},
+				{
+					"ENG_name": "Unerring Blade",
+					"name": "完美剑刃",
+					"entries": [
+						"{@atk mw} 自动命中，触及5尺，单一目标。{@h}24点力场伤害加上以下效果之一（选择一个或掷一个{@dice d6}）：",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"ENG_name": "1-2: Disarm",
+									"name": "1-2: 解除武装",
+									"type": "item",
+									"entries": [
+										"目标掉落一件科利亚鲁特选择的物品。"
+									]
+								},
+								{
+									"ENG_name": "3-4: Imbalance",
+									"name": "3-4: 失衡",
+									"type": "item",
+									"entries": [
+										"目标直到科利亚鲁特下一回合开始前不能进行反应动作。"
+									]
+								},
+								{
+									"ENG_name": "5-6: Push",
+									"name": "5-6: 推动",
+									"type": "item",
+									"entries": [
+										"如果目标是大型或更小的体型，目标会被推向远离科利亚鲁特最多15尺。"
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"ENG_name": "Edict of Blades {@recharge 5}",
+					"name": "刃之法令 {@recharge 5}",
+					"entries": [
+						"科利亚鲁特以它的速度移动，不会引发借机攻击，并且可以对它经过的每个生物进行一次不偏不倚的剑刃攻击。每当它在这次移动中用不偏不倚的剑刃攻击命中一个生物时，该生物身上的所有5级或更低级别的法术都会结束，并且该生物在科利亚鲁特下一回合结束前处于{@condition 失能}状态。"
+					]
+				},
+				{
+					"ENG_name": "Plane Shift (3/Day)",
+					"name": "位面转移（每日3次）",
+					"entries": [
+						"科利亚鲁特施放{@spell 异界传送}法术，不需要材料成分，并使用智力作为施法能力。科利亚鲁特可以正常施放法术，或者它可以对60尺范围内它能看到的不愿意的生物施放法术。如果它使用后者选项，目标生物必须成功进行一次{@dc 18}魅力豁免检定，否则将被传送到印记城和谐大厅中的传送圈。"
+					]
+				}
+			],
+			"reaction": [
+				{
+					"ENG_name": "Parry",
+					"name": "格挡",
+					"entries": [
+						"科利亚鲁特在其护甲等级（AC）上对一次会命中它的攻击骰额外增加6点。这样做时，科利亚鲁特必须能看到攻击者，并且必须手持近战武器。"
+					]
+				}
+			],
+			"traitTags": [
+				"不变形态",
+				"传奇抗性",
+				"魔法抗性"
+			],
+			"senseTags": [
+				"D"
+			],
+			"actionTags": [
+				"多重攻击",
+				"格挡"
+			],
+			"languageTags": [
+				"XX"
+			],
+			"damageTags": [
+				"O"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"savingThrowForced": [
+				"魅力"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Lantern Archon",
+			"name": "圣光神使",
+			"source": "MPP",
+			"page": 17,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"S"
+			],
+			"type": "celestial",
+			"alignment": [
+				"L",
+				"G"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				13
+			],
+			"hp": {
+				"average": 22,
+				"formula": "5d6 + 5"
+			},
+			"speed": {
+				"walk": 0,
+				"fly": {
+					"number": 60,
+					"condition": "(悬浮)"
+				},
+				"canHover": true
+			},
+			"str": 1,
+			"dex": 16,
+			"con": 12,
+			"int": 6,
+			"wis": 12,
+			"cha": 13,
+			"skill": {
+				"perception": "+3"
+			},
+			"senses": [
+				"黑暗视觉 120 尺"
+			],
+			"passive": 13,
+			"resist": [
+				{
+					"resist": [
+						"钝击",
+						"穿刺",
+						"斩击"
+					],
+					"note": "来自非魔法攻击",
+					"cond": true
+				}
+			],
+			"immune": [
+				"闪电",
+				"光耀"
+			],
+			"conditionImmune": [
+				"力竭",
+				"受擒",
+				"麻痹",
+				"倒地",
+				"束缚"
+			],
+			"languages": [
+				"所有"
+			],
+			"cr": "2",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"天使施放以下法术之一，无需材料组件，并使用魅力作为施法能力："
+					],
+					"will": [
+						"{@spell 侦测善恶}"
+					],
+					"daily": {
+						"1": [
+							"{@spell 援助术}"
+						]
+					},
+					"ability": "cha",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Aura of Menace",
+					"name": "威慑灵光",
+					"entries": [
+						"只要天使没有处于{@condition 失能}状态，天使选择的每个生物在开始其回合时，如果位于天使20尺范围内，必须进行一次{@dc 11}感知豁免检定。豁免失败的生物直到其下一回合开始时将处于{@condition 恐慌}状态。豁免成功的生物在24小时内对所有天使的威胁光环免疫。"
+					]
+				},
+				{
+					"ENG_name": "Illumination",
+					"name": "照明",
+					"entries": [
+						"天使在30尺半径内散发明亮光线，并在额外的30尺内散发微光。"
+					]
+				},
+				{
+					"ENG_name": "Incorporeal Movement",
+					"name": "虚体移动",
+					"entries": [
+						"这位使徒可以穿过生物和物体，如同它们是困难地形。如果它在物体内部结束回合，它将受到5点（{@damage 1d10}）力场伤害。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"天使进行两次光辉打击攻击。它可以将一次攻击替换为使用传送。"
+					]
+				},
+				{
+					"ENG_name": "Radiant Strike",
+					"name": "光耀打击",
+					"entries": [
+						"{@atk mw,rw} 命中{@hit 5}，触及5尺或远程射程60尺，单一目标。{@h}6 ({@damage 1d6 + 3})光耀伤害。"
+					]
+				},
+				{
+					"ENG_name": "Teleport",
+					"name": "传送术",
+					"entries": [
+						"天使连同它穿戴或携带的任何装备一起传送到它能看到的120尺范围内的未被占据的空间。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Shift Radiance",
+					"name": "切换光耀",
+					"entries": [
+						"天使减少其照明强度，只在5尺半径内散发出微弱的光线，或者它将光线恢复到完整强度。"
+					]
+				}
+			],
+			"traitTags": [
+				"照明",
+				"虚体移动"
+			],
+			"senseTags": [
+				"SD"
+			],
+			"actionTags": [
+				"多重攻击",
+				"传送术"
+			],
+			"languageTags": [
+				"XX"
+			],
+			"damageTags": [
+				"O",
+				"R"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"AOE",
+				"MW",
+				"RW"
+			],
+			"conditionInflict": [
+				"恐慌"
+			],
+			"savingThrowForced": [
+				"感知"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Maelephant",
+			"name": "魔象人",
+			"source": "MPP",
+			"page": 35,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"L"
+			],
+			"type": "fiend",
+			"alignment": [
+				"L",
+				"E"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 15,
+					"from": [
+						"{@item 半身板甲|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 161,
+				"formula": "17d10 + 68"
+			},
+			"speed": {
+				"walk": 40
+			},
+			"str": 19,
+			"dex": 10,
+			"con": 18,
+			"int": 10,
+			"wis": 16,
+			"cha": 12,
+			"save": {
+				"str": "+8",
+				"con": "+8"
+			},
+			"skill": {
+				"perception": "+7"
+			},
+			"senses": [
+				"黑暗视觉 120 尺"
+			],
+			"passive": 17,
+			"resist": [
+				"强酸",
+				"火焰",
+				"闪电"
+			],
+			"immune": [
+				"毒素"
+			],
+			"conditionImmune": [
+				"恐慌",
+				"中毒"
+			],
+			"languages": [
+				"炼狱语"
+			],
+			"cr": "10",
+			"trait": [
+				{
+					"ENG_name": "Magic Resistance",
+					"name": "魔法抗性",
+					"entries": [
+						"猛犸象对法术和其他魔法效果的豁免检定具有优势。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"犸象进行一次带刺象鼻攻击和两次长柄斧攻击。"
+					]
+				},
+				{
+					"ENG_name": "Barbed Trunk",
+					"name": "钩刺象鼻",
+					"entries": [
+						"{@atk mw} 命中{@hit 8}，触及10尺，单一目标。{@h}13 ({@damage 2d8 + 4}) 点穿刺伤害加上13 ({@damage 2d12})毒素伤害。如果目标是中型或更小的生物，它将处于{@condition 受擒}状态（逃脱{@dc 14}）。直到这个缠绕结束，目标将处于{@condition 束缚}状态。在它缠绕生物的同时，maelephant不能使用其带刺的象鼻攻击其他生物。"
+					]
+				},
+				{
+					"ENG_name": "Glaive",
+					"name": "长柄刀",
+					"entries": [
+						"{@atk mw} 命中{@hit 8}，触及10尺，单一目标。{@h}15（{@damage 2d10 + 4}）挥砍伤害。"
+					]
+				},
+				{
+					"ENG_name": "Mind Poison {@recharge 5}",
+					"name": "心灵毒素 {@recharge 5}",
+					"entries": [
+						"犸象从它的象鼻中排出有毒气体，形成一个60尺的锥形区域。该区域内的每个生物都必须进行一次{@dc 16}体质豁免检定。豁免失败的生物将受到39（{@damage 6d12}）点毒素伤害，并处于{@condition 中毒}状态。以这种方式{@condition 中毒}的生物将失去所有武器和技能熟练度，不能施法，不能理解语言，并且在智力豁免检定上具有劣势。目标可以在每个回合结束时重复豁免检定，成功则结束自身的效果。豁免成功的生物只受到一半的伤害，并且在24小时内对这头犸象的精神毒素免疫。"
+					]
+				}
+			],
+			"attachedItems": [
+				"长柄刀|PHB"
+			],
+			"traitTags": [
+				"魔法抗性"
+			],
+			"senseTags": [
+				"SD"
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"I"
+			],
+			"damageTags": [
+				"I",
+				"P",
+				"S"
+			],
+			"miscTags": [
+				"AOE",
+				"MLW",
+				"MW",
+				"RCH"
+			],
+			"conditionInflict": [
+				"中毒"
+			],
+			"savingThrowForced": [
+				"体质"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Mercykiller Bloodhound",
+			"name": "屠悯会·嗜血猎手",
+			"source": "MPP",
+			"page": 60,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"S",
+				"M"
+			],
+			"type": "humanoid",
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				{
+					"ac": 18,
+					"from": [
+						"{@item 板甲|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 104,
+				"formula": "16d8 + 48"
+			},
+			"speed": {
+				"walk": 40
+			},
+			"str": 17,
+			"dex": 12,
+			"con": 16,
+			"int": 12,
+			"wis": 15,
+			"cha": 8,
+			"skill": {
+				"perception": "+8",
+				"survival": "+8"
+			},
+			"passive": 18,
+			"languages": [
+				"通用语加上一种额外语言"
+			],
+			"cr": "7",
+			"trait": [
+				{
+					"ENG_name": "Portal Sense",
+					"name": "传送门感知",
+					"entries": [
+						"血猎犬能感知到自身周围30尺内传送门的存在，包括未激活的传送门，并且本能地知道每个传送门的目的地。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"血猎犬进行三次爪形手套攻击。"
+					]
+				},
+				{
+					"ENG_name": "Clawed Gauntlet",
+					"name": "铠爪击",
+					"entries": [
+						"{@atk mw} 命中{@hit 6}，触及5尺，单一目标。{@h}7（{@damage 1d8 + 3}）挥砍伤害加上10（{@damage 3d6}）黯蚀伤害。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Marked for Pursuit (3/Day)",
+					"name": "追击标记（每日3次）",
+					"entries": [
+						"血猎犬试图在其30尺范围内可以看到的生物上放置一个魔法标记。目标必须成功进行一次{@dc 13}魅力豁免检定，否则将被诅咒24小时。任何失去生命值的生物在这次豁免检定上处于劣势。以这种方式被诅咒的生物，只要两者存在于同一存在位面上，血猎犬就能感知目标的方向和距离。如果目标不在同一个位面上，血猎犬知道目标所在的位面。"
+					]
+				}
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"N",
+				"S"
+			],
+			"miscTags": [
+				"CUR",
+				"MW"
+			],
+			"savingThrowForced": [
+				"魅力"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Mind's Eye Matter Smith",
+			"name": "心灵之眼·造物魔匠",
+			"source": "MPP",
+			"page": 60,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"S",
+				"M"
+			],
+			"type": "humanoid",
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				12,
+				{
+					"ac": 15,
+					"condition": "带{@spell 法师护甲}",
+					"braces": true
+				}
+			],
+			"hp": {
+				"average": 78,
+				"formula": "12d8 + 24"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 10,
+			"dex": 14,
+			"con": 14,
+			"int": 14,
+			"wis": 14,
+			"cha": 16,
+			"save": {
+				"int": "+4",
+				"cha": "+5"
+			},
+			"skill": {
+				"investigation": "+4",
+				"perception": "+6"
+			},
+			"passive": 16,
+			"languages": [
+				"通用语加上另外两种语言"
+			],
+			"cr": "4",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"物质工匠施放以下法术之一，使用魅力作为施法能力："
+					],
+					"will": [
+						"{@spell 法师护甲}",
+						"{@spell 法师之手}",
+						"{@spell 魔法伎俩}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 造粮术}",
+							"{@spell 鬼斧神工}（作为动作）"
+						]
+					},
+					"ability": "cha",
+					"displayAs": "action"
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"物质术士进行两次显现力量攻击。"
+					]
+				},
+				{
+					"ENG_name": "Manifested Force",
+					"name": "显形之力",
+					"entries": [
+						"{@atk ms,rs} 命中{@hit 5}，触及5尺或远程射程120尺，单一目标。{@h}10（{@damage 2d6 + 3}）力场伤害。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Planar Smithing",
+					"name": "铸界为物",
+					"entries": [
+						"物质术士通过魔法操控其所在存在位面的能量，产生以下效果之一（选择一个或掷一个{@dice d4}）：",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"ENG_name": "1-2: Chains",
+									"name": "1-2: 链条",
+									"type": "item",
+									"entries": [
+										"物质工匠在自己周围30尺内能看到的生物周围创造出幽灵般的束缚。目标必须成功进行一次{@dc 13}敏捷豁免检定，否则直到其下一回合结束时处于{@condition 束缚}状态。"
+									]
+								},
+								{
+									"ENG_name": "3-4: Magic Shield",
+									"name": "3-4: 魔法盾牌",
+									"type": "item",
+									"entries": [
+										"物质铁匠召唤出一个漂浮的灵质盾牌，使物质铁匠的AC获得+5加值，直到铁匠的下一个回合开始时盾牌消失。当盾牌被召唤时，第一次错失近战攻击掷骰的生物将受到7（{@damage 2d6}）点力场伤害。"
+									]
+								}
+							]
+						}
+					]
+				}
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C",
+				"X"
+			],
+			"damageTags": [
+				"O"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"conditionInflict": [
+				"束缚"
+			],
+			"savingThrowForced": [
+				"敏捷"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Musteval Guardinal",
+			"name": "鼠首天",
+			"source": "MPP",
+			"page": 33,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"S"
+			],
+			"type": "celestial",
+			"alignment": [
+				"N",
+				"G"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				13
+			],
+			"hp": {
+				"average": 38,
+				"formula": "11d6"
+			},
+			"speed": {
+				"walk": 35
+			},
+			"str": 12,
+			"dex": 16,
+			"con": 11,
+			"int": 14,
+			"wis": 15,
+			"cha": 14,
+			"save": {
+				"dex": "+5",
+				"cha": "+4"
+			},
+			"skill": {
+				"perception": "+6",
+				"stealth": "+7"
+			},
+			"passive": 16,
+			"resist": [
+				"光耀"
+			],
+			"conditionImmune": [
+				"恐慌"
+			],
+			"languages": [
+				"天界生物",
+				"通用语"
+			],
+			"cr": "2",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"穆斯瓦夫施放以下法术之一，无需材料组件，并使用魅力作为施法能力："
+					],
+					"will": [
+						"{@spell 舞光术}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 易容术}",
+							"{@spell 隐形术}"
+						]
+					},
+					"ability": "cha",
+					"displayAs": "action"
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"musteval进行两次骨刃攻击。"
+					]
+				},
+				{
+					"ENG_name": "Bone Blade",
+					"name": "骨质利刃",
+					"entries": [
+						"{@atk mw} 命中{@hit 5}，触及5尺，单一目标。{@h}6（{@damage 1d6 + 3}）挥砍伤害加上3（{@damage 1d6}）光耀伤害。"
+					]
+				}
+			],
+			"reaction": [
+				{
+					"ENG_name": "Skirmish Movement",
+					"name": "散兵移动",
+					"entries": [
+						"当一个生物在其回合结束时处于musteval的5尺范围内，musteval可以移动至多其速度的一半。这种移动不会引发借机攻击。"
+					]
+				}
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C",
+				"CE"
+			],
+			"damageTags": [
+				"R",
+				"S"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"conditionInflictSpell": [
+				"隐形"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Nonaton Modron",
+			"name": "九次魔冢",
+			"source": "MPP",
+			"page": 38,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"L"
+			],
+			"type": "construct",
+			"alignment": [
+				"L",
+				"N"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 16,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 161,
+				"formula": "19d10 + 57"
+			},
+			"speed": {
+				"walk": 30,
+				"fly": {
+					"number": 30,
+					"condition": "(悬浮)"
+				},
+				"canHover": true
+			},
+			"initiative": {
+				"advantageMode": "ADV"
+			},
+			"str": 18,
+			"dex": 13,
+			"con": 16,
+			"int": 16,
+			"wis": 16,
+			"cha": 13,
+			"save": {
+				"int": "+7",
+				"wis": "+7"
+			},
+			"skill": {
+				"investigation": "+7",
+				"perception": "+11"
+			},
+			"senses": [
+				"真实视觉 120 尺"
+			],
+			"passive": 21,
+			"languages": [
+				"魔冢",
+				"心灵感应 120 尺"
+			],
+			"cr": "10",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"诺纳顿施放以下法术之一，无需材料组件，并使用智力作为施法能力（法术豁免{@dc 15}）："
+					],
+					"will": [
+						"{@spell 侦测魔法}",
+						"{@spell 解除魔法}",
+						"{@spell 修复术}（作为动作）"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 异界传送}（仅自身）",
+							"{@spell 防护善恶}"
+						]
+					},
+					"ability": "int",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Axiomatic Mind",
+					"name": "公理之念",
+					"entries": [
+						"九头蛇不能被强迫以违背其天性或指令的方式行动。"
+					]
+				},
+				{
+					"ENG_name": "Combat Ready",
+					"name": "战斗预备",
+					"entries": [
+						"诺纳顿在主动性骰上有优势。"
+					]
+				},
+				{
+					"ENG_name": "Disintegration",
+					"name": "解体",
+					"entries": [
+						"如果诺纳顿死亡，它的身体会化为尘土，留下它所携带的任何物品。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"九头蛇进行三次臂膀攻击，并使用真理之柱或施法。"
+					]
+				},
+				{
+					"ENG_name": "Arm",
+					"name": "臂击",
+					"entries": [
+						"{@atk mw} 命中{@hit 8}，触及10尺，单一目标。{@h}13（{@damage 2d8 + 4}）点穿刺伤害，如果目标是中体型或更小的生物，它将处于{@condition 受擒}状态（逃脱{@dc 14}）。直到这次缠绕结束，诺纳顿不能使用这个手臂对其他目标进行攻击。诺纳顿有九个手臂，每个手臂都可以缠绕单一目标。"
+					]
+				},
+				{
+					"ENG_name": "Pillar of Truth",
+					"name": "诚实之柱",
+					"entries": [
+						"非纳顿选择它可见的60英尺内地面上的一个点。一个60英尺高、20英尺半径的魔法力场圆柱从该点升起。该区域内的每个生物都必须进行一个{@dc 15}的敏捷豁免检定。若豁免失败，生物将受到21（{@damage 6d6}）点力场伤害，并且该生物将恢复至其原始形态（如果它处于不同的形态），并且在其下一个回合结束前无法改变形态。若豁免成功，生物仅受到一半的伤害。"
+					]
+				}
+			],
+			"senseTags": [
+				"U"
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"OTH",
+				"TP"
+			],
+			"damageTags": [
+				"O",
+				"P"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"AOE",
+				"MW",
+				"RCH"
+			],
+			"savingThrowForced": [
+				"敏捷"
+			],
+			"savingThrowForcedSpell": [
+				"魅力"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Octon Modron",
+			"name": "八次魔冢",
+			"source": "MPP",
+			"page": 40,
+			"otherSources": [
+				{
+					"source": "SatO"
+				}
+			],
+			"size": [
+				"L"
+			],
+			"type": "construct",
+			"alignment": [
+				"L",
+				"N"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 18,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 187,
+				"formula": "22d10 + 66"
+			},
+			"speed": {
+				"walk": 30,
+				"fly": {
+					"number": 30,
+					"condition": "(悬浮)"
+				},
+				"swim": 30,
+				"canHover": true
+			},
+			"initiative": {
+				"advantageMode": "ADV"
+			},
+			"str": 18,
+			"dex": 14,
+			"con": 17,
+			"int": 17,
+			"wis": 16,
+			"cha": 14,
+			"save": {
+				"int": "+7",
+				"wis": "+7"
+			},
+			"skill": {
+				"perception": "+11"
+			},
+			"senses": [
+				"真实视觉 120 尺"
+			],
+			"passive": 21,
+			"resist": [
+				"心灵"
+			],
+			"languages": [
+				"魔冢",
+				"心灵感应 120 尺"
+			],
+			"cr": "11",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"八爪鱼施放以下法术之一，不需要材料成分，并使用智力作为施法能力（法术豁免{@dc 15}）："
+					],
+					"will": [
+						"{@spell 侦测魔法}",
+						"{@spell 解除魔法}",
+						"{@spell 修复术}（作为动作）"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 异界传送}（仅自身）",
+							"{@spell 防护善恶}"
+						]
+					},
+					"ability": "int",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Axiomatic Mind",
+					"name": "公理之念",
+					"entries": [
+						"八爪鱼不能被迫以违背其本性或指示的方式行动。"
+					]
+				},
+				{
+					"ENG_name": "Combat Ready",
+					"name": "战斗预备",
+					"entries": [
+						"八爪鱼在先攻检定上具有优势。"
+					]
+				},
+				{
+					"ENG_name": "Disintegration",
+					"name": "解体",
+					"entries": [
+						"如果八爪鱼死亡，它的身体会化为尘土，留下它所携带的任何物品。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"八爪鱼进行三次触手攻击。"
+					]
+				},
+				{
+					"ENG_name": "Tentacle",
+					"name": "触须",
+					"entries": [
+						"{@atk mw} 命中{@hit 8}，触及10尺，单一目标。{@h}14 ({@damage 3d6 + 4}) 钝击伤害加上9 ({@damage 2d8}) 闪电伤害。"
+					]
+				},
+				{
+					"ENG_name": "Whirlwind of Tentacles {@recharge 5}",
+					"name": "触手旋风 {@recharge 5}",
+					"entries": [
+						"八爪鱼迅速伸展并旋转其触手环。八爪鱼周围20尺内的每个生物都必须成功进行一次{@dc 16}力量豁免检定，否则会被直线拉向八爪鱼最多10尺。然后，八爪鱼对每个在其10尺范围内的生物进行两次触手攻击。"
+					]
+				}
+			],
+			"senseTags": [
+				"U"
+			],
+			"actionTags": [
+				"多重攻击",
+				"触须"
+			],
+			"languageTags": [
+				"OTH",
+				"TP"
+			],
+			"damageTags": [
+				"B",
+				"L"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"AOE",
+				"MW",
+				"RCH"
+			],
+			"savingThrowForced": [
+				"力量"
+			],
+			"savingThrowForcedSpell": [
+				"魅力"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Planar Incarnate",
+			"name": "位面显化",
+			"source": "MPP",
+			"page": 41,
+			"size": [
+				"G"
+			],
+			"type": {
+				"type": {
+					"choose": [
+						"celestial",
+						"fiend"
+					]
+				}
+			},
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				{
+					"ac": 20,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 333,
+				"formula": "18d20 + 144"
+			},
+			"speed": {
+				"walk": 40,
+				"fly": 40
+			},
+			"str": 27,
+			"dex": 10,
+			"con": 26,
+			"int": 15,
+			"wis": 20,
+			"cha": 20,
+			"skill": {
+				"perception": "+12"
+			},
+			"senses": [
+				"真实视觉 120 尺"
+			],
+			"passive": 22,
+			"immune": [
+				"黯蚀",
+				"毒素",
+				"光耀",
+				{
+					"immune": [
+						"钝击",
+						"穿刺",
+						"斩击"
+					],
+					"note": "来自非魔法攻击",
+					"cond": true
+				}
+			],
+			"conditionImmune": [
+				"魅惑",
+				"力竭",
+				"恐慌",
+				"受擒",
+				"麻痹",
+				"石化",
+				"中毒",
+				"束缚",
+				"震慑",
+				"昏迷"
+			],
+			"languages": [
+				"所有"
+			],
+			"cr": "22",
+			"trait": [
+				{
+					"ENG_name": "Legendary Resistance (3/Day)",
+					"name": "传奇抗性 (3/日)",
+					"entries": [
+						"如果化身未能通过一次豁免检定，它可以选择成功。"
+					]
+				},
+				{
+					"ENG_name": "Magic Resistance",
+					"name": "魔法抗性",
+					"entries": [
+						"化身在对抗法术和其他魔法效果的豁免检定上有优势。"
+					]
+				},
+				{
+					"ENG_name": "Planar Form",
+					"name": "位面形态",
+					"entries": [
+						"在上层界的化身是天界生物。在下层界的化身是恶魔。"
+					]
+				},
+				{
+					"ENG_name": "Siege Monster",
+					"name": "攻城怪物",
+					"entries": [
+						"化身对物体和结构造成双倍伤害。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"化身进行两次猛击或能量弹攻击。"
+					]
+				},
+				{
+					"ENG_name": "Slam",
+					"name": "猛击",
+					"entries": [
+						"{@atk mw} 命中{@hit 15}，触及15尺，单一目标。{@h}27 ({@damage 3d12 + 8})力场伤害。"
+					]
+				},
+				{
+					"ENG_name": "Energy Bolt",
+					"name": "能量束",
+					"entries": [
+						"{@atk rs} {@hit 12} 命中, 射程120英尺, 单一目标. {@h}32 ({@damage 5d12}) 如果化身是魔鬼则为暗蚀伤害, 如果化身是天使则为光耀伤害."
+					]
+				},
+				{
+					"ENG_name": "Planar Exhalation {@recharge 5}",
+					"name": "位面呼气{@recharge 5}",
+					"entries": [
+						"化身呼出与其位面相符的浓缩能量，形成一个60英尺的锥形区域。区域内的每个生物必须进行一次{@dc 23}的体质豁免。若豁免失败，如果该化身为邪魔，则生物受到52（{@damage 8d12}）点暗蚀伤害；如果该化身为天界生物，则生物受到相同数值的光耀伤害，并且在化身的下一回合结束前陷入{@condition 目盲}状态。若豁免成功，生物仅受到一半伤害。"
+					]
+				}
+			],
+			"reactionHeader": [
+				"化身每轮最多可以进行三次反应，但每回合只能进行一次。"
+			],
+			"reaction": [
+				{
+					"ENG_name": "Searing Gaze",
+					"name": "焦灼凝视",
+					"entries": [
+						"作为对被攻击骰命中的响应，化身将其魔法目光转向自身120尺范围内能看到的一个生物，并命令它自燃。目标必须成功进行一次{@dc 20}感知豁免检定，否则将受到16（{@damage 3d10}）点火焰伤害。"
+					]
+				},
+				{
+					"ENG_name": "Teleport",
+					"name": "传送术",
+					"entries": [
+						"化身在看到生物结束其回合后，会立即传送至其能看到的未被占据的空间，传送距离最多60尺。"
+					]
+				}
+			],
+			"traitTags": [
+				"传奇抗性",
+				"魔法抗性",
+				"攻城怪物"
+			],
+			"senseTags": [
+				"U"
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"XX"
+			],
+			"damageTags": [
+				"F",
+				"N",
+				"O"
+			],
+			"miscTags": [
+				"AOE",
+				"MW",
+				"RCH"
+			],
+			"conditionInflict": [
+				"目盲"
+			],
+			"savingThrowForced": [
+				"体质",
+				"感知"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Razorvine Blight",
+			"name": "枯刃藤怪",
+			"source": "MPP",
+			"page": 42,
+			"otherSources": [
+				{
+					"source": "SatO"
+				}
+			],
+			"size": [
+				"M"
+			],
+			"type": "plant",
+			"alignment": [
+				"N",
+				"E"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				12
+			],
+			"hp": {
+				"average": 27,
+				"formula": "5d8 + 5"
+			},
+			"speed": {
+				"walk": 30,
+				"climb": 30
+			},
+			"str": 10,
+			"dex": 15,
+			"con": 13,
+			"int": 5,
+			"wis": 10,
+			"cha": 3,
+			"skill": {
+				"stealth": "+4"
+			},
+			"senses": [
+				"盲视 60 尺（不能看到这个半径之外）"
+			],
+			"passive": 10,
+			"conditionImmune": [
+				"目盲",
+				"耳聋"
+			],
+			"languages": [
+				"理解通用语但不能说话"
+			],
+			"cr": "1",
+			"trait": [
+				{
+					"ENG_name": "False Appearance",
+					"name": "拟形",
+					"entries": [
+						"如果枯萎在战斗开始时保持静止，它在主动性骰上有优势。如果一个生物没有观察到枯萎移动或行动，该生物必须成功进行一次{@dc 18}智力（{@skill 调查}）检查，以辨别枯萎是有生命的。"
+					]
+				},
+				{
+					"ENG_name": "Spider Climb",
+					"name": "蛛行术",
+					"entries": [
+						"枯萎能够攀爬困难的表面，包括在天花板上倒挂，无需进行属性检定。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"枯萎进行两次爪击攻击。"
+					]
+				},
+				{
+					"ENG_name": "Claw",
+					"name": "爪击",
+					"entries": [
+						"{@atk mw} {@hit 4} 命中（若目标失去任何生命值则有优势），触及10尺，一个目标。{@h}5（{@damage 1d6 + 2}）点挥砍伤害。"
+					]
+				},
+				{
+					"ENG_name": "Life-Draining Vines {@recharge}",
+					"name": "生命吸取藤蔓{@recharge}",
+					"entries": [
+						"蛇形藤蔓从枯萎中爆发出来。它周围10尺内的每个生物都必须进行一次{@dc 12}敏捷豁免检定，失败则受到9 ({@damage 2d8}) 挥砍伤害，成功则只受到一半的伤害。如果至少有一个未通过这次豁免的生物不是构装生物或不死生物，枯萎将恢复9点生命值。"
+					]
+				}
+			],
+			"traitTags": [
+				"拟形",
+				"蛛行术"
+			],
+			"senseTags": [
+				"B"
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C",
+				"CS"
+			],
+			"damageTags": [
+				"S"
+			],
+			"miscTags": [
+				"AOE",
+				"MW",
+				"RCH"
+			],
+			"savingThrowForced": [
+				"敏捷"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Septon Modron",
+			"name": "七次魔冢",
+			"source": "MPP",
+			"page": 40,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"L"
+			],
+			"type": "construct",
+			"alignment": [
+				"L",
+				"N"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 17,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 204,
+				"formula": "24d10 + 72"
+			},
+			"speed": {
+				"walk": 30,
+				"fly": {
+					"number": 30,
+					"condition": "(悬浮)"
+				},
+				"swim": 30,
+				"canHover": true
+			},
+			"initiative": {
+				"advantageMode": "ADV"
+			},
+			"str": 18,
+			"dex": 15,
+			"con": 17,
+			"int": 18,
+			"wis": 16,
+			"cha": 14,
+			"save": {
+				"int": "+8",
+				"wis": "+7"
+			},
+			"skill": {
+				"perception": "+11"
+			},
+			"senses": [
+				"真实视觉 120 尺"
+			],
+			"passive": 21,
+			"resist": [
+				"闪电",
+				"心灵"
+			],
+			"languages": [
+				"所有",
+				"心灵感应 120 尺"
+			],
+			"cr": "12",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"赛普顿施放以下法术之一，无需材料组件，并使用智力作为施法能力（法术豁免{@dc 16}）："
+					],
+					"will": [
+						"{@spell 侦测魔法}",
+						"{@spell 解除魔法}",
+						"{@spell 修复术}（作为动作）"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 异界传送}（仅自身）",
+							"{@spell 防护善恶}",
+							"{@spell 短讯术}"
+						]
+					},
+					"ability": "int",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Axiomatic Mind",
+					"name": "公理之念",
+					"entries": [
+						"赛普顿不能被迫以与其本性或指示相反的方式行动。"
+					]
+				},
+				{
+					"ENG_name": "Combat Ready",
+					"name": "战斗预备",
+					"entries": [
+						"Septon在先攻检定上具有优势。"
+					]
+				},
+				{
+					"ENG_name": "Disintegration",
+					"name": "解体",
+					"entries": [
+						"如果赛普顿死亡，它的身体会化为尘土，留下它携带的任何物品。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"赛普顿进行四次触手攻击，并使用雷电网络或施法。"
+					]
+				},
+				{
+					"ENG_name": "Tentacle",
+					"name": "触须",
+					"entries": [
+						"{@atk mw} 命中{@hit 8}，触及10尺，单一目标。{@h}15 ({@damage 2d10 + 4}) 点穿刺伤害，如果目标是中型或更小的生物，它将处于{@condition 受擒}状态（逃脱{@dc 14}）。直到这个缠绕结束，Septon不能使用这个触手对抗其他目标。Septon有七个触手，每个都可以缠绕单一目标。"
+					]
+				},
+				{
+					"ENG_name": "Lightning Network",
+					"name": "闪电网",
+					"entries": [
+						"赛普顿召唤了一个发电站，这个发电站是一个以它自身为中心的30尺立方体，随后消散。在该区域内的每个生物都必须进行一次{@dc 16}敏捷豁免检定。豁免失败，生物受到33（{@damage 6d10}）点闪电伤害，并在1分钟内处于{@condition 震慑}状态。豁免成功，生物只受到一半的伤害。处于{@condition 震慑}状态的生物可以在每个回合结束时重复豁免检定，成功则结束自身的效果。"
+					]
+				}
+			],
+			"senseTags": [
+				"U"
+			],
+			"actionTags": [
+				"多重攻击",
+				"触须"
+			],
+			"languageTags": [
+				"TP",
+				"XX"
+			],
+			"damageTags": [
+				"L",
+				"P"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"AOE",
+				"MW",
+				"RCH"
+			],
+			"conditionInflict": [
+				"震慑"
+			],
+			"savingThrowForced": [
+				"敏捷"
+			],
+			"savingThrowForcedSpell": [
+				"魅力"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Shator Demodand",
+			"name": "煞托魔",
+			"source": "MPP",
+			"page": 28,
+			"otherSources": [
+				{
+					"source": "SatO"
+				}
+			],
+			"size": [
+				"L"
+			],
+			"type": "fiend",
+			"alignment": [
+				"N",
+				"E"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 19,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 195,
+				"formula": "23d10 + 69"
+			},
+			"speed": {
+				"walk": 30,
+				"fly": 60
+			},
+			"str": 24,
+			"dex": 15,
+			"con": 17,
+			"int": 21,
+			"wis": 16,
+			"cha": 20,
+			"save": {
+				"dex": "+7",
+				"wis": "+8"
+			},
+			"skill": {
+				"perception": "+13",
+				"stealth": "+7"
+			},
+			"senses": [
+				"真实视觉 120 尺"
+			],
+			"passive": 23,
+			"resist": [
+				"冷冻",
+				"火焰"
+			],
+			"immune": [
+				"强酸",
+				"毒素"
+			],
+			"conditionImmune": [
+				"魅惑",
+				"恐慌",
+				"麻痹",
+				"中毒",
+				"束缚"
+			],
+			"languages": [
+				"深渊语",
+				"通用语",
+				"迪莫丹",
+				"炼狱语",
+				"心灵感应 120 尺"
+			],
+			"cr": "16",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"沙托尔施放以下法术之一，不需要材料成分，并使用智力作为施法能力（法术豁免{@dc 18}，法术攻击命中{@hit 10}）："
+					],
+					"will": [
+						"{@spell 隐形术}（仅自身）",
+						"{@spell 暗示术}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 解除魔法}",
+							"{@spell 异界传送}（仅到卡塞里斯）",
+							"{@spell 探知术}（作为动作）"
+						]
+					},
+					"ability": "int",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Boundless Movement",
+					"name": "无拘移动",
+					"entries": [
+						"沙托忽略困难地形，魔法效果不能降低其速度。它可以花费5尺的移动距离自动移除自身的{@condition 受擒}状态。"
+					]
+				},
+				{
+					"ENG_name": "Jailer (1/Day)",
+					"name": "狱卒（每日1次）",
+					"entries": [
+						"沙托可以施放{@spell 禁锢术}法术，无需材料组件，并使用智力作为施法能力（仅连锁效果；法术豁免{@dc 18}）。"
+					]
+				},
+				{
+					"ENG_name": "Liquefaction Ritual",
+					"name": "液化仪式",
+					"entries": [
+						"夏托尔可以进行一个1分钟的仪式，将60英尺范围内所有它选择的愿意的法拉斯图斯和克鲁巴转变为活体液态形式。每个液化后的恶魔足够填满一个瓶子。恶魔的液化状态将持续，直到夏托尔使用动作结束它或某个生物打开装有液体的容器。当以这种方式液化时，恶魔将处于{@condition 麻痹}状态，尽管对该状态有任何免疫，它对所有伤害都有免疫，并且任何影响它的诅咒都会被暂停。"
+					]
+				},
+				{
+					"ENG_name": "Magic Resistance",
+					"name": "魔法抗性",
+					"entries": [
+						"沙托在对抗法术和其他魔法效果的豁免检定中具有优势。"
+					]
+				},
+				{
+					"ENG_name": "Numbing Secretions",
+					"name": "麻痹恶臭",
+					"entries": [
+						"任何触碰到沙托或在5尺范围内用近战攻击命中它的生物必须成功进行一次{@dc 17}敏捷豁免检定，否则在攻击骰上有劣势，并且其速度减半，直到其下一回合结束。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"沙托尔进行一次咬击和两次衰弱三叉戟攻击。"
+					]
+				},
+				{
+					"ENG_name": "Bite",
+					"name": "啃咬",
+					"entries": [
+						"{@atk mw} 命中{@hit 12}，触及5尺，单一目标。{@h}17（{@damage 3d6 + 7}）点穿刺伤害加上26（{@damage 4d12}）强酸伤害。如果目标是一个生物，它必须成功进行一次{@dc 16}体质豁免检定，否则直到沙托的下一回合开始时处于{@condition 麻痹}状态。"
+					]
+				},
+				{
+					"ENG_name": "Enervating Trident",
+					"name": "熵能三叉戟",
+					"entries": [
+						"{@atk mw} 命中{@hit 12}，触及10尺，单一目标。{@h}18 ({@damage 2d10 + 7}) 黯蚀伤害。"
+					]
+				},
+				{
+					"ENG_name": "Inhibitory Spray {@recharge 5}",
+					"name": "抑制喷剂{@recharge 5}",
+					"entries": [
+						"煞陀喷射出一条100英尺长、5英尺宽粘液线中的每个生物必须进行{@dc 16}敏捷豁免。豁免失败时，生物受到40（{@damage 9d8}）点强酸伤害并获得{@condition 麻痹}状态，持续1分钟。生物在每回合结束时可以重复豁免，成功时终止此效果。豁免成功时，生物仅受到一半伤害。"
+					]
+				},
+				{
+					"ENG_name": "Summon Demodand (1/Day)",
+					"name": "召唤妖魔（1/日）",
+					"entries": [
+						"沙托有50%的几率召唤其选择的{@dice 1d4}个法拉斯图恶魔侍从、{@dice 1d2}个克鲁巴恶魔侍从，或者1个沙托恶魔侍从。被召唤的恶魔侍从出现在沙托60尺范围内的未被占据的空间内，作为沙托的盟友行动，并且不能召唤其他恶魔侍从。它将持续存在1分钟，直到它或沙托死亡，或者直到沙托作为一个动作将其解散。"
+					]
+				}
+			],
+			"traitTags": [
+				"魔法抗性"
+			],
+			"senseTags": [
+				"U"
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"AB",
+				"C",
+				"I",
+				"TP"
+			],
+			"damageTags": [
+				"A",
+				"N",
+				"P"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"MLW",
+				"MW",
+				"RCH"
+			],
+			"conditionInflict": [
+				"麻痹"
+			],
+			"conditionInflictSpell": [
+				"隐形"
+			],
+			"savingThrowForced": [
+				"体质",
+				"敏捷"
+			],
+			"savingThrowForcedSpell": [
+				"魅力",
+				"感知"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Shemeshka",
+			"name": "舍米莎卡",
+			"isNamedCreature": true,
+			"source": "MPP",
+			"page": 46,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "fiend",
+				"tags": [
+					"yugoloth"
+				]
+			},
+			"alignment": [
+				"N",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 17,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 162,
+				"formula": "25d8 + 50"
+			},
+			"speed": {
+				"walk": 30,
+				"fly": {
+					"number": 30,
+					"condition": "(悬浮)"
+				},
+				"canHover": true
+			},
+			"str": 20,
+			"dex": 14,
+			"con": 14,
+			"int": 21,
+			"wis": 16,
+			"cha": 18,
+			"save": {
+				"dex": "+7",
+				"int": "+10",
+				"wis": "+8",
+				"cha": "+9"
+			},
+			"skill": {
+				"deception": "+9",
+				"insight": "+8",
+				"perception": "+8"
+			},
+			"senses": [
+				"真实视觉 120 尺"
+			],
+			"passive": 18,
+			"resist": [
+				"冷冻",
+				"火焰",
+				"闪电",
+				{
+					"resist": [
+						"钝击",
+						"穿刺",
+						"斩击"
+					],
+					"note": "来自非魔法攻击",
+					"cond": true
+				}
+			],
+			"immune": [
+				"强酸",
+				"毒素"
+			],
+			"conditionImmune": [
+				"魅惑",
+				"中毒"
+			],
+			"languages": [
+				"所有",
+				"心灵感应 120 尺"
+			],
+			"cr": "14",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"Shemeshka 施放以下法术之一，不需要材料成分，并使用智力作为施法能力（法术豁免{@dc 18}）："
+					],
+					"will": [
+						"{@spell 变身术}",
+						"{@spell 黑暗术}",
+						"{@spell 隐形术}（仅自身）",
+						"{@spell 法师之手}",
+						"{@spell 魔法伎俩}"
+					],
+					"daily": {
+						"2e": [
+							"{@spell 侦测思想}",
+							"{@spell 任意门}",
+							"{@spell 暗示术}"
+						],
+						"1e": [
+							"{@spell 放逐术}",
+							"{@spell 异界探知}（作为一项行动）",
+							"{@spell 心灵屏障}"
+						]
+					},
+					"ability": "int",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Legendary Resistance (4/Day)",
+					"name": "传奇抗性（4/天）",
+					"entries": [
+						"如果 Shemeshka 豁免失败，她可以选择成功。"
+					]
+				},
+				{
+					"ENG_name": "Magic Resistance",
+					"name": "魔法抗性",
+					"entries": [
+						"Shemeshka 在对抗法术和其他魔法效果的豁免检定上拥有优势。"
+					]
+				},
+				{
+					"ENG_name": "Special Equipment",
+					"name": "特殊装备",
+					"entries": [
+						"Shemeshka 携带着一顶名为剃刀藤蔓头饰的魔法王冠。在除 Shemeshka 之外的任何人手中，剃刀藤蔓头饰的功能类似于一个触手魔杖（{@item 触须权杖}），它造成的是挥砍伤害而非钝击伤害。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"Shemeshka 使用奥术波动或施法。然后她进行一次爪击攻击或使用她的剃刀藤蔓头饰进行一次攻击。"
+					]
+				},
+				{
+					"ENG_name": "Arcane Flux",
+					"name": "奥能奔流",
+					"entries": [
+						"Shemeshka 使一股奥术能量在自身120尺范围内她能看到的一个生物周围爆发。目标必须进行一次{@dc 18}敏捷豁免检定。豁免失败，目标受到45（{@damage 7d12}）力场伤害，并在下一回合结束前处于{@condition 失能}状态。豁免成功，目标只受到一半的伤害。"
+					]
+				},
+				{
+					"ENG_name": "Claw",
+					"name": "爪击",
+					"entries": [
+						"{@atk mw} 命中{@hit 10}，触及5尺，单一目标。{@h}10 ({@damage 2d4 + 5}) 挥砍伤害加上14 ({@damage 4d6}) 毒素伤害。"
+					]
+				},
+				{
+					"ENG_name": "Razorvine Tiara",
+					"name": "刃藤头冠",
+					"entries": [
+						"{@atk mw} 命中{@hit 10}，触及15尺，单一目标。{@h}10 ({@damage 3d6}) 挥砍伤害加上9 ({@damage 2d8}) 黯蚀伤害。如果目标是一个生物，它必须进行一次{@dc 15}体质豁免检定，否则其移动速度减半，并且在攻击检定和豁免检定上处于劣势直到其下一回合结束。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Teleport",
+					"name": "传送术",
+					"entries": [
+						"Shemeshka 传送，连同她穿戴或携带的任何装备，最多60尺到她能看到的未被占据的空间。"
+					]
+				}
+			],
+			"reaction": [
+				{
+					"ENG_name": "Fell Counterspell (3/Day)",
+					"name": "堕落反制（每日3次）",
+					"entries": [
+						"Shemeshka 念出一句魔法咒语来打断她能看到的正在施法的生物。如果法术是5级或更低，它就会失败且没有效果。如果法术是6级或更高，Shemeshka 进行一次智力检查（{@dc 10} + 法术等级）。成功的话，法术失败且没有效果。无论法术等级如何，施法者在下一个回合结束前都会处于{@condition 中毒}状态。"
+					]
+				}
+			],
+			"traitTags": [
+				"传奇抗性",
+				"魔法抗性"
+			],
+			"senseTags": [
+				"U"
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"TP",
+				"XX"
+			],
+			"damageTags": [
+				"I",
+				"N",
+				"O",
+				"S"
+			],
+			"damageTagsSpell": [
+				"B",
+				"O",
+				"P",
+				"S",
+				"Y"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"MW",
+				"RCH"
+			],
+			"conditionInflict": [
+				"失能"
+			],
+			"conditionInflictSpell": [
+				"失能",
+				"隐形"
+			],
+			"savingThrowForced": [
+				"体质",
+				"敏捷"
+			],
+			"savingThrowForcedSpell": [
+				"魅力",
+				"智力",
+				"感知"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Society of Sensation Muse",
+			"name": "感觉团·缪斯乐师",
+			"source": "MPP",
+			"page": 61,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"S",
+				"M"
+			],
+			"type": "humanoid",
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				{
+					"ac": 14,
+					"from": [
+						"{@item 皮甲|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 44,
+				"formula": "8d8 + 8"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 8,
+			"dex": 16,
+			"con": 12,
+			"int": 15,
+			"wis": 14,
+			"cha": 17,
+			"save": {
+				"dex": "+5",
+				"cha": "+5"
+			},
+			"skill": {
+				"insight": "+4",
+				"perception": "+4",
+				"performance": "+7",
+				"stealth": "+5"
+			},
+			"passive": 14,
+			"languages": [
+				"通用语加上另外两种语言"
+			],
+			"cr": "3",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"缪斯施放以下法术之一，使用魅力作为施法能力（法术豁免{@dc 13}）："
+					],
+					"will": [
+						"{@spell 舞光术}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 通晓语言}",
+							"{@spell 催眠图纹}"
+						]
+					},
+					"ability": "cha",
+					"displayAs": "action"
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"缪斯进行两次迷人共鸣攻击。"
+					]
+				},
+				{
+					"ENG_name": "Beguiling Resonance",
+					"name": "陶醉音程",
+					"entries": [
+						"{@atk ms,rs} 命中{@hit 5}，触及5尺或远程射程90尺，单一目标。{@h}9 ({@damage 2d8})心灵伤害。如果目标是一个生物，它必须进行一次{@dc 13}魅力豁免检定，否则在下一回合结束前进行的下一次攻击检定将处于劣势。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Enchanting Presence",
+					"name": "惑控之仪",
+					"entries": [
+						"缪斯周围30尺内的每个生物都必须进行一次{@dc 13}感知豁免检定。豁免失败的生物将处于{@condition 魅惑}状态，持续1分钟。豁免成功的生物在接下来的24小时内对任何缪斯的迷人存在免疫。",
+						"每当缪斯对{@condition 魅惑}生物造成伤害时，{@condition 魅惑}生物可以重复进行豁免检定，成功则结束自身的效果。"
+					]
+				}
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C",
+				"X"
+			],
+			"damageTags": [
+				"Y"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"AOE"
+			],
+			"conditionInflict": [
+				"魅惑"
+			],
+			"conditionInflictSpell": [
+				"魅惑",
+				"失能"
+			],
+			"savingThrowForced": [
+				"魅力",
+				"感知"
+			],
+			"savingThrowForcedSpell": [
+				"感知"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Sunfly",
+			"name": "日光萤",
+			"source": "MPP",
+			"page": 47,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"T"
+			],
+			"type": "celestial",
+			"alignment": [
+				"C",
+				"G"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				13
+			],
+			"hp": {
+				"average": 2,
+				"formula": "1d4"
+			},
+			"speed": {
+				"walk": 10,
+				"fly": 40
+			},
+			"str": 4,
+			"dex": 17,
+			"con": 10,
+			"int": 4,
+			"wis": 10,
+			"cha": 6,
+			"passive": 10,
+			"languages": [
+				"理解天界语，但不能说话"
+			],
+			"cr": "0",
+			"action": [
+				{
+					"ENG_name": "Sting",
+					"name": "钉刺",
+					"entries": [
+						"{@atk mw} 命中{@hit 5}，触及5尺，单一目标。{@h}2 ({@damage 1d4}) 点穿刺伤害。此外，如果太阳蝇位于外层界，它会向目标注入一种毒素，其效果取决于太阳蝇的位置："
+					]
+				},
+				{
+					"ENG_name": "Upper Plane",
+					"name": "上层位面",
+					"entries": [
+						"目标在5尺半径内散发明亮光线，直到其下一回合结束。"
+					]
+				},
+				{
+					"ENG_name": "Neutral Plane",
+					"name": "中层位面",
+					"entries": [
+						"如果目标正{@status 专注||专注于}在咒语或类似效果上，它在保持{@status 专注}的体质豁免检定上会有不利条件。"
+					]
+				},
+				{
+					"ENG_name": "Lower Plane",
+					"name": "下层位面",
+					"entries": [
+						"目标的移动速度在其下一回合结束前减少5尺。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Illumination",
+					"name": "照明",
+					"entries": [
+						"太阳蝶在5尺半径内散发明亮光线，并在额外的5尺内散发微光，或者它可以使用附赠动作熄灭光线。"
+					]
+				}
+			],
+			"languageTags": [
+				"CE",
+				"CS"
+			],
+			"damageTags": [
+				"P"
+			],
+			"miscTags": [
+				"AOE",
+				"MW"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Swarm of Sunflies",
+			"name": "日光萤群",
+			"source": "MPP",
+			"page": 47,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "celestial",
+				"swarmSize": "T"
+			},
+			"alignment": [
+				"C",
+				"G"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				13
+			],
+			"hp": {
+				"average": 22,
+				"formula": "5d8"
+			},
+			"speed": {
+				"walk": 10,
+				"fly": 40
+			},
+			"str": 6,
+			"dex": 17,
+			"con": 10,
+			"int": 4,
+			"wis": 10,
+			"cha": 6,
+			"passive": 10,
+			"languages": [
+				"理解天界语，但不能说话"
+			],
+			"cr": "1",
+			"trait": [
+				{
+					"ENG_name": "Swarm",
+					"name": "集群",
+					"entries": [
+						"虫群可以占据另一个生物的空间，反之亦然，并且虫群可以通过足够大的开口移动，只要这个开口对于微小的蜻蜓来说足够大。虫群无法恢复生命值或获得临时生命值。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Stings",
+					"name": "刺击",
+					"entries": [
+						"{@atk mw} 命中{@hit 5}，触及0尺，群体空间内的一只生物。{@h}10（{@damage 3d4 + 3}）点穿刺伤害，如果群体的生命值或更少为其最大生命值的一半，则为5（{@damage 1d4 + 3}）点穿刺伤害。此外，如果群体位于外层界，它还会向目标注入毒素，毒素的效果由群体的位置决定："
+					]
+				},
+				{
+					"ENG_name": "Upper Plane",
+					"name": "上层位面",
+					"entries": [
+						"目标在5尺半径内散发出明亮的光线，直到其下一回合结束。在这段时间内，{@condition 隐形}状态对其无效。"
+					]
+				},
+				{
+					"ENG_name": "Neutral Plane",
+					"name": "中层位面",
+					"entries": [
+						"如果目标正{@status 专注||专注于}在咒语或类似效果上，它将失去{@status 专注}状态。"
+					]
+				},
+				{
+					"ENG_name": "Lower Plane",
+					"name": "下层位面",
+					"entries": [
+						"目标的移动速度在其下一回合结束前减少10尺。"
+					]
+				},
+				{
+					"ENG_name": "Dazzling Lights {@recharge}",
+					"name": "眩光{@recharge}",
+					"entries": [
+						"群体以耀眼的光芒闪烁其灯光。每个在群体15尺范围内的生物必须成功进行一次体质豁免检定（{@dc 10}），否则将处于{@condition 震慑}状态，持续1分钟。生物可以在每个回合结束时重复豁免检定，成功则结束自身的效果。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Illumination",
+					"name": "照明",
+					"entries": [
+						"这个虫群在15尺半径内散发出明亮的光线，并且在额外的15尺内散发出昏暗的光线，或者它可以使用附赠动作来熄灭光线。"
+					]
+				}
+			],
+			"languageTags": [
+				"CE",
+				"CS"
+			],
+			"damageTags": [
+				"P"
+			],
+			"miscTags": [
+				"AOE",
+				"MW"
+			],
+			"savingThrowForced": [
+				"体质"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Time Dragon Wyrmling",
+			"name": "时光龙雏",
+			"source": "MPP",
+			"page": 51,
+			"otherSources": [
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"M"
+			],
+			"type": "dragon",
+			"alignment": [
+				"N"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 17,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 75,
+				"formula": "10d8 + 30"
+			},
+			"speed": {
+				"walk": 30,
+				"climb": 30,
+				"fly": 60
+			},
+			"str": 19,
+			"dex": 10,
+			"con": 17,
+			"int": 17,
+			"wis": 13,
+			"cha": 17,
+			"save": {
+				"dex": "+3",
+				"con": "+6",
+				"wis": "+4",
+				"cha": "+6"
+			},
+			"skill": {
+				"arcana": "+6",
+				"history": "+9",
+				"perception": "+7",
+				"stealth": "+6"
+			},
+			"senses": [
+				"盲视 10 尺",
+				"黑暗视觉 120 尺"
+			],
+			"passive": 17,
+			"languages": [
+				"龙语加上任何两种语言"
+			],
+			"cr": "5",
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"幽影龙发动三次撕裂攻击。"
+					]
+				},
+				{
+					"ENG_name": "Rend",
+					"name": "撕裂",
+					"entries": [
+						"{@atk mw} 命中{@hit 7}，触及10尺，单一目标。{@h}7（{@damage 1d6 + 4}）挥砍伤害，外加3（{@damage 1d6}）力场伤害。"
+					]
+				},
+				{
+					"ENG_name": "Time Breath {@recharge 5}",
+					"name": "时光吐息{@recharge 5}",
+					"entries": [
+						"巨龙呼出一波闪烁的光芒，形成一个15尺的锥形区域。该区域内未被穿戴或携带的非魔法物品和植被会化为尘埃。区域内的每个生物必须进行一次{@dc 14}的体质豁免检定。若豁免失败，该生物将受到27（{@damage 6d8}）点力场伤害，并因与时间流不同步而魔法性地被削弱。在该状态下，攻击该生物时具有优势。若豁免成功，该生物只受到一半伤害。被削弱生物可以在其每回合结束时重复进行豁免检定，成功则结束该效果。"
+					]
+				}
+			],
+			"dragonAge": "雏龙",
+			"senseTags": [
+				"B",
+				"SD"
+			],
+			"actionTags": [
+				"吐息武器",
+				"多重攻击"
+			],
+			"languageTags": [
+				"DR",
+				"X"
+			],
+			"damageTags": [
+				"O",
+				"S"
+			],
+			"miscTags": [
+				"AOE",
+				"MW",
+				"RCH"
+			],
+			"savingThrowForced": [
+				"体质"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Transcendent Order Conduit",
+			"name": "超然社·无念宗师",
+			"source": "MPP",
+			"page": 62,
+			"otherSources": [
+				{
+					"source": "SatO"
+				}
+			],
+			"size": [
+				"S",
+				"M"
+			],
+			"type": "humanoid",
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				{
+					"ac": 18,
+					"from": [
+						"无甲防御"
+					]
+				}
+			],
+			"hp": {
+				"average": 97,
+				"formula": "15d8 + 30"
+			},
+			"speed": {
+				"walk": 50
+			},
+			"initiative": {
+				"advantageMode": "ADV"
+			},
+			"str": 10,
+			"dex": 19,
+			"con": 14,
+			"int": 10,
+			"wis": 18,
+			"cha": 12,
+			"save": {
+				"wis": "+7",
+				"cha": "+4"
+			},
+			"skill": {
+				"acrobatics": "+7",
+				"perception": "+7",
+				"performance": "+4"
+			},
+			"passive": 17,
+			"languages": [
+				"通用语加上一种额外语言"
+			],
+			"cr": "8",
+			"trait": [
+				{
+					"ENG_name": "Instinctive Reflexes",
+					"name": "直觉反应",
+					"entries": [
+						"传导体在先攻骰上拥有优势，并且在攻击骰上不能处于劣势。"
+					]
+				},
+				{
+					"ENG_name": "Unarmored Defense",
+					"name": "无甲防御",
+					"entries": [
+						"当传导体不穿戴护甲且不持盾时，其护甲等级（AC）包含其感知（Wisdom）调整值。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"传导体进行三次徒手攻击。"
+					]
+				},
+				{
+					"ENG_name": "Unarmed Strike",
+					"name": "徒手打击",
+					"entries": [
+						"{@atk mw} 命中{@hit 7}，触及：5尺，单一目标。{@h}11（{@damage 2d6 + 4}）钝击伤害。如果目标是一个生物，导管可以选择以下额外效果之一（每个回合最多一次）：",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"ENG_name": "Incapacitate",
+									"name": "失能",
+									"type": "item",
+									"entries": [
+										"目标必须在一次体质豁免检定（{@dc 15}）上成功，否则在传导体的下一回合结束前处于{@condition 失能}状态。"
+									]
+								},
+								{
+									"ENG_name": "Push",
+									"name": "推离",
+									"type": "item",
+									"entries": [
+										"目标被水平推向远离传导体最多10尺。"
+									]
+								}
+							]
+						}
+					]
+				}
+			],
+			"reactionHeader": [
+				"传导体每轮最多可以进行三次反应，但每回合只能进行一次。"
+			],
+			"reaction": [
+				{
+					"ENG_name": "Deflect Attack",
+					"name": "招架攻击",
+					"entries": [
+						"作为对攻击检定命中的回应，传导体部分偏转了攻击。传导体从攻击中受到的伤害减少了{@dice 1d10}。"
+					]
+				},
+				{
+					"ENG_name": "Don't Be There",
+					"name": "不要在那里",
+					"entries": [
+						"当导管必须进行豁免检定时，它可以移动至多其速度的一半，而不会激起借机攻击。如果它的新位置使其超出范围或以其他方式使其无法成为效果的目标，导管可以完全避免该效果。"
+					]
+				}
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"B"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"conditionInflict": [
+				"失能"
+			],
+			"savingThrowForced": [
+				"体质"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Transcendent Order Instinct",
+			"name": "超然社·直感拳师",
+			"source": "MPP",
+			"page": 62,
+			"otherSources": [
+				{
+					"source": "SatO"
+				}
+			],
+			"size": [
+				"S",
+				"M"
+			],
+			"type": "humanoid",
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				{
+					"ac": 16,
+					"from": [
+						"无甲防御"
+					]
+				}
+			],
+			"hp": {
+				"average": 49,
+				"formula": "9d8 + 9"
+			},
+			"speed": {
+				"walk": 40
+			},
+			"str": 10,
+			"dex": 16,
+			"con": 12,
+			"int": 10,
+			"wis": 16,
+			"cha": 12,
+			"save": {
+				"wis": "+5",
+				"cha": "+3"
+			},
+			"skill": {
+				"acrobatics": "+5",
+				"perception": "+5",
+				"performance": "+3"
+			},
+			"passive": 15,
+			"languages": [
+				"通用语加上一种额外语言"
+			],
+			"cr": "3",
+			"trait": [
+				{
+					"ENG_name": "Unarmored Defense",
+					"name": "无甲防御",
+					"entries": [
+						"尽管本能不穿戴盔甲也不持盾牌，其护甲等级包括其感知调整值。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"本能进行三次徒手攻击。"
+					]
+				},
+				{
+					"ENG_name": "Unarmed Strike",
+					"name": "徒手打击",
+					"entries": [
+						"{@atk mw} 命中{@hit 5}，触及5尺，单一目标。{@h}7（{@damage 1d8 + 3}）钝击伤害。"
+					]
+				}
+			],
+			"reactionHeader": [
+				"本能每轮可以进行多达三次反应，但每回合只能进行一次。"
+			],
+			"reaction": [
+				{
+					"ENG_name": "Deflect Blow",
+					"name": "偏转打击",
+					"entries": [
+						"作为对被近战攻击命中的反应，本能部分偏转了攻击。本能从攻击中受到的伤害减少了{@dice 1d6}。"
+					]
+				}
+			],
+			"actionTags": [
+				"多重攻击"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"B"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Vargouille Reflection",
+			"name": "诡脸飞首",
+			"source": "MPP",
+			"page": 52,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"T"
+			],
+			"type": "fiend",
+			"alignment": [
+				"C",
+				"E"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				12
+			],
+			"hp": {
+				"average": 22,
+				"formula": "5d4 + 10"
+			},
+			"speed": {
+				"walk": 5,
+				"fly": 40
+			},
+			"str": 6,
+			"dex": 15,
+			"con": 14,
+			"int": 6,
+			"wis": 10,
+			"cha": 2,
+			"senses": [
+				"黑暗视觉 60 尺"
+			],
+			"passive": 10,
+			"resist": [
+				"冷冻",
+				"火焰",
+				"闪电",
+				"心灵"
+			],
+			"immune": [
+				"毒素"
+			],
+			"conditionImmune": [
+				"中毒"
+			],
+			"languages": [
+				"懂深渊语",
+				"炼狱语",
+				"以及它成为瓦尔古伊之前所知道的所有语言",
+				"但它不能说话"
+			],
+			"cr": "1",
+			"trait": [
+				{
+					"ENG_name": "Magic Resistance",
+					"name": "魔法抗性",
+					"entries": [
+						"瓦古伊尔在对抗法术和其他魔法效果的豁免检定上具有优势。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Bite",
+					"name": "啃咬",
+					"entries": [
+						"{@atk mw} 命中{@hit 4}，触及范围5尺，单一目标。{@h}5 ({@damage 1d6 + 2}) 点穿刺伤害加上10 ({@damage 3d6})心灵伤害。"
+					]
+				},
+				{
+					"ENG_name": "Abyssal Curse",
+					"name": "深渊诅咒",
+					"entries": [
+						"伏尔格妖以自身5英尺范围内拥有{@condition 失能}状态的一个类人生物为目标。目标必须成功通过一次{@dc 12}魅力豁免，否则将被诅咒。被诅咒的目标每过一小时魅力值减少1点，因为它的头部逐渐显现出恶魔的特征，且其魅力值无法增加。当目标处于阳光或{@spell 昼明术}法术区域内时，诅咒不会进展。当被诅咒目标的魅力值降至2时，目标死亡，其头部与身体分离并成为新的伏尔格妖。在变形完成前对目标施展移除诅咒、高等复原术或类似法术可以结束诅咒并恢复目标魅力值。"
+					]
+				},
+				{
+					"ENG_name": "Horrific Reflection {@recharge 5}",
+					"name": "恐怖倒影 {@recharge 5}",
+					"entries": [
+						"魔音鸟的头可以模仿它在120英尺内看到的一个类人生物。目标必须成功通过一次{@dc 12}的感知豁免检定，否则将受到10点（{@damage 3d6}）心灵伤害，并且在1小时内或直到魔音鸟失去{@status 专注}（如同{@status 专注||专注于}于一个法术）之前获得{@condition 恐慌}状态。如果目标的豁免检定成功或此效果结束，目标将在1小时内对魔音鸟的恐怖映像免疫。"
+					]
+				}
+			],
+			"traitTags": [
+				"魔法抗性"
+			],
+			"senseTags": [
+				"D"
+			],
+			"languageTags": [
+				"AB",
+				"CS",
+				"I"
+			],
+			"damageTags": [
+				"P",
+				"Y"
+			],
+			"miscTags": [
+				"CUR",
+				"MW"
+			],
+			"conditionInflict": [
+				"恐慌"
+			],
+			"savingThrowForced": [
+				"魅力",
+				"感知"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Warden Archon",
+			"name": "卫戍神使",
+			"source": "MPP",
+			"page": 18,
+			"otherSources": [
+				{
+					"source": "SatO"
+				},
+				{
+					"source": "ToFW"
+				}
+			],
+			"size": [
+				"L"
+			],
+			"type": "celestial",
+			"alignment": [
+				"L",
+				"G"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 18,
+					"from": [
+						"{@item 板甲|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 136,
+				"formula": "16d10 + 48"
+			},
+			"speed": {
+				"walk": 30,
+				"climb": 30
+			},
+			"str": 20,
+			"dex": 10,
+			"con": 17,
+			"int": 15,
+			"wis": 18,
+			"cha": 18,
+			"save": {
+				"con": "+6",
+				"wis": "+7"
+			},
+			"skill": {
+				"arcana": "+5",
+				"athletics": "+8",
+				"perception": "+10"
+			},
+			"senses": [
+				"黑暗视觉 120 尺",
+				"真实视觉 30 尺"
+			],
+			"passive": 20,
+			"immune": [
+				"闪电"
+			],
+			"conditionImmune": [
+				"魅惑",
+				"力竭",
+				"恐慌",
+				"麻痹"
+			],
+			"languages": [
+				"所有"
+			],
+			"cr": "8",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"天使施放以下咒语之一，无需材料成分并以魅力作为施法能力（法术豁免 {@dc 15}）："
+					],
+					"will": [
+						"{@spell 侦测善恶}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 援助术}",
+							"{@spell 不灭明焰}",
+							"{@spell 防护善恶}",
+							"{@spell 探知术}（作为动作）"
+						]
+					},
+					"ability": "cha",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Aura of Menace",
+					"name": "威慑灵光",
+					"entries": [
+						"只要天使不具有{@condition 失能}状态，每个天使选择的生物在其回合开始且在天使20英尺范围内时，必须进行一次{@dc 15}感知豁免检定。若豁免失败，该生物将获得{@condition 恐慌}状态，直到其下个回合开始。若豁免成功，该生物将对所有天使的威慑光环免疫24小时。"
+					]
+				},
+				{
+					"ENG_name": "Eternal Vigil",
+					"name": "永恒守夜",
+					"entries": [
+						"天使长不会被突袭。此外，它知道任何生物使用它被指派守护的传送门时。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"执政官进行两次爪击和一次追踪者的啃咬攻击。"
+					]
+				},
+				{
+					"ENG_name": "Claw",
+					"name": "爪击",
+					"entries": [
+						"{@atk mw} 命中{@hit 8}，触及范围10尺，单一目标。{@h}12点（{@damage 2d6 + 5}）挥砍伤害。如果目标是中型或更小的生物，目标将处于{@condition 受擒}状态（逃脱{@dc 18}）。天使法庭同时只能有一个生物以这种方式{@condition 受擒}。"
+					]
+				},
+				{
+					"ENG_name": "Tracker's Bite",
+					"name": "追踪者的啃咬",
+					"entries": [
+						"{@atk mw} 命中{@hit 8}，触及范围 5 尺，单一目标。{@h}15 ({@damage 3d6 + 5}) 点穿刺伤害。如果目标是一个生物，在接下来的24小时内，当它们都在同一存在位面上时，守护者知道到目标的距离和方向。"
+					]
+				},
+				{
+					"ENG_name": "Teleport",
+					"name": "传送术",
+					"entries": [
+						"天使连同它穿戴或携带的任何装备一起传送到它能看到的120尺范围内的未被占据的空间。"
+					]
+				}
+			],
+			"senseTags": [
+				"SD",
+				"U"
+			],
+			"actionTags": [
+				"多重攻击",
+				"传送术"
+			],
+			"languageTags": [
+				"XX"
+			],
+			"damageTags": [
+				"P",
+				"S"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"MW",
+				"RCH"
+			],
+			"conditionInflict": [
+				"恐慌"
+			],
+			"savingThrowForced": [
+				"感知"
+			],
+			"savingThrowForcedSpell": [
+				"感知"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Young Time Dragon",
+			"name": "青年时光龙",
+			"source": "MPP",
+			"page": 51,
+			"size": [
+				"L"
+			],
+			"type": "dragon",
+			"alignment": [
+				"N"
+			],
+			"alignmentPrefix": "通常",
+			"ac": [
+				{
+					"ac": 18,
+					"from": [
+						"天生护甲"
+					]
+				}
+			],
+			"hp": {
+				"average": 210,
+				"formula": "20d10 + 100"
+			},
+			"speed": {
+				"walk": 40,
+				"climb": 40,
+				"fly": 80
+			},
+			"str": 20,
+			"dex": 12,
+			"con": 20,
+			"int": 20,
+			"wis": 15,
+			"cha": 17,
+			"save": {
+				"dex": "+5",
+				"con": "+9",
+				"wis": "+6",
+				"cha": "+7"
+			},
+			"skill": {
+				"arcana": "+9",
+				"history": "+13",
+				"perception": "+10",
+				"stealth": "+9"
+			},
+			"senses": [
+				"盲视 30 尺",
+				"黑暗视觉 120 尺"
+			],
+			"passive": 20,
+			"languages": [
+				"龙语加上任意四种语言"
+			],
+			"cr": "11",
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"幽影龙发动三次撕裂攻击。"
+					]
+				},
+				{
+					"ENG_name": "Rend",
+					"name": "撕裂",
+					"entries": [
+						"{@atk mw} 命中{@hit 9}，触及：10尺，单一目标。{@h}12（{@damage 2d6 + 5}）挥砍伤害加上7（{@damage 2d6}）力场伤害。"
+					]
+				},
+				{
+					"ENG_name": "Time Breath {@recharge 5}",
+					"name": "时光吐息{@recharge 5}",
+					"entries": [
+						"巨龙呼出一道闪烁的光波，形成一个30尺的锥形区域。该区域内未被穿戴或携带的非魔法物品和植被将化为尘埃。该区域内的每个生物必须进行一次{@dc 17}的体质豁免检定。若豁免失败，该生物将受到31点（{@damage 7d8}）的力场伤害，并因与时间流不同步而被魔法性地削弱。当生物处于此状态时，对其进行的攻击检定具有优势。若豁免成功，该生物仅受到一半的伤害。被削弱的生物可以在其每回合结束时重复进行豁免检定，若其在两次检定中成功，则该效果结束。"
+					]
+				}
+			],
+			"dragonAge": "青年",
+			"senseTags": [
+				"B",
+				"SD"
+			],
+			"actionTags": [
+				"吐息武器",
+				"多重攻击"
+			],
+			"languageTags": [
+				"DR",
+				"X"
+			],
+			"damageTags": [
+				"O",
+				"S"
+			],
+			"miscTags": [
+				"AOE",
+				"MW",
+				"RCH"
+			],
+			"savingThrowForced": [
+				"体质"
+			],
+			"hasToken": true,
+			"hasFluff": true
+		}
+	]
+}
