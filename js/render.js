@@ -16,6 +16,16 @@
  * // render the final product by joining together all the collected strings
  * $("#myElement").html(toDisplay.join(""));
  */
+/*
+ * 中文简介：
+ * - 本文件定义了通用的 Renderer 渲染器，用于把 JSON 结构（entries）递归渲染为页面可用的 HTML 片段等。
+ * - 典型使用：创建 Renderer 实例，准备一个字符串栈 textStack，然后调用 renderer.recursiveRender(entry, textStack)。
+ * - 设计理念：渲染过程中不直接操作 DOM，而是构建字符串，最终由调用者决定如何插入页面。
+ * 关键概念：
+ * - entry：结构化数据节点，type 决定渲染分支（如 entries/list/table/image/...）。
+ * - meta：渲染上下文（当前深度、类型栈、样式提示等）。
+ * - options：当前调用的微调项（prefix/suffix 等）。
+ */
 globalThis.Renderer = function () {
 	this.wrapperTag = "div";
 	this.baseUrl = "";
@@ -392,6 +402,13 @@ globalThis.Renderer = function () {
 	this.getLineBreak = function () { return "<br>"; };
 
 	/**
+	 * 递归渲染入口（公开 API）
+	 * - 输入：entry（JSON 节点/字符串/数值等）、textStack（字符串栈）、meta（可选）、options（可选）
+	 * - 输出：把最终字符串拼接到 textStack[0]
+	 * 说明：不直接操作 DOM；若传入数组会抛错（请在上层逐个传入）。
+	 */
+
+	/**
 	 * Recursively walk down a tree of "entry" JSON items, adding to a stack of strings to be finally rendered to the
 	 * page. Note that this function does _not_ actually do the rendering, see the example code above for how to display
 	 * the result.
@@ -428,6 +445,12 @@ globalThis.Renderer = function () {
 		return this;
 	};
 
+	/**
+	 * 内部递归渲染实现（性能优化版本）
+	 * - 根据 entry.type 分发到具体渲染分支（entries/list/table/image/...）。
+	 * - 统一处理前缀/后缀（prefix/suffix）与 block/inline/primitive 的差异。
+	 * - 维护 meta._typeStack 与 meta.depth，支持 section 深度、标题索引、插件钩子等。
+	 */
 	/**
 	 * Inner rendering code. Uses string concatenation instead of an array stack, for ~2x the speed.
 	 * @param entry As above.
@@ -567,6 +590,12 @@ globalThis.Renderer = function () {
 		}
 	};
 
+	/**
+	 * 渲染图片/地图
+	 * - 支持懒加载与“占位 SVG”减轻布局抖动（结合 _lazyImages/_isMinimizeLayoutShift）。
+	 * - 可渲染标题、署名、标签/区域（如地图区域，支持打开动态查看器）。
+	 * - 通过插件钩子 image_*（如 image_isNoLink、image_urlPostProcess）进行行为/URL 的后处理。
+	 */
 	this._renderImage = function (entry, textStack, meta, options) {
 		if (entry.title) this._handleTrackTitles(entry.title, {isImage: true});
 
@@ -799,6 +828,12 @@ globalThis.Renderer = function () {
 		for (let i = 0; i < len; ++i) this._recursiveRender(entry.tables[i], textStack, meta);
 	};
 
+	/**
+	 * 渲染表格
+	 * - 支持 caption/thead/tbody/tfoot、自动投骰列（根据表头元数据推断）、单元格合并与列/行样式。
+	 * - intro/outro 可在表格前后渲染额外段落；footnotes 作为表尾说明。
+	 * - 通过 Renderer.table 获取表头元数据与自动投骰模式；支持名字生成器等特殊表格。
+	 */
 	this._renderTable = function (entry, textStack, meta, options) {
 		// TODO add handling for rowLabel property
 		if (entry.intro) {
@@ -976,6 +1011,11 @@ globalThis.Renderer = function () {
 		return ` <span class="rd__title-link ${isInset ? `rd__title-link--inset` : ""}">${isDisplaySource ? `<span class="help-subtle" title="${Parser.sourceJsonToFull(entry.source)}">${Parser.sourceJsonToAbv(entry.source)}</span> ` : ""}${isDisplayPage ? `<span title="Page ${entry.page}">p${entry.page}</span>` : ""}</span>`;
 	};
 
+		/**
+		 * entries 渲染核心：根据深度决定块级/行内标题，并递归渲染子 entries
+		 * - 负责 source/page 显示、标题索引跟踪、深度跟踪、展开/折叠按钮拼接等。
+		 * - 当 meta.depth === -1 表示新 section；首个 section 不加分隔，后续 section 之前会输出水平线。
+		 */
 	this._renderEntriesSubtypes = function (entry, textStack, meta, options, incDepth) {
 		const displayName = entry._displayName || entry.name;
 		const isInlineTitle = meta.depth >= 2;
